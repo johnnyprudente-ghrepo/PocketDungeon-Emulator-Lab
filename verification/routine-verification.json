@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "scope": "isolated machine-code routines; NOT full ROM emulation",
+  "synthetic_frames": 600,
+  "max_scanline_sprites": 10,
+  "worst_renderer_t_cycles": 28292,
+  "capacity_limited_synthetic_frames": 508,
+  "actor_composites": "complete in 600 synthetic cases",
+  "hud": "banked graphics, map attributes, dynamic values and menu cleanup checked",
+  "terminal": "game-over/victory writes stayed outside simulated mode 3; no LCD off",
+  "sha256": "08610199ff42ef2a2cb222a67bed5708761543fb984f887e06de23f57ba5fff4"
+}

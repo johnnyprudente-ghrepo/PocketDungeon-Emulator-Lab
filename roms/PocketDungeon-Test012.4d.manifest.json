@@ -1,0 +1,153 @@
+{
+  "base_sha256": "03dc37d8844cc2f2f84b224f9be2e463bcc9407295fa889b287c4bcd961bb4da",
+  "sha256": "08610199ff42ef2a2cb222a67bed5708761543fb984f887e06de23f57ba5fff4",
+  "bytes": 32768,
+  "changed_bytes": 2924,
+  "regions": {
+    "up_and_side_tiles": [
+      6400,
+      7936
+    ],
+    "hud_and_terminal_tiles": [
+      15184,
+      15616
+    ],
+    "budgeted_renderer": [
+      2048,
+      2745
+    ],
+    "render_hook": [
+      1024,
+      1027
+    ],
+    "skip_legacy_hearts_room": [
+      882,
+      885
+    ],
+    "skip_legacy_text": [
+      10124,
+      10127
+    ],
+    "hud_scene_engine": [
+      11072,
+      11595
+    ],
+    "load_hook": [
+      27513,
+      27516
+    ],
+    "vblank_hook": [
+      768,
+      771
+    ],
+    "menu_hook": [
+      20656,
+      20659
+    ],
+    "terminal_hook": [
+      10955,
+      10958
+    ],
+    "title": [
+      308,
+      323
+    ],
+    "checksums": [
+      333,
+      336
+    ]
+  },
+  "symbols": {
+    "render": 2048,
+    "clear_oam": 2054,
+    "clear_budget": 2070,
+    "face_up": 2105,
+    "face_down": 2112,
+    "face_left": 2119,
+    "face_right": 2126,
+    "hero": 2133,
+    "valid_tile": 2166,
+    "up_tile": 2184,
+    "down_tile": 2189,
+    "tile_ready": 2190,
+    "flags_ready": 2211,
+    "next0": 2217,
+    "regular1": 2239,
+    "next1": 2273,
+    "next2": 2314,
+    "next3": 2355,
+    "logical": 2490,
+    "group": 2501,
+    "normal0": 2524,
+    "group_tile0": 2526,
+    "normal1": 2555,
+    "group_tile1": 2557,
+    "normal2": 2586,
+    "group_tile2": 2588,
+    "normal3": 2619,
+    "group_tile3": 2621,
+    "emit": 2626,
+    "emit_actor": 2689,
+    "count_commit": 2710,
+    "load": 11072,
+    "attrs": 11146,
+    "copy": 11223,
+    "vblank": 11232,
+    "original_hud": 11252,
+    "hud": 11255,
+    "heart1": 11274,
+    "heart2": 11284,
+    "heart3": 11294,
+    "heart4": 11304,
+    "heart5": 11314,
+    "menu_off": 11356,
+    "menu_attrs": 11369,
+    "terminal": 11376,
+    "terminal_top": 11405,
+    "terminal_bottom": 11423,
+    "terminal_wait": 11427,
+    "line1_attr": 11441,
+    "line2_attr": 11450,
+    "game_over": 11504,
+    "second_line": 11540,
+    "next_vblank": 11582,
+    "wait_vblank": 11588
+  },
+  "hud_tiles": {
+    "base": 148,
+    "full": 149,
+    "empty": 150,
+    "font": {
+      "0": 151,
+      "1": 152,
+      "2": 153,
+      "3": 154,
+      "4": 155,
+      "5": 156,
+      "6": 157,
+      "7": 158,
+      "8": 159,
+      "9": 160,
+      "A": 161,
+      "C": 162,
+      "E": 163,
+      "G": 164,
+      "I": 165,
+      "M": 166,
+      "O": 167,
+      "P": 168,
+      "R": 169,
+      "S": 170,
+      "T": 171,
+      "V": 172,
+      "W": 173,
+      "Y": 174
+    }
+  },
+  "direction_tiles": {
+    "down": 0,
+    "up": 52,
+    "right": 100,
+    "left": 100
+  }
+}
