@@ -1,0 +1,100 @@
+{
+  "base_sha256": "36fddffe873a47ac1d4eeacac506fec6ed4d9f707026a173e3979b28dc334e86",
+  "sha256": "af2e7c3c1eb5aa71dafcc5ccca050f73f78b7b9216c5cd69605d463f2c0ec193",
+  "bytes": 32768,
+  "changed_bytes": 2972,
+  "regions": {
+    "small_boss_tiles": [
+      23344,
+      24496
+    ],
+    "dragon_idle_tiles": [
+      15616,
+      16128
+    ],
+    "dragon_move_tiles": [
+      27776,
+      28288
+    ],
+    "boss_renderer_upload": [
+      3104,
+      3984
+    ],
+    "boss_hook": [
+      2230,
+      2236
+    ],
+    "upload_hook": [
+      11072,
+      11075
+    ],
+    "spawn_upload_hook": [
+      31236,
+      31239
+    ],
+    "boss_pillar_collision": [
+      11600,
+      11984
+    ],
+    "boss_collision_hook_0x62dd": [
+      25309,
+      25312
+    ],
+    "boss_collision_hook_0x62f3": [
+      25331,
+      25334
+    ],
+    "boss_collision_hook_0x6361": [
+      25441,
+      25444
+    ],
+    "boss_collision_hook_0x637f": [
+      25471,
+      25474
+    ],
+    "boss_collision_hook_0x6393": [
+      25491,
+      25494
+    ],
+    "boss_collision_hook_0x63b1": [
+      25521,
+      25524
+    ],
+    "title": [
+      308,
+      323
+    ],
+    "checksums": [
+      333,
+      336
+    ]
+  },
+  "symbols": {
+    "load": 3104,
+    "upload": 3118,
+    "upload_small": 3142,
+    "upload_dragon": 3149,
+    "uploaded": 3165,
+    "copy": 3184,
+    "boss": 3236,
+    "moving": 3268,
+    "moving_phase": 3285,
+    "idle": 3297,
+    "phase": 3307,
+    "small_flags": 3323,
+    "dragon": 3355,
+    "small": 3389,
+    "large": 3601,
+    "boss_collision": 11600,
+    "small_collision": 11612,
+    "small_collision0": 11658,
+    "small_collision1": 11704,
+    "small_collision2": 11750,
+    "small_collision3": 11796,
+    "dragon_collision": 11798,
+    "dragon_collision0": 11844,
+    "dragon_collision1": 11890,
+    "dragon_collision2": 11936,
+    "dragon_collision3": 11982
+  }
+}
