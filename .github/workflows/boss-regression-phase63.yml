@@ -1,0 +1,45 @@
+name: Pocket Dungeon Phase 6.3 Chibi Boss Regression
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['roms/**', 'build/**', 'tests/phase63*', '.github/workflows/boss-regression-phase63.yml']
+permissions:
+  contents: read
+jobs:
+  phase63:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Rebuild and verify
+        run: |
+          mkdir -p test-results/phase63
+          python build/build_test012_4f.py --base roms/PocketDungeon-Test012.4e.1.gbc --output /tmp/4f.gbc
+          cmp /tmp/4f.gbc roms/PocketDungeon-Test012.4f.gbc
+          python build/verify_boss_4f.py --dir roms --report test-results/phase63/routines.json
+      - name: Install emulator
+        run: python -m pip install -r requirements.txt
+      - name: Boss composites and combat
+        run: python tests/phase63_boss.py --output test-results/phase63/boss
+      - name: Comparative visual regression
+        if: always()
+        run: python tests/phase63_visual.py --output test-results/phase63/visual
+      - name: Restart regression
+        if: always()
+        run: python tests/phase63_restart.py --output test-results/phase63/restart
+      - name: Publish reports
+        if: always()
+        run: |
+          for f in test-results/phase63/*/report.md; do
+            if [ -f "$f" ]; then cat "$f" >> "$GITHUB_STEP_SUMMARY"; fi
+          done
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: pocket-dungeon-phase63-results
+          path: test-results/phase63/
+          if-no-files-found: error

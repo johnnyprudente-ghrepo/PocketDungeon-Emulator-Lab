@@ -40,6 +40,10 @@ class CPU:
             pc=self.pc;o=self.byte();t=4
             if o==0x00:pass
             elif o==0xf3:pass
+            elif o==0x37:self.c=True
+            elif o in (0x80,0xb8,0xb9):
+                v=self.r[7]+self.r[0] if o==0x80 else self.r[7]-self.r[o-0xb8];self.z=(v&255)==0; self.c=v>255 if o==0x80 else v<0
+                if o==0x80:self.r[7]=v&255
             elif o in (0x01,0x11,0x21):self.setpair(o>>4,self.word());t=12
             elif o in (0x03,0x13,0x23):n=o>>4;self.setpair(n,self.pair(n)+1);t=8
             elif o in (0x0b,0x1b,0x2b):n=o>>4;self.setpair(n,self.pair(n)-1);t=8
