@@ -1,47 +1,91 @@
 {
-  "rom": "PocketDungeon-Test012.3a.gbc",
   "mode": "static",
+  "builds": {
+    "reference": {
+      "static": {
+        "sha256": true,
+        "size": true,
+        "logo": true,
+        "cgb": true,
+        "header": true,
+        "global": true
+      }
+    },
+    "candidate": {
+      "static": {
+        "sha256": true,
+        "size": true,
+        "logo": true,
+        "cgb": true,
+        "header": true,
+        "global": true
+      }
+    }
+  },
   "checks": [
     {
-      "name": "ROM SHA-256",
+      "name": "reference sha256",
       "status": "PASS",
-      "detail": "ffcfedbf65e6baa365a1b3ef853bc0239f53bec9794829d502153b0505ba97c9"
+      "detail": true
     },
     {
-      "name": "ROM size",
+      "name": "reference size",
       "status": "PASS",
-      "detail": 32768
+      "detail": true
     },
     {
-      "name": "Nintendo logo",
+      "name": "reference logo",
       "status": "PASS",
-      "detail": "48-byte header logo"
+      "detail": true
     },
     {
-      "name": "CGB compatibility",
+      "name": "reference cgb",
       "status": "PASS",
-      "detail": "0x80"
+      "detail": true
     },
     {
-      "name": "Header checksum",
+      "name": "reference header",
       "status": "PASS",
-      "detail": "0xc"
+      "detail": true
     },
     {
-      "name": "Global checksum",
+      "name": "reference global",
       "status": "PASS",
-      "detail": "8e76"
+      "detail": true
     },
     {
-      "name": "Runtime checks",
-      "status": "SKIP",
-      "detail": "Static-only mode or invalid ROM"
+      "name": "candidate sha256",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate size",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate logo",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate cgb",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate header",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate global",
+      "status": "PASS",
+      "detail": true
     }
   ],
-  "diagnostics": {},
   "summary": {
-    "PASS": 6,
-    "FAIL": 0,
-    "SKIP": 1
+    "PASS": 12,
+    "FAIL": 0
   }
 }

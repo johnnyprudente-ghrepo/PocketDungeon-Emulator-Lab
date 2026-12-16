@@ -1,20 +1,19 @@
-# Pocket Dungeon reference validation
-
+# Phase 5 comparison
 Mode: static
+{'PASS': 12, 'FAIL': 0}
+| Test | Result |
+|---|---|
+| reference sha256 | PASS |
+| reference size | PASS |
+| reference logo | PASS |
+| reference cgb | PASS |
+| reference header | PASS |
+| reference global | PASS |
+| candidate sha256 | PASS |
+| candidate size | PASS |
+| candidate logo | PASS |
+| candidate cgb | PASS |
+| candidate header | PASS |
+| candidate global | PASS |
 
-| Check | Status | Detail |
-|---|---|---|
-| ROM SHA-256 | PASS | ffcfedbf65e6baa365a1b3ef853bc0239f53bec9794829d502153b0505ba97c9 |
-| ROM size | PASS | 32768 |
-| Nintendo logo | PASS | 48-byte header logo |
-| CGB compatibility | PASS | 0x80 |
-| Header checksum | PASS | 0xc |
-| Global checksum | PASS | 8e76 |
-| Runtime checks | SKIP | Static-only mode or invalid ROM |
-
-## Diagnostics
-```json
-{}
-```
-
-Host FPS is emulator throughput, not game movement speed. OAM statistics are diagnostic, not proof of transparency or absence of flicker.
+Movement comparison uses best of three trials; obstacles/RNG can confound results. Thresholds: 90% displacement and +2 frames latency. OAM and color-zero counts are diagnostics, not proof of flicker or transparency. Host FPS is not gameplay FPS. Screenshots: reference left, candidate right. Boss tests check initialization only. See JSON for details.

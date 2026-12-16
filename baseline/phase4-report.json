@@ -1,0 +1,808 @@
+{
+  "rom": "PocketDungeon-Test012.3a.gbc",
+  "mode": "runtime",
+  "checks": [
+    {
+      "name": "ROM SHA-256",
+      "status": "PASS",
+      "detail": "ffcfedbf65e6baa365a1b3ef853bc0239f53bec9794829d502153b0505ba97c9"
+    },
+    {
+      "name": "ROM size",
+      "status": "PASS",
+      "detail": 32768
+    },
+    {
+      "name": "Nintendo logo",
+      "status": "PASS",
+      "detail": "48-byte header logo"
+    },
+    {
+      "name": "CGB compatibility",
+      "status": "PASS",
+      "detail": "0x80"
+    },
+    {
+      "name": "Header checksum",
+      "status": "PASS",
+      "detail": "0xc"
+    },
+    {
+      "name": "Global checksum",
+      "status": "PASS",
+      "detail": "8e76"
+    },
+    {
+      "name": "Headless initialization",
+      "status": "PASS",
+      "detail": "PyBoy null window"
+    },
+    {
+      "name": "Boot screen nonuniform",
+      "status": "PASS",
+      "detail": "(160, 144), 10 colors"
+    },
+    {
+      "name": "Player coordinates initialized",
+      "status": "PASS",
+      "detail": [
+        80,
+        80
+      ]
+    },
+    {
+      "name": "120-frame execution",
+      "status": "PASS",
+      "detail": "0.041 seconds"
+    },
+    {
+      "name": "OAM captured",
+      "status": "PASS",
+      "detail": "18 visible entries; diagnostic only"
+    },
+    {
+      "name": "Move right",
+      "status": "PASS",
+      "detail": "start=[80, 80], peak=23 px, first movement frame=2; collision may block movement"
+    },
+    {
+      "name": "Move left",
+      "status": "PASS",
+      "detail": "start=[80, 80], peak=23 px, first movement frame=2; collision may block movement"
+    },
+    {
+      "name": "Move up",
+      "status": "PASS",
+      "detail": "start=[80, 80], peak=23 px, first movement frame=2; collision may block movement"
+    },
+    {
+      "name": "Move down",
+      "status": "PASS",
+      "detail": "start=[80, 80], peak=23 px, first movement frame=2; collision may block movement"
+    }
+  ],
+  "diagnostics": {
+    "versions": {
+      "pyboy": "2.9.0",
+      "Pillow": "13.0.0"
+    },
+    "host_fps": 2947.25,
+    "sprites": {
+      "height": 8,
+      "visible_count": 18,
+      "peak_scanline_oam_entries": 9,
+      "scanlines_over_10": 0,
+      "entries": [
+        {
+          "slot": 0,
+          "y": 64,
+          "x": 72,
+          "tile": 64,
+          "flags": 0
+        },
+        {
+          "slot": 1,
+          "y": 64,
+          "x": 72,
+          "tile": 5,
+          "flags": 0
+        },
+        {
+          "slot": 2,
+          "y": 64,
+          "x": 72,
+          "tile": 5,
+          "flags": 0
+        },
+        {
+          "slot": 3,
+          "y": 64,
+          "x": 72,
+          "tile": 5,
+          "flags": 0
+        },
+        {
+          "slot": 4,
+          "y": 1,
+          "x": 8,
+          "tile": 4,
+          "flags": 4
+        },
+        {
+          "slot": 5,
+          "y": 1,
+          "x": 18,
+          "tile": 100,
+          "flags": 4
+        },
+        {
+          "slot": 6,
+          "y": 1,
+          "x": 28,
+          "tile": 100,
+          "flags": 4
+        },
+        {
+          "slot": 7,
+          "y": 1,
+          "x": 38,
+          "tile": 100,
+          "flags": 4
+        },
+        {
+          "slot": 8,
+          "y": 1,
+          "x": 48,
+          "tile": 100,
+          "flags": 4
+        },
+        {
+          "slot": 9,
+          "y": 9,
+          "x": 8,
+          "tile": 21,
+          "flags": 0
+        },
+        {
+          "slot": 10,
+          "y": 9,
+          "x": 17,
+          "tile": 10,
+          "flags": 0
+        },
+        {
+          "slot": 11,
+          "y": 9,
+          "x": 26,
+          "tile": 10,
+          "flags": 0
+        },
+        {
+          "slot": 12,
+          "y": 9,
+          "x": 44,
+          "tile": 22,
+          "flags": 0
+        },
+        {
+          "slot": 13,
+          "y": 9,
+          "x": 53,
+          "tile": 11,
+          "flags": 0
+        },
+        {
+          "slot": 14,
+          "y": 9,
+          "x": 71,
+          "tile": 23,
+          "flags": 0
+        },
+        {
+          "slot": 15,
+          "y": 9,
+          "x": 80,
+          "tile": 10,
+          "flags": 0
+        },
+        {
+          "slot": 16,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 17,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 18,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 19,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 20,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 21,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 22,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 23,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 24,
+          "y": 9,
+          "x": 107,
+          "tile": 29,
+          "flags": 0
+        },
+        {
+          "slot": 25,
+          "y": 9,
+          "x": 116,
+          "tile": 11,
+          "flags": 0
+        },
+        {
+          "slot": 26,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 27,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 28,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 29,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 30,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 31,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 32,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 33,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 34,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 35,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 36,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 37,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 38,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        },
+        {
+          "slot": 39,
+          "y": -16,
+          "x": -8,
+          "tile": 0,
+          "flags": 0
+        }
+      ]
+    },
+    "right": {
+      "start": [
+        80,
+        80
+      ],
+      "samples": [
+        [
+          80,
+          80
+        ],
+        [
+          81,
+          80
+        ],
+        [
+          82,
+          80
+        ],
+        [
+          83,
+          80
+        ],
+        [
+          84,
+          80
+        ],
+        [
+          85,
+          80
+        ],
+        [
+          86,
+          80
+        ],
+        [
+          87,
+          80
+        ],
+        [
+          88,
+          80
+        ],
+        [
+          89,
+          80
+        ],
+        [
+          90,
+          80
+        ],
+        [
+          91,
+          80
+        ],
+        [
+          92,
+          80
+        ],
+        [
+          93,
+          80
+        ],
+        [
+          94,
+          80
+        ],
+        [
+          95,
+          80
+        ],
+        [
+          96,
+          80
+        ],
+        [
+          97,
+          80
+        ],
+        [
+          98,
+          80
+        ],
+        [
+          99,
+          80
+        ],
+        [
+          100,
+          80
+        ],
+        [
+          101,
+          80
+        ],
+        [
+          102,
+          80
+        ],
+        [
+          103,
+          80
+        ]
+      ],
+      "first_positive_frame": 2,
+      "peak_displacement_px": 23
+    },
+    "left": {
+      "start": [
+        80,
+        80
+      ],
+      "samples": [
+        [
+          80,
+          80
+        ],
+        [
+          79,
+          80
+        ],
+        [
+          78,
+          80
+        ],
+        [
+          77,
+          80
+        ],
+        [
+          76,
+          80
+        ],
+        [
+          75,
+          80
+        ],
+        [
+          74,
+          80
+        ],
+        [
+          73,
+          80
+        ],
+        [
+          72,
+          80
+        ],
+        [
+          71,
+          80
+        ],
+        [
+          70,
+          80
+        ],
+        [
+          69,
+          80
+        ],
+        [
+          68,
+          80
+        ],
+        [
+          67,
+          80
+        ],
+        [
+          66,
+          80
+        ],
+        [
+          65,
+          80
+        ],
+        [
+          64,
+          80
+        ],
+        [
+          63,
+          80
+        ],
+        [
+          62,
+          80
+        ],
+        [
+          61,
+          80
+        ],
+        [
+          60,
+          80
+        ],
+        [
+          59,
+          80
+        ],
+        [
+          58,
+          80
+        ],
+        [
+          57,
+          80
+        ]
+      ],
+      "first_positive_frame": 2,
+      "peak_displacement_px": 23
+    },
+    "up": {
+      "start": [
+        80,
+        80
+      ],
+      "samples": [
+        [
+          80,
+          80
+        ],
+        [
+          80,
+          79
+        ],
+        [
+          80,
+          78
+        ],
+        [
+          80,
+          77
+        ],
+        [
+          80,
+          76
+        ],
+        [
+          80,
+          75
+        ],
+        [
+          80,
+          74
+        ],
+        [
+          80,
+          73
+        ],
+        [
+          80,
+          72
+        ],
+        [
+          80,
+          71
+        ],
+        [
+          80,
+          70
+        ],
+        [
+          80,
+          69
+        ],
+        [
+          80,
+          68
+        ],
+        [
+          80,
+          67
+        ],
+        [
+          80,
+          66
+        ],
+        [
+          80,
+          65
+        ],
+        [
+          80,
+          64
+        ],
+        [
+          80,
+          63
+        ],
+        [
+          80,
+          62
+        ],
+        [
+          80,
+          61
+        ],
+        [
+          80,
+          60
+        ],
+        [
+          80,
+          59
+        ],
+        [
+          80,
+          58
+        ],
+        [
+          80,
+          57
+        ]
+      ],
+      "first_positive_frame": 2,
+      "peak_displacement_px": 23
+    },
+    "down": {
+      "start": [
+        80,
+        80
+      ],
+      "samples": [
+        [
+          80,
+          80
+        ],
+        [
+          80,
+          81
+        ],
+        [
+          80,
+          82
+        ],
+        [
+          80,
+          83
+        ],
+        [
+          80,
+          84
+        ],
+        [
+          80,
+          85
+        ],
+        [
+          80,
+          86
+        ],
+        [
+          80,
+          87
+        ],
+        [
+          80,
+          88
+        ],
+        [
+          80,
+          89
+        ],
+        [
+          80,
+          90
+        ],
+        [
+          80,
+          91
+        ],
+        [
+          80,
+          92
+        ],
+        [
+          80,
+          93
+        ],
+        [
+          80,
+          94
+        ],
+        [
+          80,
+          95
+        ],
+        [
+          80,
+          96
+        ],
+        [
+          80,
+          97
+        ],
+        [
+          80,
+          98
+        ],
+        [
+          80,
+          99
+        ],
+        [
+          80,
+          100
+        ],
+        [
+          80,
+          101
+        ],
+        [
+          80,
+          102
+        ],
+        [
+          80,
+          103
+        ]
+      ],
+      "first_positive_frame": 2,
+      "peak_displacement_px": 23
+    }
+  },
+  "summary": {
+    "PASS": 15,
+    "FAIL": 0,
+    "SKIP": 0
+  }
+}
