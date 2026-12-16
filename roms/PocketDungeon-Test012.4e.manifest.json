@@ -1,0 +1,183 @@
+{
+  "base_sha256": "08610199ff42ef2a2cb222a67bed5708761543fb984f887e06de23f57ba5fff4",
+  "sha256": "d8f84101752e5e712d9fbc878a3acd4dc4cedcdbc6fa619ab347ed5a75b5e93d",
+  "bytes": 32768,
+  "changed_bytes": 740,
+  "regions": {
+    "shorter_budget_clear": [
+      2069,
+      2070
+    ],
+    "effect_priority": [
+      2355,
+      2487
+    ],
+    "nonzero_hud_background": [
+      15184,
+      15616
+    ],
+    "hud_dark_color1": [
+      11116,
+      11121
+    ],
+    "hud_priority": [
+      11145,
+      11146
+    ],
+    "arm_motion_0_0_1": [
+      6464,
+      6528
+    ],
+    "arm_motion_0_0_2": [
+      6528,
+      6592
+    ],
+    "arm_motion_0_1_1": [
+      6656,
+      6720
+    ],
+    "arm_motion_0_1_2": [
+      6720,
+      6784
+    ],
+    "arm_motion_0_2_1": [
+      6848,
+      6912
+    ],
+    "arm_motion_0_2_2": [
+      6912,
+      6976
+    ],
+    "arm_motion_0_3_1": [
+      7040,
+      7104
+    ],
+    "arm_motion_0_3_2": [
+      7104,
+      7168
+    ],
+    "arm_motion_1_0_1": [
+      7232,
+      7296
+    ],
+    "arm_motion_1_0_2": [
+      7296,
+      7360
+    ],
+    "arm_motion_1_1_1": [
+      7424,
+      7488
+    ],
+    "arm_motion_1_1_2": [
+      7488,
+      7552
+    ],
+    "arm_motion_1_2_1": [
+      7616,
+      7680
+    ],
+    "arm_motion_1_2_2": [
+      7680,
+      7744
+    ],
+    "arm_motion_1_3_1": [
+      7808,
+      7872
+    ],
+    "arm_motion_1_3_2": [
+      7872,
+      7936
+    ],
+    "arm_motion_2_0_1": [
+      14413,
+      14477
+    ],
+    "arm_motion_2_0_2": [
+      14477,
+      14541
+    ],
+    "arm_motion_2_1_1": [
+      14605,
+      14669
+    ],
+    "arm_motion_2_1_2": [
+      14669,
+      14733
+    ],
+    "arm_motion_2_2_1": [
+      14797,
+      14861
+    ],
+    "arm_motion_2_2_2": [
+      14861,
+      14925
+    ],
+    "arm_motion_2_3_1": [
+      14989,
+      15053
+    ],
+    "arm_motion_2_3_2": [
+      15053,
+      15117
+    ],
+    "menu_palette_wrappers": [
+      2816,
+      2996
+    ],
+    "direction_copy_blocks": [
+      11085,
+      11088
+    ],
+    "hud_copy_blocks": [
+      11097,
+      11100
+    ],
+    "direction_fast_copy": [
+      11088,
+      11091
+    ],
+    "hud_fast_copy": [
+      11100,
+      11103
+    ],
+    "boss_priority_hook": [
+      31520,
+      31528
+    ],
+    "opaque_boss_meter_background": [
+      32048,
+      32192
+    ],
+    "fast_menu_fill_hook": [
+      20662,
+      20677
+    ],
+    "menu_palette_hook": [
+      20656,
+      20659
+    ],
+    "restore_palette_hook": [
+      27513,
+      27516
+    ],
+    "title": [
+      308,
+      323
+    ],
+    "checksums": [
+      333,
+      336
+    ]
+  },
+  "symbols": {
+    "menu": 2816,
+    "load": 2856,
+    "reset_bottom": 2902,
+    "boss_attrs": 2911,
+    "boss_loop": 2913,
+    "menu_fill": 2923,
+    "fill_loop": 2930,
+    "fast_copy": 2944,
+    "copy_loop": 2944
+  }
+}

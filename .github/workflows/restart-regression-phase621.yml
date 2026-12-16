@@ -1,0 +1,49 @@
+name: Pocket Dungeon Phase 6.2.1 Victory Restart Regression
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'roms/**'
+      - 'build/**'
+      - 'tests/phase621*'
+      - '.github/workflows/restart-regression-phase621.yml'
+permissions:
+  contents: read
+jobs:
+  phase621:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Rebuild and compare
+        run: |
+          mkdir -p test-results/phase621
+          python build/build_test012_4e_1.py --base roms/PocketDungeon-Test012.4e.gbc --output /tmp/PocketDungeon-Test012.4e.1.gbc
+          cmp /tmp/PocketDungeon-Test012.4e.1.gbc roms/PocketDungeon-Test012.4e.1.gbc
+      - name: Static validation
+        run: python tests/phase621_restart.py --static-only --output test-results/phase621/static
+      - name: Isolated restart verification
+        run: python build/verify_restart.py --dir roms --report test-results/phase621/routines.json
+      - name: Install pinned emulator dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Restart regression
+        run: python tests/phase621_restart.py --output test-results/phase621/restart
+      - name: Visual regression
+        if: always()
+        run: python tests/phase621_visual.py --output test-results/phase621/visual
+      - name: Publish reports
+        if: always()
+        run: |
+          for f in test-results/phase621/*/report.md; do
+            if [ -f "$f" ]; then cat "$f" >> "$GITHUB_STEP_SUMMARY"; fi
+          done
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: pocket-dungeon-phase621-results
+          path: test-results/phase621/
+          if-no-files-found: error

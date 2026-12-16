@@ -1,0 +1,20 @@
+{
+  "scope": "isolated dispatch instructions, not full game",
+  "checks": [
+    "cold boot clears warm marker",
+    "cold diagnostic path retained",
+    "terminal initial arming False",
+    "fresh START selects warm initialization False",
+    "warm RNG retry False/0",
+    "warm RNG retry False/1",
+    "warm RNG retry False/2",
+    "terminal initial arming True",
+    "held START ignored",
+    "release arms restart",
+    "fresh START selects warm initialization True",
+    "warm RNG retry True/0",
+    "warm RNG retry True/1",
+    "warm RNG retry True/2"
+  ],
+  "PASS": 14
+}

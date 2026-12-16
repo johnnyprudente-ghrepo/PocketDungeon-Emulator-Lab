@@ -1,0 +1,19 @@
+{
+  "baseline_room_upload_t_cycles": 104076,
+  "candidate_room_upload_t_cycles": 50952,
+  "baseline_worst_renderer_t_cycles": 28292,
+  "priority_fixture": "PASS",
+  "menu_fill_t_cycles": 10280,
+  "hud_nonzero_pixels": true,
+  "boss_priority": true,
+  "status": "PASS",
+  "scope": "isolated machine-code routines; NOT full ROM emulation",
+  "synthetic_frames": 600,
+  "max_scanline_sprites": 10,
+  "worst_renderer_t_cycles": 27412,
+  "capacity_limited_synthetic_frames": 508,
+  "actor_composites": "complete in 600 synthetic cases",
+  "hud": "banked graphics, map attributes, dynamic values and menu cleanup checked",
+  "terminal": "game-over/victory writes stayed outside simulated mode 3; no LCD off",
+  "sha256": "d8f84101752e5e712d9fbc878a3acd4dc4cedcdbc6fa619ab347ed5a75b5e93d"
+}

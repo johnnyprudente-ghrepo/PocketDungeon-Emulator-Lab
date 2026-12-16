@@ -1,0 +1,50 @@
+name: Pocket Dungeon Phase 6.2 Visual Polish Regression
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'roms/**'
+      - 'tests/phase62_visual.py'
+      - 'tests/test_phase62_helpers.py'
+      - 'build/**'
+      - 'requirements.txt'
+      - '.github/workflows/visual-regression-phase62.yml'
+permissions:
+  contents: read
+jobs:
+  phase62:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Rebuild and compare ROM
+        run: |
+          mkdir -p test-results/phase62
+          python build/build_test012_4e.py --base roms/PocketDungeon-Test012.4d.gbc --output /tmp/PocketDungeon-Test012.4e.gbc
+          cmp /tmp/PocketDungeon-Test012.4e.gbc roms/PocketDungeon-Test012.4e.gbc
+      - name: Static validation
+        run: python tests/phase62_visual.py --static-only --output test-results/phase62/static
+      - name: Isolated renderer and priority verification
+        run: python build/verify_render_routines_4e.py --dir roms --report test-results/phase62/routines.json
+      - name: Test visual helpers
+        run: python -m unittest discover -s tests -p 'test_phase62_helpers.py' -v
+      - name: Install pinned dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Comparative runtime regression
+        run: python tests/phase62_visual.py --output test-results/phase62/runtime
+      - name: Publish summary
+        if: always()
+        run: |
+          for f in test-results/phase62/static/report.md test-results/phase62/runtime/report.md; do
+            if [ -f "$f" ]; then cat "$f" >> "$GITHUB_STEP_SUMMARY"; fi
+          done
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: pocket-dungeon-phase62-results
+          path: test-results/phase62/
+          if-no-files-found: error

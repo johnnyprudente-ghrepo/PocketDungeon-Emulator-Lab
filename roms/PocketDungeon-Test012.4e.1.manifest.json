@@ -1,0 +1,45 @@
+{
+  "base_sha256": "d8f84101752e5e712d9fbc878a3acd4dc4cedcdbc6fa619ab347ed5a75b5e93d",
+  "sha256": "36fddffe873a47ac1d4eeacac506fec6ed4d9f707026a173e3979b28dc334e86",
+  "bytes": 32768,
+  "changed_bytes": 93,
+  "regions": {
+    "restart_dispatch": [
+      3008,
+      3097
+    ],
+    "cold_hook": [
+      257,
+      260
+    ],
+    "terminal_entry_hook": [
+      10955,
+      10958
+    ],
+    "poll_hook": [
+      11049,
+      11052
+    ],
+    "diagnostic_hook": [
+      26368,
+      26371
+    ],
+    "title": [
+      308,
+      323
+    ],
+    "checksums": [
+      333,
+      336
+    ]
+  },
+  "symbols": {
+    "cold": 3008,
+    "terminal_entry": 3014,
+    "store_armed": 3037,
+    "draw": 3039,
+    "poll": 3042,
+    "pressed": 3062,
+    "diagnostic": 3078
+  }
+}
