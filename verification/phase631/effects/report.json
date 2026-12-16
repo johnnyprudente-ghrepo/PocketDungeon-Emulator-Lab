@@ -1,0 +1,82 @@
+{
+  "mode": "static",
+  "checks": [
+    {
+      "name": "previous sha256",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous size",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous logo",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous cgb",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous header",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous global",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate sha256",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate size",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate logo",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate cgb",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate header",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate global",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "Full emulator execution",
+      "status": "SKIP",
+      "detail": "static only"
+    }
+  ],
+  "details": {},
+  "limitations": [
+    "WRAM fixtures isolate actual renderer; no unassisted loot acquisition or combat damage claimed.",
+    "Opaque overlap from other sprites excluded; exact zero-index pixels outside overlap must remain unchanged.",
+    "Color coincidence permitted only within fixed 85% opaque coverage threshold."
+  ],
+  "summary": {
+    "PASS": 12,
+    "FAIL": 0,
+    "REVIEW": 0,
+    "SKIP": 1
+  }
+}

@@ -1,45 +1,59 @@
-name: Pocket Dungeon Phase 6.3 Chibi Boss Regression
+name: Pocket Dungeon Phase 6.3.1 Automated Regression Correction
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['roms/**', 'build/**', 'tests/phase63*', '.github/workflows/boss-regression-phase63.yml']
+    paths: ['roms/**', 'ROM-SHA256SUMS.txt', 'requirements.txt', 'build/**', 'tests/phase63*', 'tests/test_phase631_helpers.py', 'fixtures/phase63-ci/**', '.github/workflows/boss-regression-phase63.yml']
 permissions:
   contents: read
 jobs:
-  phase63:
+  phase631:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Rebuild and verify
+      - name: Verify both locked ROMs and rebuild candidate
         run: |
-          mkdir -p test-results/phase63
+          mkdir -p test-results/phase631
+          sha256sum -c ROM-SHA256SUMS.txt
           python build/build_test012_4f.py --base roms/PocketDungeon-Test012.4e.1.gbc --output /tmp/4f.gbc
           cmp /tmp/4f.gbc roms/PocketDungeon-Test012.4f.gbc
-          python build/verify_boss_4f.py --dir roms --report test-results/phase63/routines.json
+          python build/verify_boss_4f.py --dir roms --report test-results/phase631/routines.json
       - name: Install emulator
         run: python -m pip install -r requirements.txt
-      - name: Boss composites and combat
-        run: python tests/phase63_boss.py --output test-results/phase63/boss
-      - name: Comparative visual regression
+      - name: Synchronization and route helper unit tests
+        run: |
+          set -o pipefail
+          python tests/test_phase631_helpers.py 2>&1 | tee test-results/phase631/helpers.log
+      - name: Boss combat, all animation masks and edge diagnostics
         if: always()
-        run: python tests/phase63_visual.py --output test-results/phase63/visual
-      - name: Restart regression
+        run: python tests/phase631_boss.py --output test-results/phase631/boss
+      - name: Deterministic sword and loot visibility
         if: always()
-        run: python tests/phase63_restart.py --output test-results/phase63/restart
-      - name: Publish reports
+        run: python tests/phase631_effects.py --output test-results/phase631/effects
+      - name: Natural doorway passage and redraw
+        if: always()
+        run: python tests/phase631_doors.py --output test-results/phase631/doors
+      - name: Comparative visual regression (retained Phase 6.3)
+        if: always()
+        run: python tests/phase63_visual.py --output test-results/phase631/visual
+      - name: Restart regression (retained Phase 6.3)
+        if: always()
+        run: python tests/phase63_restart.py --output test-results/phase631/restart
+      - name: Confirm ROMs unchanged after testing
+        if: always()
+        run: sha256sum -c ROM-SHA256SUMS.txt
+      - name: Publish results and review findings
         if: always()
         run: |
-          for f in test-results/phase63/*/report.md; do
-            if [ -f "$f" ]; then cat "$f" >> "$GITHUB_STEP_SUMMARY"; fi
-          done
+          python tests/phase631_summary.py --root test-results/phase631
+          cat test-results/phase631/summary.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v6
         if: always()
         with:
-          name: pocket-dungeon-phase63-results
-          path: test-results/phase63/
+          name: pocket-dungeon-phase631-results
+          path: test-results/phase631/
           if-no-files-found: error
