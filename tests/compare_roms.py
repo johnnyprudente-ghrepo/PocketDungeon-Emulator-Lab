@@ -31,7 +31,7 @@ def run(path,out):
   t=time.perf_counter();tick(p,120);result['host_fps']=120/max(time.perf_counter()-t,1e-9)
   frames=[]; prev=None
   for i in range(60):
-   tick(p);im=snap(p,f'idle-{i:02}');s=oam(p);s['changed_pixels']=0 if prev is None else sum(v!=(0,0,0) for v in ImageChops.difference(prev,im).getdata());prev=im;frames.append(s)
+   tick(p);im=snap(p,f'idle-{i:02}');s=oam(p);s['changed_pixels']=0 if prev is None else sum(v!=(0,0,0) for v in ImageChops.difference(prev,im).get_flattened_data());prev=im;frames.append(s)
   result['idle_frames']=frames
   result['sprite_summary']={'peak':max(s['peak'] for s in frames),'frames_over_limit':sum(s['over']>0 for s in frames),'visible_min':min(s['visible'] for s in frames),'visible_max':max(s['visible'] for s in frames)}
   # Inspect actual VRAM tile indices through PyBoy bank override. Color 0 is transparent for OBJ; counts do not prove compositing correctness.

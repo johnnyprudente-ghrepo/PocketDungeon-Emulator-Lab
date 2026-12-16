@@ -1,0 +1,56 @@
+{
+  "reference": [
+    {
+      "frame": 48,
+      "colors": 10,
+      "white": false
+    },
+    {
+      "frame": 49,
+      "colors": 1,
+      "white": true
+    },
+    {
+      "frame": 50,
+      "colors": 1,
+      "white": true
+    },
+    {
+      "frame": 51,
+      "colors": 1,
+      "white": true
+    },
+    {
+      "frame": 52,
+      "colors": 4,
+      "white": false
+    }
+  ],
+  "candidate": [
+    {
+      "frame": 49,
+      "colors": 10,
+      "white": false
+    },
+    {
+      "frame": 50,
+      "colors": 1,
+      "white": true
+    },
+    {
+      "frame": 51,
+      "colors": 1,
+      "white": true
+    },
+    {
+      "frame": 52,
+      "colors": 1,
+      "white": true
+    },
+    {
+      "frame": 53,
+      "colors": 4,
+      "white": false
+    }
+  ]
+}

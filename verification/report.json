@@ -1,27 +1,5 @@
 {
   "mode": "static",
-  "builds": {
-    "reference": {
-      "static": {
-        "sha256": true,
-        "size": true,
-        "logo": true,
-        "cgb": true,
-        "header": true,
-        "global": true
-      }
-    },
-    "candidate": {
-      "static": {
-        "sha256": true,
-        "size": true,
-        "logo": true,
-        "cgb": true,
-        "header": true,
-        "global": true
-      }
-    }
-  },
   "checks": [
     {
       "name": "reference sha256",
@@ -84,8 +62,31 @@
       "detail": true
     }
   ],
+  "builds": {
+    "reference": {
+      "static": {
+        "sha256": true,
+        "size": true,
+        "logo": true,
+        "cgb": true,
+        "header": true,
+        "global": true
+      }
+    },
+    "candidate": {
+      "static": {
+        "sha256": true,
+        "size": true,
+        "logo": true,
+        "cgb": true,
+        "header": true,
+        "global": true
+      }
+    }
+  },
   "summary": {
     "PASS": 12,
-    "FAIL": 0
+    "FAIL": 0,
+    "REVIEW": 0
   }
 }
