@@ -1,0 +1,38 @@
+name: Pocket Dungeon Reference ROM Validation
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'roms/**'
+      - 'tests/reference_validation.py'
+      - 'requirements.txt'
+      - '.github/workflows/rom-validation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Validate reference ROM
+        run: python tests/reference_validation.py
+      - name: Publish summary
+        if: always()
+        run: |
+          if [ -f test-results/reference/report.md ]; then
+            cat test-results/reference/report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pocket-dungeon-reference-results
+          path: test-results/reference/
+          if-no-files-found: warn

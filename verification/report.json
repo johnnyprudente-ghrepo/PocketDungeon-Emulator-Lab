@@ -1,0 +1,47 @@
+{
+  "rom": "PocketDungeon-Test012.3a.gbc",
+  "mode": "static",
+  "checks": [
+    {
+      "name": "ROM SHA-256",
+      "status": "PASS",
+      "detail": "ffcfedbf65e6baa365a1b3ef853bc0239f53bec9794829d502153b0505ba97c9"
+    },
+    {
+      "name": "ROM size",
+      "status": "PASS",
+      "detail": 32768
+    },
+    {
+      "name": "Nintendo logo",
+      "status": "PASS",
+      "detail": "48-byte header logo"
+    },
+    {
+      "name": "CGB compatibility",
+      "status": "PASS",
+      "detail": "0x80"
+    },
+    {
+      "name": "Header checksum",
+      "status": "PASS",
+      "detail": "0xc"
+    },
+    {
+      "name": "Global checksum",
+      "status": "PASS",
+      "detail": "8e76"
+    },
+    {
+      "name": "Runtime checks",
+      "status": "SKIP",
+      "detail": "Static-only mode or invalid ROM"
+    }
+  ],
+  "diagnostics": {},
+  "summary": {
+    "PASS": 6,
+    "FAIL": 0,
+    "SKIP": 1
+  }
+}
