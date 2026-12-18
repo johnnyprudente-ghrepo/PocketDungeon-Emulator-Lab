@@ -1,0 +1,21 @@
+{
+  "phase80a/MANUAL-ACCEPTANCE-014A.md": "ae513f0b705d41d0ea53cfad007cbc710228ed71bb3392f18eb4b38324c56913",
+  "phase80a/PHASE80A.md": "d05dfd0112c0844deaa04418dec75a19c83146375889090758351b011c5ac13e",
+  "phase80a/ROM-SHA256SUMS-014A.txt": "b133540550733dd9ce2bddb4ca73b2de57e67bac1fae776369fa21fc4679b774",
+  "phase80a/Test014-A-README.md": "d26e16a3ea749c3c1385b3a7a0bee9ac25e35b3f980177c5146a211debfda28f",
+  "phase80a/frozen-phase70-identities.json": "713f78c8241d18305044c88b40a4287cbf8d09cfc31ed708749968aecc5851be",
+  "phase80a/requirements-phase80.txt": "fd159d73706b961cf9a2816725c8442b0646875e9cf0354e76a81f92e6bf70d2",
+  "phase80a/roms/PocketDungeon-Test013.gbc": "5a95788562e7df1ba45b48c4d4e42c9823decde786902be3b9c84cab74833d25",
+  "phase80a/roms/PocketDungeon-Test014-A.gbc": "4ac6236382ffd2838806da60dbccca5215bc015755879e919c5ea0109a780e7d",
+  "phase80a/roms/PocketDungeon-Test014-A.manifest.json": "df359e3a06af0fa7b1b481c9d0cea70f3b9c2562e53e838631beae1f8115eacd",
+  "phase80a/run_phase80a.py": "48a0e492e24756b36257705f0a1d88ff307ca895dcbf35fdbd7cbf0f4c29f438",
+  "phase80a/tests/phase80a_frozen.py": "f0c8c9a4f6095192f98c50baf7573cca2f10d9dd8b491665c9c7b287c269e9d5",
+  "phase80a/tests/phase80a_integrity.py": "8eb10caefa85feabff289f28e2823ea947cab42c4e41aa39c9f7c901e141bb49",
+  "phase80a/tests/phase80a_pause.py": "0f147fd4ffda92e184d216cdfd89b7506706f4a37e676e09a7c33b01471ccc0a",
+  "phase80a/tests/phase80a_persistence.py": "805159202e47a043c21c463380b0884b1a5f855a4330dd3959490f75f68b65f8",
+  "phase80a/tests/phase80a_summary.py": "3b61b9d3ae9b5eadc5bcee14c03f51b7c9a8adbf86377718c16ad1dbba866675",
+  "phase80a/tools/build_test014a.py": "0cacfd590fcc99b99dceaa2adc5c4926fb8253e263ad6f080708e47e030f734c",
+  ".github/workflows/pause-phase80a.yml": "312306dc3896d913006d69e7aa67929969344b3063dbf413e94eadd37835c1d6",
+  "phase80a/local-verification/summary.json": "b95a415b3a9f08052968251af2523fc5b69e9f59d2638b8d73dc1d29cb1c00f8",
+  "phase80a/local-verification/summary.md": "f79ef0466eb4b9a33f736ea963467666909a721028f412431a00453b31d62873"
+}
