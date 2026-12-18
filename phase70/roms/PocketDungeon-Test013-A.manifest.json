@@ -1,0 +1,98 @@
+{
+  "build": "Test013-A cartridge persistence prototype",
+  "base_sha256": "c07abdf152004ea4b144541337fab688f261aea4065d82d1ca873ea66e657b45",
+  "sha256": "8e4601fad4310b996bd9f2344c7286e497bc4456ce294e266caae2de774edb3c",
+  "rom_bytes": 65536,
+  "cartridge_type": "MBC5+RAM+BATTERY",
+  "header": {
+    "0143": 128,
+    "0147": 27,
+    "0148": 1,
+    "0149": 2
+  },
+  "sram_bytes": 8192,
+  "rom_banks": 4,
+  "legacy_bank1_exact": true,
+  "regions": {
+    "cold_entry_only": [
+      257,
+      260
+    ],
+    "fixed_bank_trampoline": [
+      16256,
+      16315
+    ],
+    "bank2_probe_journal": [
+      32768,
+      33780
+    ],
+    "bank3_return_probe": [
+      49152,
+      49155
+    ],
+    "title_header": [
+      308,
+      323
+    ],
+    "mbc5_battery_ram_header": [
+      327,
+      330
+    ],
+    "checksums": [
+      333,
+      336
+    ]
+  },
+  "altered_legacy_bytes": 61,
+  "symbols_cpu": {
+    "trampoline": 16256,
+    "probe": 16384,
+    "read_slots": 16433,
+    "maybe_write": 16457,
+    "not_production_a": 16504,
+    "not_production_b": 16544,
+    "done": 16547,
+    "wait_release": 16558,
+    "restore_joy": 16588,
+    "scan": 16614,
+    "only_b": 16737,
+    "select_b": 16742,
+    "select_a": 16753,
+    "copy_seq": 16761,
+    "valid_a": 16770,
+    "valid_b": 16899,
+    "invalid": 17028,
+    "write_probe": 17030,
+    "target_ready": 17042,
+    "incremented": 17136,
+    "check_selected": 17278,
+    "write_fail": 17291,
+    "copy": 17300,
+    "equal": 17308,
+    "crc32": 17318,
+    "crc_byte": 17327,
+    "crc_bit": 17336,
+    "crc_no_poly": 17372
+  },
+  "probe": {
+    "magic": "PDPB",
+    "mailbox": "0xcf80",
+    "status": "0xcf84",
+    "slot": "0xcf85",
+    "sequence": "0xcf86",
+    "bank3_signature": "0xcf8c",
+    "record_bytes": 21,
+    "slot_offsets": [
+      0,
+      4096
+    ],
+    "command": "exact B+SELECT held at cold boot, no other keys",
+    "status_values": {
+      "0": "no valid record",
+      "1": "valid read",
+      "2": "write verified",
+      "3": "write failed"
+    }
+  },
+  "scope": "cold boot banking and synthetic journal only; no gameplay saves, title menu, continue or SRAM writes during legacy gameplay"
+}

@@ -1,0 +1,2 @@
+c07abdf152004ea4b144541337fab688f261aea4065d82d1ca873ea66e657b45  roms/PocketDungeon-Test012.4f.1.gbc
+8e4601fad4310b996bd9f2344c7286e497bc4456ce294e266caae2de774edb3c  roms/PocketDungeon-Test013-A.gbc

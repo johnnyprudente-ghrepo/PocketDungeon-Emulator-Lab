@@ -1,0 +1,90 @@
+[
+  {
+    "boss": "Slime King",
+    "original_ci": {
+      "zeros": 234,
+      "zero_changed": 0,
+      "opaque": 342,
+      "opaque_changed": 342
+    },
+    "aligned": {
+      "errors": 0,
+      "transparent_pixels_changed": 0,
+      "opaque_pixels_unchanged": 0,
+      "outside_boss_pixels": 0,
+      "phase": 2,
+      "x": 64,
+      "y": 32,
+      "changed_pixels": 342
+    },
+    "positions_reproducing_original_counts": [
+      {
+        "phase": 2,
+        "x": 64,
+        "y": 32
+      }
+    ]
+  },
+  {
+    "boss": "Dark Knight",
+    "original_ci": {
+      "zeros": 197,
+      "zero_changed": 26,
+      "opaque": 379,
+      "opaque_changed": 353
+    },
+    "aligned": {
+      "errors": 0,
+      "transparent_pixels_changed": 0,
+      "opaque_pixels_unchanged": 0,
+      "outside_boss_pixels": 0,
+      "phase": 2,
+      "x": 64,
+      "y": 32,
+      "changed_pixels": 379
+    },
+    "positions_reproducing_original_counts": [
+      {
+        "phase": 2,
+        "x": 64,
+        "y": 31
+      },
+      {
+        "phase": 2,
+        "x": 64,
+        "y": 33
+      },
+      {
+        "phase": 3,
+        "x": 64,
+        "y": 31
+      }
+    ]
+  },
+  {
+    "boss": "Inferno Dragon",
+    "original_ci": {
+      "zeros": 322,
+      "zero_changed": 33,
+      "opaque": 702,
+      "opaque_changed": 669
+    },
+    "aligned": {
+      "errors": 0,
+      "transparent_pixels_changed": 0,
+      "opaque_pixels_unchanged": 0,
+      "outside_boss_pixels": 0,
+      "phase": 2,
+      "x": 60,
+      "y": 29,
+      "changed_pixels": 702
+    },
+    "positions_reproducing_original_counts": [
+      {
+        "phase": 2,
+        "x": 60,
+        "y": 30
+      }
+    ]
+  }
+]
