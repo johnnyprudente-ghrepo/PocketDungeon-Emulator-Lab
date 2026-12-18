@@ -1,0 +1,122 @@
+{
+  "moss": {
+    "decorative_wall_tile_2bpp": "ffff10ff10ffffff02ff629f3ac7ffff",
+    "name": "Mossbound Ruins",
+    "bg0_rgb": [
+      [
+        48,
+        64,
+        48
+      ],
+      [
+        72,
+        88,
+        56
+      ],
+      [
+        184,
+        200,
+        144
+      ],
+      [
+        24,
+        32,
+        24
+      ]
+    ],
+    "bg0_rgb555": [
+      6406,
+      7529,
+      19255,
+      3203
+    ],
+    "decorative_floor_tile_2bpp": "0000400004001c003000100020000000",
+    "room_reference": "293",
+    "encounter": [
+      "slime",
+      "bat",
+      "skeleton"
+    ],
+    "notes": "Same floor/wall/door geometry; decorative tile must remain walkable. Native composite concept, not new ROM output."
+  },
+  "crypt": {
+    "decorative_wall_tile_2bpp": "ffff14fb1cf3ffff42bf42bf02ffffff",
+    "name": "Moonstone Crypt",
+    "bg0_rgb": [
+      [
+        56,
+        56,
+        80
+      ],
+      [
+        80,
+        88,
+        112
+      ],
+      [
+        176,
+        192,
+        216
+      ],
+      [
+        24,
+        24,
+        40
+      ]
+    ],
+    "bg0_rgb555": [
+      10471,
+      14698,
+      28438,
+      5219
+    ],
+    "decorative_floor_tile_2bpp": "0000500018000c000e00020020000000",
+    "room_reference": ".",
+    "encounter": [
+      "bat",
+      "bat",
+      "skeleton"
+    ],
+    "notes": "Same floor/wall/door geometry; decorative tile must remain walkable. Native composite concept, not new ROM output."
+  },
+  "ember": {
+    "decorative_wall_tile_2bpp": "ffff50bf709fffff06fb0ef302ffffff",
+    "name": "Amber Vault",
+    "bg0_rgb": [
+      [
+        72,
+        48,
+        40
+      ],
+      [
+        104,
+        72,
+        56
+      ],
+      [
+        216,
+        168,
+        120
+      ],
+      [
+        40,
+        24,
+        24
+      ]
+    ],
+    "bg0_rgb555": [
+      5321,
+      7469,
+      16059,
+      3173
+    ],
+    "decorative_floor_tile_2bpp": "000040003c0024002000380020000000",
+    "room_reference": "341",
+    "encounter": [
+      "slime",
+      "skeleton",
+      "bat"
+    ],
+    "notes": "Same floor/wall/door geometry; decorative tile must remain walkable. Native composite concept, not new ROM output."
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "tile_order": [
+    "top-left",
+    "top-right",
+    "bottom-left",
+    "bottom-right"
+  ],
+  "dimensions": [
+    16,
+    16
+  ],
+  "transparency_index": 0,
+  "palette_assignment": "ROM integration not yet audited",
+  "enemies": {
+    "slime": {
+      "source": "Test014-B active sprite VRAM bank 1 tiles 48-51",
+      "palette_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          248,
+          248,
+          248
+        ],
+        [
+          0,
+          248,
+          0
+        ],
+        [
+          40,
+          40,
+          40
+        ]
+      ],
+      "palette_rgb555": [
+        0,
+        32767,
+        992,
+        5285
+      ],
+      "frames": [
+        "0000000000000f0f101f203f407f487f000000000000f0f008f804fc02fe42fe4c7f437c407f203f1f1f000000000000c2fe02fe02fe04fcf0f0000000000000"
+      ]
+    },
+    "bat": {
+      "source": "original design proposal",
+      "palette_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          32,
+          16,
+          48
+        ],
+        [
+          128,
+          80,
+          200
+        ],
+        [
+          232,
+          200,
+          248
+        ]
+      ],
+      "palette_rgb555": [
+        0,
+        6212,
+        25936,
+        32573
+      ],
+      "frames": [
+        "000008000c008b04ee07d867b66d9669000010003000d12077e01be66db66996d6292b163503170004030300020000006b94d468acc0e80020c0c00040000000",
+        "000008000c000b040e070807160df609000010003000d02070e010e068b06f90f6698b76e51b2f1034030300020000006f96d16ea7d8f4082cc0c00040000000"
+      ],
+      "ascii_frames": [
+        [
+          "................",
+          "....X......X....",
+          "....XX....XX....",
+          "X...XMXXXXMX...X",
+          "XXX.XLLMMLLX.XXX",
+          "XLMXXMMMMMMXXMLX",
+          "XMLXMLXMMXLMXLMX",
+          "XMMXMXXMMXXMXMMX",
+          "XXMXMXXMMXXMXMXX",
+          "..XMXMLXXLMXMX..",
+          "..XX.XMLLMX.XX..",
+          "...X.XXXXXX.X...",
+          ".....XMMMMX.....",
+          "......XXXX......",
+          "......X..X......",
+          "................"
+        ],
+        [
+          "................",
+          "....X......X....",
+          "....XX....XX....",
+          "....XMXXXXMX....",
+          "....XLLMMLLX....",
+          "....XMMMMMMX....",
+          "...XMLXMMXLMX...",
+          "XXXXMXXMMXXMXXXX",
+          "XLLXMXXMMXXMXLLX",
+          "XMMMXMLXXLMXMMMX",
+          "XXXMMXMLLMXMMXXX",
+          "..XMXXXXXXXXMX..",
+          "..XX.XMMMMX.XX..",
+          "......XXXX......",
+          "......X..X......",
+          "................"
+        ]
+      ]
+    },
+    "skeleton": {
+      "source": "original design proposal",
+      "palette_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          32,
+          40,
+          48
+        ],
+        [
+          144,
+          160,
+          168
+        ],
+        [
+          248,
+          232,
+          192
+        ]
+      ],
+      "palette_rgb555": [
+        0,
+        6308,
+        22162,
+        25535
+      ],
+      "frames": [
+        "000007001f073f1f3f1f3f193f191f0f0000e000f8e0fcf8fcf8fc98fc98f8f00f060f0307000b07170d0d0205020600f060f0c0e000d0e0e8b0b04050207000",
+        "000007001f073f1f3f1f3f193f191f0f0000e000f8e0fcf8fcf8fc98fc98f8f00f060f0307000b07170d0d020a040e00f060f0c0e000d0e0e8b0b040a0406000"
+      ],
+      "ascii_frames": [
+        [
+          "................",
+          ".....XXXXXX.....",
+          "...XXLLLLLLXX...",
+          "..XLLLLLLLLLLX..",
+          "..XLLLLLLLLLLX..",
+          "..XLLXXLLXXLLX..",
+          "..XLLXXLLXXLLX..",
+          "...XLLLLLLLLX...",
+          "....XLLXXLLX....",
+          "....XXLLLLXX....",
+          ".....XXXXXX.....",
+          "....XMLLLLMX....",
+          "...XMLXLLXLMX...",
+          "....XXMXXMXX....",
+          ".....XMX.XMX....",
+          ".....XX..XXX...."
+        ],
+        [
+          "................",
+          ".....XXXXXX.....",
+          "...XXLLLLLLXX...",
+          "..XLLLLLLLLLLX..",
+          "..XLLLLLLLLLLX..",
+          "..XLLXXLLXXLLX..",
+          "..XLLXXLLXXLLX..",
+          "...XLLLLLLLLX...",
+          "....XLLXXLLX....",
+          "....XXLLLLXX....",
+          ".....XXXXXX.....",
+          "....XMLLLLMX....",
+          "...XMLXLLXLMX...",
+          "....XXMXXMXX....",
+          "....XMX.XMX.....",
+          "....XXX..XX....."
+        ]
+      ]
+    }
+  }
+}
