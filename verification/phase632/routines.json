@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "synthetic_frames": 1200,
+  "peak_scanline": 10,
+  "worst_cycles": 23684,
+  "collision_cases": 4095,
+  "upload_bytes_by_boss": [
+    576,
+    576,
+    1024
+  ],
+  "scope": "isolated instruction harness; not full ROM emulator",
+  "sha256": "af2e7c3c1eb5aa71dafcc5ccca050f73f78b7b9216c5cd69605d463f2c0ec193"
+}

@@ -11,7 +11,7 @@ from compare_roms import static,tick
 ROOT=Path(__file__).resolve().parents[1]
 DIRECTIONS=('left','right','up','down')
 VECTORS=((-1,0),(1,0),(0,-1),(0,1))
-APPROACH=((20,88),(148,88),(80,28),(80,140))
+APPROACH=((20,80),(148,80),(80,28),(80,140))
 OPPOSITE=(1,0,3,2)
 LIMITS=(16,24,152,144)
 
@@ -61,30 +61,49 @@ def protection_tick(p):
 def position(p):return (p.memory[0xc000],p.memory[0xc001])
 def room(p):return p.memory[0xc055]
 
-def walk_to(p,goal,expected,limit=1000):
-    used=0
-    for _ in range(50):
-        if abs(position(p)[0]-goal[0])+abs(position(p)[1]-goal[1])<=2:return used
-        rect=tuple(p.memory[0xc188:0xc18c]);steps=route(position(p),goal,rect)
-        if not steps:return used
-        d=steps[0];count=1
-        while count<len(steps) and steps[count]==d:count+=1
-        start=position(p);dx,dy=VECTORS[d];target=(start[0]+count*dx,start[1]+count*dy)
-        key=DIRECTIONS[d];p.button_press(key);stalled=0;previous=start
-        try:
-            for _ in range(count+8):
-                protection_tick(p);used+=1
-                if room(p)!=expected:raise RuntimeError('unexpected doorway during approach')
-                v=position(p)
-                if v==target or (v[0]-target[0])*dx+(v[1]-target[1])*dy>=0:break
-                stalled=stalled+1 if v==previous else 0;previous=v
-                if stalled>=8:raise RuntimeError(f'blocked movement toward {target}, actual {v}, rectangle {rect}')
-                if used>=limit:raise RuntimeError('approach frame limit')
+def approach_ok(point,goal):
+    x,y=point;gx,gy=goal
+    # Actual ROM door apertures: horizontal Y 76..99, vertical X 72..95.
+    # Keep a margin from the trigger and avoid requiring an exact pixel.
+    if gx==20:return 17<=x<=23 and 78<=y<=96
+    if gx==148:return 145<=x<=151 and 78<=y<=96
+    if gy==28:return 25<=y<=31 and 74<=x<=93
+    if gy==140:return 137<=y<=143 and 74<=x<=93
+    return point==goal
+
+def walk_to(p,goal,expected,limit=2000):
+    used=0;failed=set();trace=[]
+    while used<limit:
+        start=position(p)
+        if approach_ok(start,goal):return used
+        rect=tuple(p.memory[0xc188:0xc18c])
+        # Replan from observed coordinates after every short input pulse.
+        # Failed directed edges are excluded rather than repeating a stuck move.
+        q=deque([start]);parents={start:None};end=None
+        while q:
+            u=q.popleft()
+            if approach_ok(u,goal):end=u;break
+            for d,(dx,dy) in enumerate(VECTORS):
+                v=(u[0]+dx,u[1]+dy)
+                if v in parents or blocked(v,rect) or (u,d) in failed:continue
+                # Never step onto a door trigger while approaching.
+                if v[0] in (16,152) or v[1] in (24,144):continue
+                parents[v]=(u,d);q.append(v)
+        if end is None:raise RuntimeError(f'no observed route {start}->{goal}; rect={rect}; blocked={len(failed)}')
+        steps=[]
+        while parents[end] is not None:
+            end,d=parents[end];steps.append(d)
+        d=steps[-1];key=DIRECTIONS[d]
+        p.button_press(key)
+        try:protection_tick(p);used+=1
         finally:p.button_release(key)
-        # Consume release through real input pipeline; replan any slight overshoot.
-        protection_tick(p);used+=1
-        if room(p)!=expected:raise RuntimeError('unexpected doorway during release')
-    raise RuntimeError(f'route did not reach {goal}; current {position(p)}')
+        for _ in range(3):protection_tick(p);used+=1
+        if room(p)!=expected:raise RuntimeError('unexpected doorway during approach pulse')
+        now=position(p);trace.append((start,key,now))
+        if now==start:failed.add((start,d))
+        if len(trace)>20 and len(set(v[2] for v in trace[-20:]))<=2:
+            failed.add((start,d))
+    raise RuntimeError(f'route frame limit; goal={goal}, current={position(p)}, last={trace[-12:]}')
 
 def sample(p,i):
     s=snapshot(p);im=p.screen.image.copy().convert('RGB')

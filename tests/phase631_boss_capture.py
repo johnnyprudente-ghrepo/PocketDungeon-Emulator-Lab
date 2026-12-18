@@ -50,6 +50,8 @@ def run_boss_capture(p,bid,d,hp,n,out,check,mark):
                 im.save(out/f'{d}-edge-{side}.png')
                 pad=12 if n==4 else 8
                 x=p.memory[0xc805]-8-pad;y=p.memory[0xc804]-16-pad
+                if (p.memory[0xc010],p.memory[0xc011])!=xy:
+                    raise RuntimeError(f'edge fixture moved: expected {xy}, actual {(p.memory[0xc010],p.memory[0xc011])}')
                 mask=np.array([[int(v)!=0 for v in row] for row in artwork(bid,2)],dtype=bool)
                 c=clip_counts(mask,x,y)
                 expected=[(y+8*j,x+8*i,176+2*n*n+j*n+i,8|palette)

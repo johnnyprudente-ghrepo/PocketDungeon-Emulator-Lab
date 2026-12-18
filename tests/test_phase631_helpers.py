@@ -18,7 +18,12 @@ class Memory:
         self.v[1][16:32]=bytes([0x3c,0]*8)
     def __getitem__(self,k):
         if isinstance(k,tuple):
-            bank,s=k;return self.v[bank][s.start-0x8000:s.stop-0x8000]
+            bank,s=k
+            if isinstance(s,int):
+                if not 0x8000<=s<0xa000:raise IndexError(s)
+                return self.v[bank][s-0x8000]
+            if not 0x8000<=s.start<=s.stop<0xa000:raise IndexError(s)
+            return self.v[bank][s.start-0x8000:s.stop-0x8000]
         return self.m[k]
     def __setitem__(self,k,v):self.m[k]=v
 class Fake:
@@ -41,6 +46,14 @@ class Fake:
     def load_state(self,f):self.memory,self.counter=pickle.load(f);self.draw()
 
 class Tests(unittest.TestCase):
+    def test_full_bank_boundary(self):
+        from phase631_capture import read_vram,signature
+        p=Fake();p.memory.v[0][-1]=123;p.memory.v[1][-1]=231
+        self.assertEqual(read_vram(p,0),bytes(p.memory.v[0]))
+        self.assertEqual(read_vram(p,1),bytes(p.memory.v[1]))
+        self.assertEqual(read_vram(p,1,0x9fff,0xa000),bytes([231]))
+        a=signature(p);p.memory.v[1][-1]=232;self.assertNotEqual(a,signature(p))
+        with self.assertRaises(IndexError):p.memory[1,0x8000:0xa000]
     def test_stable_round_trip(self):
         from phase631_capture import metrics
         with tempfile.TemporaryDirectory() as d:
@@ -95,6 +108,27 @@ class Tests(unittest.TestCase):
         for i in range(20):
             count=4+i//4;g=graph_from_bytes(b[0x7400+32*i:0x7420+32*i],count)
             self.assertEqual(len(g),count)
+    def test_door_aperture_accepts_prior_stall(self):
+        from phase631_doors import approach_ok
+        self.assertTrue(approach_ok((21,80),(20,80)))
+        self.assertFalse(approach_ok((21,75),(20,80)))
+        self.assertTrue(approach_ok((80,139),(80,140)))
+    def test_feedback_navigation_with_delayed_input(self):
+        from phase631_doors import walk_to,approach_ok,DIRECTIONS
+        class Walker:
+            def __init__(self):
+                self.memory=bytearray(65536);self.memory[0xc000]=80;self.memory[0xc001]=80
+                self.memory[0xc188:0xc18c]=bytes([24,39,88,111]);self.queue=[None,None];self.key=None
+            def button_press(self,key):self.key=key
+            def button_release(self,key):self.key=None
+            def tick(self,n=1,render=True):
+                self.queue.append(self.key);key=self.queue.pop(0)
+                if key:
+                    dx,dy=VECTORS[DIRECTIONS.index(key)];x,y=self.memory[0xc000:0xc002];v=(x+dx,y+dy)
+                    if not blocked(v,tuple(self.memory[0xc188:0xc18c])):self.memory[0xc000:0xc002]=bytes(v)
+                return True
+        p=Walker();self.assertLess(walk_to(p,(20,80),0),2000)
+        self.assertTrue(approach_ok(tuple(p.memory[0xc000:0xc002]),(20,80)))
     def test_routes_all_obstacles(self):
         b=(ROOT/'roms/PocketDungeon-Test012.4f.gbc').read_bytes()
         for i in range(4):

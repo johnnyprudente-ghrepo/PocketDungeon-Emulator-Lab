@@ -72,7 +72,7 @@ def main():
                         try:
                             pair=paired_capture(p,sword_pin(tier,phase),out,name)
                             ids,missing=match_logical(p,[19],pair)
-                            tile=p.memory[0xc84e];wanted=0x4c+9*(tier-1)+phase
+                            tile=pair['logical'][0x4e];wanted=0x4c+9*(tier-1)+phase
                             check(f'{label} {name} exact sword identity',len(ids)==1 and not missing and tile==wanted,
                                   {'expected_tile':wanted,'actual_tile':tile,'missing':missing,'stable_ticks':pair['ticks']})
                             c=metrics(pair,ids)
@@ -91,13 +91,13 @@ def main():
                             slots=SLOTS[kind];wanted=EXPECTED[kind];names=NAMES[kind];info={}
                             for name,group,expected in zip(names,slots,wanted):
                                 ids,missing=match_logical(p,group,pair)
-                                tiles=[p.memory[0xc802+4*k] for k in group]
+                                tiles=[pair['logical'][2+4*k] for k in group]
                                 check(f'{label} {kind} {bob} {name} exact sprite',len(ids)==len(group) and not missing and tiles==expected,
                                       {'expected_tiles':expected,'actual_tiles':tiles,'missing':missing})
                                 c=metrics(pair,ids);check(f'{label} {kind} {bob} {name} visible pixels',len(ids)==len(group) and pixel_ok(c),c)
-                                info[name]=[list(p.memory[0xc800+4*k:0xc804+4*k]) for k in group]
+                                info[name]=[list(pair['logical'][4*k:4*k+4]) for k in group]
                             shadow_ids,missing=match_logical(p,[35,36,37],pair)
-                            info['shadows']=[list(p.memory[0xc800+4*k:0xc804+4*k]) for k in (35,36,37)]
+                            info['shadows']=[list(pair['logical'][4*k:4*k+4]) for k in (35,36,37)]
                             check(f'{label} {kind} {bob} stationary shadow sprites emitted',len(shadow_ids)==3 and not missing,{'tuples':info['shadows'],'missing':missing})
                             observations[bob]=info
                         except Exception as exc:check(f'{label} {kind} {bob} capture',False,f'{type(exc).__name__}: {exc}')

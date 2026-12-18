@@ -1,0 +1,104 @@
+{
+  "mode": "static",
+  "checks": [
+    {
+      "name": "previous sha256",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous size",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous logo",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous cgb",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous header",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous global",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate sha256",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate size",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate logo",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate cgb",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate header",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate global",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "Full emulator execution",
+      "status": "SKIP",
+      "detail": "Static-only requested. Runtime checks were NOT executed."
+    }
+  ],
+  "builds": {
+    "previous": {
+      "static": {
+        "sha256": true,
+        "size": true,
+        "logo": true,
+        "cgb": true,
+        "header": true,
+        "global": true
+      }
+    },
+    "candidate": {
+      "static": {
+        "sha256": true,
+        "size": true,
+        "logo": true,
+        "cgb": true,
+        "header": true,
+        "global": true
+      }
+    }
+  },
+  "limitations": [
+    "Controlled invulnerability and WRAM positioning isolate rendering; not proof of unassisted completion or equipment acquisition.",
+    "OAM limits count offscreen X entries because hardware scanline selection does.",
+    "Pixel-mask comparisons require stable paired frames; failed setup is REVIEW, not PASS.",
+    "Boss damage, economy, full dungeon completion and physical hardware still need manual checks."
+  ],
+  "summary": {
+    "PASS": 12,
+    "FAIL": 0,
+    "REVIEW": 0,
+    "SKIP": 1
+  }
+}

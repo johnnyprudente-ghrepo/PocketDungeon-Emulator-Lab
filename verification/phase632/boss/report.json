@@ -1,0 +1,45 @@
+{
+  "checks": [
+    {
+      "name": "sha256",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "size",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "logo",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "cgb",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "header",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "global",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "Full emulator execution",
+      "status": "SKIP",
+      "detail": "static only"
+    }
+  ],
+  "limitations": [
+    "Stress uses controlled positions, health and invulnerability; no natural completion claimed.",
+    "Natural navigation fixture covers one route; walls and complete playthrough require manual testing.",
+    "Size-aware graphics near wall bounds can remain clipped; such observations are REVIEW.",
+    "Physical hardware not tested."
+  ]
+}

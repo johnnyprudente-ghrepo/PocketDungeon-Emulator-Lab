@@ -14,17 +14,30 @@ def raw_oam(p):
 def entries(raw):
     return [(i//4,raw[i]-16,raw[i+1]-8,raw[i+2],raw[i+3])
             for i in range(0,160,4) if raw[i] and raw[i+1]
-            and 8<=raw[i]<160 and raw[i+1]<168]
+            and 8<raw[i]<160 and raw[i+1]<168]
+
+def read_vram(p,bank,start=0x8000,stop=0xa000):
+    """PyBoy validates the exclusive slice endpoint as an address. Never pass A000."""
+    if bank not in (0,1) or not 0x8000<=start<=stop<=0xa000:
+        raise ValueError('invalid VRAM range')
+    if start==stop:return b''
+    m=p.memory
+    # Scalar last byte avoids the banked slice boundary bug, without dropping it.
+    end=stop-1
+    result=bytes(m[bank,start:end]) if start<end else b''
+    result+=bytes([m[bank,end]])
+    if len(result)!=stop-start:raise RuntimeError('short VRAM read')
+    return result
 
 def signature(p):
     m=p.memory
     # Compare the entire OAM and both complete VRAM banks, not just the actor.
     # Ignore only the intended LCDC OBJ-enable difference.
-    return (raw_oam(p),hashlib.sha256(bytes(m[0,0x8000:0xa000])+bytes(m[1,0x8000:0xa000])).hexdigest(),
+    return (raw_oam(p),hashlib.sha256(read_vram(p,0)+read_vram(p,1)).hexdigest(),
             bytes(m[0xc800:0xc8a0]),bytes(m[0xc900:0xc9a0]),m[0xff40]&0xfd,m[0xff42],m[0xff43],m[0xff4a],m[0xff4b],m[0xc055],m[0xc058])
 def tile_mask(p,e):
     _,y,x,t,flags=e
-    raw=bytes(p.memory[(flags>>3)&1,0x8000+t*16:0x8010+t*16])
+    raw=read_vram(p,(flags>>3)&1,0x8000+t*16,0x8010+t*16)
     return decode_tile(raw,flags)
 def decode_tile(raw,flags=0):
     assert len(raw)==16
@@ -82,7 +95,7 @@ def paired_capture(p,prepare,out,name):
         on.save(out/f'{name}-obj-on.png');off.save(out/f'{name}-obj-off.png')
         ImageChops.difference(on,off).save(out/f'{name}-difference.png')
         if outside:raise RuntimeError(f'{outside} pixels changed outside all sprite boxes')
-        return {'entries':es,'masks':masks,'diff':diff,'ticks':[a,b,c],'outside':outside}
+        return {'entries':es,'masks':masks,'diff':diff,'ticks':[a,b,c],'outside':outside,'logical':sig[2]}
     except Exception:
         p.screen.image.save(out/f'{name}-capture-failed.png');raise
     finally:
@@ -115,7 +128,7 @@ def match_logical(p,slots,pair):
     available={e[0]:tuple((e[1]+16,e[2]+8,e[3],e[4])) for e in pair['entries']}
     ids=[];missing=[]
     for k in slots:
-        v=tuple(p.memory[0xc800+4*k:0xc804+4*k])
+        v=tuple(pair['logical'][4*k:4*k+4])
         candidates=[i for i,q in available.items() if q==v and i not in ids]
         if not v[0] or not v[1] or not candidates:missing.append([k,list(v)])
         else:ids.append(candidates[0])
