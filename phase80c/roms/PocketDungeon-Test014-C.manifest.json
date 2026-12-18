@@ -1,0 +1,271 @@
+{
+  "build": "Test014-C",
+  "base_sha256": "2912ac17621defd686130f8644897f6f739f104fe83ce4f41eb2b9de883dfdf4",
+  "sha256": "3c6349172f2591ca0d81f8f03e8c4d2428ff506b3315a5329eaf81a2633daf1b",
+  "rom_bytes": 131072,
+  "sram_bytes": 8192,
+  "regions": {
+    "fixed_bridges": [
+      12130,
+      12223
+    ],
+    "enemy_render_movement": [
+      29268,
+      29627
+    ],
+    "palette_allocator": [
+      30336,
+      30495
+    ],
+    "unchanged_contact_cadence": [
+      25888,
+      25951
+    ],
+    "bank5_room_art": [
+      81920,
+      82539
+    ],
+    "save_v3": [
+      42240,
+      46330
+    ],
+    "banks6_7_encounter_table": [
+      98304,
+      118784
+    ],
+    "diagnostic_generation": [
+      1890,
+      1893
+    ],
+    "room_theme_hook": [
+      11219,
+      11222
+    ],
+    "palette_selection_prepare": [
+      2048,
+      2052
+    ],
+    "actor0_hook": [
+      2255,
+      2270
+    ],
+    "actor1_hook": [
+      2296,
+      2311
+    ],
+    "actor2_hook": [
+      2337,
+      2352
+    ],
+    "vblank_palette_sync": [
+      11232,
+      11236
+    ],
+    "regular_movement_dispatch": [
+      31343,
+      31351
+    ],
+    "movement0": [
+      1554,
+      1557
+    ],
+    "movement1": [
+      1660,
+      1663
+    ],
+    "movement2": [
+      1766,
+      1769
+    ],
+    "contact0": [
+      1598,
+      1601
+    ],
+    "contact1": [
+      1704,
+      1707
+    ],
+    "contact2": [
+      1810,
+      1813
+    ],
+    "checksums": [
+      333,
+      336
+    ]
+  },
+  "save_symbols": {
+    "cold": 25865,
+    "scan_title": 25965,
+    "dispatch": 25974,
+    "restore_done": 26201,
+    "new_run": 26222,
+    "save_active": 26225,
+    "retire": 26233,
+    "write": 26248,
+    "version_done": 26307,
+    "header_done": 26324,
+    "seq_done": 26382,
+    "zero_payload": 26557,
+    "crc_stage": 26566,
+    "target_set": 26618,
+    "slot_set": 26728,
+    "avail_set": 26757,
+    "write_bad": 26771,
+    "bad": 26774,
+    "target_ptr": 26785,
+    "ram_on": 26792,
+    "ram_off": 26802,
+    "scan": 26807,
+    "scan_a": 26892,
+    "only_b": 26965,
+    "choose_b": 26970,
+    "choose_a": 26981,
+    "chosen": 26989,
+    "choose_avail": 27005,
+    "selected_ptr": 27018,
+    "classify": 27031,
+    "not_probe": 27059,
+    "maybe_blank": 27071,
+    "blank_loop": 27075,
+    "nonblank": 27089,
+    "validate": 27098,
+    "v3_len": 27158,
+    "len_hi": 27164,
+    "kind_ok": 27184,
+    "tomb_loop": 27247,
+    "validate_run": 27261,
+    "v2_tens": 27330,
+    "tens_ok": 27335,
+    "graph_group0": 27475,
+    "graph_group1": 27488,
+    "graph_group2": 27501,
+    "graph_group3": 27514,
+    "graph_group4": 27527,
+    "graph_compare": 27540,
+    "graph_loop": 27542,
+    "graph_ok": 27569,
+    "obstacle_clear": 27654,
+    "room_loop": 27665,
+    "inactive0": 27785,
+    "inactive1": 27839,
+    "inactive2": 27893,
+    "meta_active": 27945,
+    "meta_unused": 27986,
+    "valid": 27995,
+    "payload_bc": 27998,
+    "body_bc": 28011,
+    "marker_bc": 28024,
+    "record_bc": 28037,
+    "body_de": 28050,
+    "marker_de": 28063,
+    "clear_meta": 28076,
+    "generate": 28086,
+    "gen_match": 28094,
+    "gen_found": 28121,
+    "invalid": 28131,
+    "ptr_offset": 28133,
+    "copy16": 28143,
+    "equal16": 28153,
+    "zero": 28165,
+    "crc32": 28174,
+    "crc_loop": 28183,
+    "graphs0": 28250,
+    "graphs1": 28378,
+    "graphs2": 28506,
+    "graphs3": 28634,
+    "graphs4": 28762,
+    "rectangles": 28890,
+    "crc_table": 28922
+  },
+  "room_symbols": {
+    "clean": 16415,
+    "clean_tile": 16426,
+    "clean_next": 16429,
+    "moss": 16462,
+    "moss_p": 16471,
+    "crypt": 16493,
+    "crypt_p": 16502,
+    "ember": 16524,
+    "ember_p": 16533,
+    "decorate": 16555,
+    "decor_loop": 16561,
+    "decor_next": 16582,
+    "sprites": 16589,
+    "exit": 16613,
+    "copy": 16617,
+    "moss_pal": 16627,
+    "moss_tiles": 16635,
+    "crypt_pal": 16667,
+    "crypt_tiles": 16675,
+    "ember_pal": 16707,
+    "ember_tiles": 16715,
+    "enemy_tiles": 16747
+  },
+  "render_symbols": {
+    "prepare": 29268,
+    "prepared": 29309,
+    "actor0": 29314,
+    "actor1": 29322,
+    "actor2": 29334,
+    "kind": 29350,
+    "bat": 29379,
+    "slime": 29395,
+    "regular": 29406,
+    "old_tick": 29417,
+    "move0": 29425,
+    "bat_move0": 29458,
+    "ske_move0": 29469,
+    "move_due0": 29477,
+    "move1": 29483,
+    "bat_move1": 29520,
+    "ske_move1": 29531,
+    "move_due1": 29539,
+    "move2": 29545,
+    "bat_move2": 29586,
+    "ske_move2": 29597,
+    "move_due2": 29605,
+    "choice": 29611
+  },
+  "palette_symbols": {
+    "reset": 30336,
+    "reset_loop": 30352,
+    "vblank": 30360,
+    "set_new": 30398,
+    "restore_bat": 30427,
+    "eight": 30435,
+    "eight_loop": 30439,
+    "original": 30447,
+    "original4": 30471,
+    "bat": 30479,
+    "skeleton": 30487
+  },
+  "fixed_symbols": {
+    "gen_bridge": 12130,
+    "gen6": 12144,
+    "gen_bank": 12146,
+    "copy8": 12183,
+    "room_bridge": 12196,
+    "diag_init": 12215
+  },
+  "metadata_wram": "0xc1c0",
+  "metadata_bytes": 8,
+  "save_schema": "v3 276-byte payload, 293-byte record; legacy v1/v2 continue with original formats",
+  "encounter_samples": 2560,
+  "enemy_tiles": {
+    "bat": [
+      176,
+      180
+    ],
+    "skeleton": [
+      184,
+      188
+    ]
+  },
+  "movement_periods": {
+    "slime": 4,
+    "bat": 2,
+    "skeleton": 8
+  },
+  "palette_policy": "Bat #4, skeleton dynamically selected unused slot among #1\u20133; original palette restored at VBlank or room reload; old OAM budget unchanged"
+}
