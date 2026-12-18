@@ -38,13 +38,14 @@ def signature(p):
 def tile_mask(p,e):
     _,y,x,t,flags=e
     raw=read_vram(p,(flags>>3)&1,0x8000+t*16,0x8010+t*16)
-    return decode_tile(raw,flags)
-def decode_tile(raw,flags=0):
+    return decode_indices(raw,flags)!=0
+def decode_indices(raw,flags=0):
     assert len(raw)==16
-    m=np.array([[bool((raw[2*j]|raw[2*j+1])&(128>>i)) for i in range(8)] for j in range(8)],dtype=bool)
+    m=np.array([[((raw[2*j]>>(7-i))&1)|(((raw[2*j+1]>>(7-i))&1)<<1) for i in range(8)] for j in range(8)],dtype=np.uint8)
     if flags&32:m=m[:,::-1]
     if flags&64:m=m[::-1,:]
     return m
+def decode_tile(raw,flags=0):return decode_indices(raw,flags)!=0
 def stamp(canvas,mask,x,y):
     x0=max(0,x);x1=min(canvas.shape[1],x+mask.shape[1]);y0=max(0,y);y1=min(canvas.shape[0],y+mask.shape[0])
     if x1>x0 and y1>y0:canvas[y0:y1,x0:x1]|=mask[y0-y:y1-y,x0-x:x1-x]
@@ -79,7 +80,7 @@ def paired_capture(p,prepare,out,name):
     except Exception:
         p.screen.image.save(out/f'{name}-capture-failed.png');raise
     state=io.BytesIO();p.save_state(state)
-    es=entries(sig[0]);masks={e[0]:tile_mask(p,e) for e in es}
+    es=entries(sig[0]);indices={e[0]:decode_indices(read_vram(p,(e[4]>>3)&1,0x8000+e[3]*16,0x8010+e[3]*16),e[4]) for e in es};masks={i:v!=0 for i,v in indices.items()}
     try:
         state.seek(0);p.load_state(state)
         _,off,b=render_stable(p,prepare,False,sig)
@@ -95,7 +96,7 @@ def paired_capture(p,prepare,out,name):
         on.save(out/f'{name}-obj-on.png');off.save(out/f'{name}-obj-off.png')
         ImageChops.difference(on,off).save(out/f'{name}-difference.png')
         if outside:raise RuntimeError(f'{outside} pixels changed outside all sprite boxes')
-        return {'entries':es,'masks':masks,'diff':diff,'ticks':[a,b,c],'outside':outside,'logical':sig[2]}
+        return {'entries':es,'masks':masks,'diff':diff,'ticks':[a,b,c],'outside':outside,'logical':sig[2],'indices':indices,'on':np.asarray(on),'off':np.asarray(off),'bob_timer':p.memory[0xc05a]}
     except Exception:
         p.screen.image.save(out/f'{name}-capture-failed.png');raise
     finally:

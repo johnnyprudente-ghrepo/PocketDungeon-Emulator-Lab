@@ -1,0 +1,62 @@
+{
+  "build": "Test012.4f.1",
+  "base_sha256": "af2e7c3c1eb5aa71dafcc5ccca050f73f78b7b9216c5cd69605d463f2c0ec193",
+  "sha256": "c07abdf152004ea4b144541337fab688f261aea4065d82d1ca873ea66e657b45",
+  "rom_bytes": 32768,
+  "regions": {
+    "title": [
+      308,
+      323
+    ],
+    "checksums": [
+      333,
+      336
+    ],
+    "small_hook": [
+      3352,
+      3355
+    ],
+    "large_hook": [
+      3386,
+      3389
+    ],
+    "clamp_code": [
+      3984,
+      4062
+    ]
+  },
+  "raw_oam_bounds": {
+    "24x24": {
+      "x": [
+        16,
+        136
+      ],
+      "y": [
+        32,
+        128
+      ]
+    },
+    "32x32": {
+      "x": [
+        16,
+        128
+      ],
+      "y": [
+        32,
+        120
+      ]
+    }
+  },
+  "floor": [
+    8,
+    16,
+    152,
+    136
+  ],
+  "symbols": {
+    "clamp_small": 3984,
+    "clamp_large": 4023
+  },
+  "altered_bytes": 92,
+  "scope": "render-only, composite origin; original tiles, collision, simulation, OAM budget, DMA and restart unchanged"
+}

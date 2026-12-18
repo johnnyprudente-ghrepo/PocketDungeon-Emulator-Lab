@@ -1,0 +1,3 @@
+roms/PocketDungeon-Test012.4e.1.gbc: OK
+roms/PocketDungeon-Test012.4f.gbc: OK
+roms/PocketDungeon-Test012.4f.1.gbc: OK

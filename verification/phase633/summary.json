@@ -1,0 +1,75 @@
+{
+  "status": "STATIC_ONLY",
+  "mode": "static",
+  "sections": {
+    "boss": {
+      "PASS": 6,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 1
+    },
+    "effects": {
+      "PASS": 27,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 1
+    },
+    "doors": {
+      "PASS": 18,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 1
+    },
+    "visual": {
+      "PASS": 18,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 1
+    },
+    "restart": {
+      "PASS": 18,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 1
+    }
+  },
+  "totals": {
+    "PASS": 87,
+    "FAIL": 0,
+    "REVIEW": 0,
+    "SKIP": 5
+  },
+  "missing_reports": [],
+  "findings": [
+    {
+      "suite": "boss",
+      "name": "Full emulator execution",
+      "status": "SKIP",
+      "detail": "static only"
+    },
+    {
+      "suite": "effects",
+      "name": "Full emulator execution",
+      "status": "SKIP",
+      "detail": "static only"
+    },
+    {
+      "suite": "doors",
+      "name": "Full emulator execution",
+      "status": "SKIP",
+      "detail": "static only"
+    },
+    {
+      "suite": "visual",
+      "name": "Full emulator execution",
+      "status": "SKIP",
+      "detail": "Static-only requested. Runtime checks were NOT executed."
+    },
+    {
+      "suite": "restart",
+      "name": "Full emulator execution",
+      "status": "SKIP",
+      "detail": "static only"
+    }
+  ]
+}

@@ -6,7 +6,7 @@ from phase63_visual import snapshot,hero_parts,active,uniform
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'build'))
 from build_test012_4f import art,PALETTES
-SHA='af2e7c3c1eb5aa71dafcc5ccca050f73f78b7b9216c5cd69605d463f2c0ec193'
+SHA='c07abdf152004ea4b144541337fab688f261aea4065d82d1ca873ea66e657b45'
 def boss_parts(state,n,palette):
  entries=[e for e in state['oam']['entries'] if e[4]==(8|palette) and 176<=e[3]<176+4*n*n]
  if len(entries)!=n*n:return None
@@ -14,7 +14,7 @@ def boss_parts(state,n,palette):
  if (t-176)%(n*n) or not all((e[1],e[2],e[3])==(y+8*(j//n),x+8*(j%n),t+j) for j,e in enumerate(entries)):return None
  return {'x':x,'y':y,'frame':(t-176)//(n*n),'entries':entries}
 def main():
- a=argparse.ArgumentParser();a.add_argument('--output',type=Path,required=True);a.add_argument('--static-only',action='store_true');a=a.parse_args();a.output.mkdir(parents=True,exist_ok=True);checks=[];path=ROOT/'roms/PocketDungeon-Test012.4f.gbc'
+ a=argparse.ArgumentParser();a.add_argument('--output',type=Path,required=True);a.add_argument('--static-only',action='store_true');a=a.parse_args();a.output.mkdir(parents=True,exist_ok=True);checks=[];path=ROOT/'roms/PocketDungeon-Test012.4f.1.gbc'
  def mark(name,status,detail):checks.append(dict(name=name,status=status,detail=detail))
  def check(name,ok,detail):mark(name,'PASS' if ok else 'FAIL',detail)
  for name,ok in static(path,SHA).items():check(name,ok,ok)
@@ -73,5 +73,5 @@ def main():
     p.screen.image.save(a.output/f'{d}-navigation.png')
    except Exception:check(d+' execution',False,traceback.format_exc())
    finally:p.stop(save=False)
- report={'checks':checks,'limitations':['Stress uses controlled positions, health and invulnerability; no natural completion claimed.','Natural navigation fixture covers one route; walls and complete playthrough require manual testing.','Size-aware graphics near wall bounds can remain clipped; such observations are REVIEW.','Physical hardware not tested.']};(a.output/'report.json').write_text(json.dumps(report,indent=2));(a.output/'report.md').write_text('# Phase 6.3.1 boss checks\n'+'\n'.join(f"- {c['status']}: {c['name']}" for c in checks));print({s:sum(c['status']==s for c in checks) for s in ('PASS','FAIL','REVIEW','SKIP')});return int(any(c['status']=='FAIL' for c in checks))
+ report={'checks':checks,'limitations':['Stress uses controlled positions, health and invulnerability; no natural completion claimed.','Natural navigation fixture covers one route; walls and complete playthrough require manual testing.','All edge phases require zero opaque overlap; render-only displacement versus hit detection requires manual acceptance.','Physical hardware not tested.']};(a.output/'report.json').write_text(json.dumps(report,indent=2));(a.output/'report.md').write_text('# Phase 6.3.3 boss checks\n'+'\n'.join(f"- {c['status']}: {c['name']}" for c in checks));print({s:sum(c['status']==s for c in checks) for s in ('PASS','FAIL','REVIEW','SKIP')});return int(any(c['status']=='FAIL' for c in checks))
 if __name__=='__main__':raise SystemExit(main())

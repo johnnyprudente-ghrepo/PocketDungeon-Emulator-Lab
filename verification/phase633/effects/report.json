@@ -1,0 +1,478 @@
+{
+  "mode": "static",
+  "checks": [
+    {
+      "name": "previous sha256",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous size",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous logo",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous cgb",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous header",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous global",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous ROM-verified sword stride and 24 tiles",
+      "status": "PASS",
+      "detail": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ]
+    },
+    {
+      "name": "previous ROM-verified independent full bob cycle",
+      "status": "PASS",
+      "detail": {
+        "period_frames": 144,
+        "phase_offsets": [
+          0,
+          48,
+          96
+        ]
+      }
+    },
+    {
+      "name": "previous ROM palette and sword pickup readback oracle",
+      "status": "PASS",
+      "detail": {
+        "tiles": [
+          103,
+          104,
+          105,
+          106
+        ],
+        "palettes": {
+          "5": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              128,
+              80,
+              0
+            ],
+            [
+              248,
+              176,
+              0
+            ],
+            [
+              248,
+              248,
+              128
+            ]
+          ],
+          "6": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              80,
+              80,
+              80
+            ],
+            [
+              168,
+              168,
+              168
+            ],
+            [
+              248,
+              248,
+              248
+            ]
+          ],
+          "7": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              64,
+              64,
+              64
+            ],
+            [
+              192,
+              152,
+              96
+            ],
+            [
+              248,
+              216,
+              216
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "name": "revised sha256",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised size",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised logo",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised cgb",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised header",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised global",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised ROM-verified sword stride and 24 tiles",
+      "status": "PASS",
+      "detail": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ]
+    },
+    {
+      "name": "revised ROM-verified independent full bob cycle",
+      "status": "PASS",
+      "detail": {
+        "period_frames": 144,
+        "phase_offsets": [
+          0,
+          48,
+          96
+        ]
+      }
+    },
+    {
+      "name": "revised ROM palette and sword pickup readback oracle",
+      "status": "PASS",
+      "detail": {
+        "tiles": [
+          103,
+          104,
+          105,
+          106
+        ],
+        "palettes": {
+          "5": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              128,
+              80,
+              0
+            ],
+            [
+              248,
+              176,
+              0
+            ],
+            [
+              248,
+              248,
+              128
+            ]
+          ],
+          "6": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              80,
+              80,
+              80
+            ],
+            [
+              168,
+              168,
+              168
+            ],
+            [
+              248,
+              248,
+              248
+            ]
+          ],
+          "7": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              64,
+              64,
+              64
+            ],
+            [
+              192,
+              152,
+              96
+            ],
+            [
+              248,
+              216,
+              216
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "name": "candidate sha256",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate size",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate logo",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate cgb",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate header",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate global",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate ROM-verified sword stride and 24 tiles",
+      "status": "PASS",
+      "detail": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ]
+    },
+    {
+      "name": "candidate ROM-verified independent full bob cycle",
+      "status": "PASS",
+      "detail": {
+        "period_frames": 144,
+        "phase_offsets": [
+          0,
+          48,
+          96
+        ]
+      }
+    },
+    {
+      "name": "candidate ROM palette and sword pickup readback oracle",
+      "status": "PASS",
+      "detail": {
+        "tiles": [
+          103,
+          104,
+          105,
+          106
+        ],
+        "palettes": {
+          "5": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              128,
+              80,
+              0
+            ],
+            [
+              248,
+              176,
+              0
+            ],
+            [
+              248,
+              248,
+              128
+            ]
+          ],
+          "6": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              80,
+              80,
+              80
+            ],
+            [
+              168,
+              168,
+              168
+            ],
+            [
+              248,
+              248,
+              248
+            ]
+          ],
+          "7": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              64,
+              64,
+              64
+            ],
+            [
+              192,
+              152,
+              96
+            ],
+            [
+              248,
+              216,
+              216
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "name": "Full emulator execution",
+      "status": "SKIP",
+      "detail": "static only"
+    }
+  ],
+  "details": {},
+  "limitations": [
+    "WRAM fixtures isolate actual renderer; no unassisted loot acquisition or combat damage claimed.",
+    "Opaque overlap from other sprites excluded; exact zero-index pixels outside overlap must remain unchanged.",
+    "Loot palette compositing requires exact RGB555 output including coincident background colors; sword attack retains prior visibility threshold."
+  ],
+  "summary": {
+    "PASS": 27,
+    "FAIL": 0,
+    "REVIEW": 0,
+    "SKIP": 1
+  }
+}

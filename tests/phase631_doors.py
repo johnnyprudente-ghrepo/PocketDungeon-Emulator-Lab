@@ -182,6 +182,6 @@ def main():
     report=dict(mode='static' if a.static_only else 'runtime',checks=checks,builds=results,limitations=['Actual D-pad movement in generated rooms. Only temporary player invulnerability is set.','One naturally generated dungeon per ROM; graphs can differ. No claim of all possible seeds or unassisted enemy combat.','At least four restored consecutive active frames required after crossing.'])
     report['summary']={s:sum(c['status']==s for c in checks) for s in ('PASS','FAIL','REVIEW','SKIP')}
     (a.output/'report.json').write_text(json.dumps(report,indent=2)+'\n')
-    (a.output/'report.md').write_text('# Phase 6.3.1 natural doors\n\n'+str(report['summary'])+'\n\n'+'\n'.join(f"- {c['status']}: {c['name']}" for c in checks)+'\n')
+    (a.output/'report.md').write_text('# Phase 6.3.3 natural doors\n\n'+str(report['summary'])+'\n\n'+'\n'.join(f"- {c['status']}: {c['name']}" for c in checks)+'\n')
     print(report['summary']);return int(any(c['status']=='FAIL' for c in checks))
 if __name__=='__main__':raise SystemExit(main())

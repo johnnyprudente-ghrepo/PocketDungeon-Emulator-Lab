@@ -1,0 +1,112 @@
+{
+  "mode": "static",
+  "checks": [
+    {
+      "name": "previous sha256",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous size",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous logo",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous cgb",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous header",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "previous global",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised sha256",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised size",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised logo",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised cgb",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised header",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised global",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate sha256",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate size",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate logo",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate cgb",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate header",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate global",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "Full emulator execution",
+      "status": "SKIP",
+      "detail": "static only"
+    }
+  ],
+  "builds": {},
+  "limitations": [
+    "Actual D-pad movement in generated rooms. Only temporary player invulnerability is set.",
+    "One naturally generated dungeon per ROM; graphs can differ. No claim of all possible seeds or unassisted enemy combat.",
+    "At least four restored consecutive active frames required after crossing."
+  ],
+  "summary": {
+    "PASS": 18,
+    "FAIL": 0,
+    "REVIEW": 0,
+    "SKIP": 1
+  }
+}

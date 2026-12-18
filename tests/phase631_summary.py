@@ -17,7 +17,7 @@ def main():
     status='FAIL' if missing or aggregate['FAIL'] or (not a.static_only and aggregate['SKIP']) else ('STATIC_ONLY' if a.static_only else ('REVIEW' if aggregate['REVIEW'] else 'PASS'))
     report=dict(status=status,mode='static' if a.static_only else 'runtime',sections=sections,totals=aggregate,missing_reports=missing,findings=findings)
     (root/'summary.json').write_text(json.dumps(report,indent=2)+'\n')
-    md=['# Phase 6.3.2 run summary',f'**{status}** — {aggregate}', '', '| Suite | PASS | FAIL | REVIEW | SKIP |','|---|---:|---:|---:|---:|']
+    md=['# Phase 6.3.3 run summary',f'**{status}** — {aggregate}', '', '| Suite | PASS | FAIL | REVIEW | SKIP |','|---|---:|---:|---:|---:|']
     md += [f"| {n} | {c['PASS']} | {c['FAIL']} | {c['REVIEW']} | {c['SKIP']} |" for n,c in sections.items()]
     if missing:md+=['','Missing required reports (failure): '+', '.join(missing)]
     md+=['','## Non-pass findings']+[f"- {f['status']} — {f['suite']}: {f['name']}" for f in findings]

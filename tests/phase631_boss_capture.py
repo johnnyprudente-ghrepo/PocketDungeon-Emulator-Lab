@@ -42,31 +42,33 @@ def run_boss_capture(p,bid,d,hp,n,out,check,mark):
                 check(f'{d} phase {phase} transparency',pixel_ok(c) and c['excluded_overlap']==0,c)
             except Exception as exc:
                 check(f'{d} phase {phase} synchronized transparency',False,f'{type(exc).__name__}: {exc}')
-        # Known issue: report true opaque clipping and wall/HUD overlap separately
-        # from missing eligible tiles. Do not label a clipped sprite as fully OK.
-        for side,xy in [('left',(16,80)),('right',(152,80)),('top',(80,24)),('bottom',(80,144))]:
-            try:
-                sig,im,steps=render_stable(p,pin(bid,hp,2,xy,(80,80)),True)
-                im.save(out/f'{d}-edge-{side}.png')
-                pad=12 if n==4 else 8
-                x=p.memory[0xc805]-8-pad;y=p.memory[0xc804]-16-pad
-                if (p.memory[0xc010],p.memory[0xc011])!=xy:
-                    raise RuntimeError(f'edge fixture moved: expected {xy}, actual {(p.memory[0xc010],p.memory[0xc011])}')
-                mask=np.array([[int(v)!=0 for v in row] for row in artwork(bid,2)],dtype=bool)
-                c=clip_counts(mask,x,y)
-                expected=[(y+8*j,x+8*i,176+2*n*n+j*n+i,8|palette)
-                          for j in range(n) for i in range(n)]
-                eligible=[e for e in expected if -8<e[0]<144 and -8<e[1]<160]
-                observed=[e[1:] for e in entries(sig[0]) if e[4]==(8|palette) and 176<=e[3]<176+4*n*n]
-                missing=[e for e in eligible if e not in observed]
-                unexpected=[e for e in observed if e not in eligible]
-                detail={**c,'intended_origin':[x,y],'boss_center':[p.memory[0xc010],p.memory[0xc011]],
-                        'eligible_tiles':len(eligible),'observed_tiles':len(observed),'missing_visible':missing,
-                        'unexpected':unexpected,'stable_ticks':steps,'peak_scanline':snapshot(p)['oam']['peak']}
-                # Actual OAM selection must still contain every viewport-eligible tile.
-                check(f'{d} {side} edge eligible tiles',not missing and not unexpected and detail['peak_scanline']<=10,detail)
-                mark(f'{d} {side} edge opaque clipping','REVIEW' if c['offscreen_opaque'] or c['wall_or_hud_overlap'] else 'PASS',detail)
-            except Exception as exc:
-                check(f'{d} {side} edge capture',False,f'{type(exc).__name__}: {exc}')
+        # Full phase × boundary coverage. Expect every tile, exact phase, zero
+        # opaque clipping and actual synchronized transparency, not just geometry.
+        boundaries=[('left',(16,80)),('right',(152,80)),('top',(80,24)),('bottom',(80,144)),
+                    ('top-left',(16,24)),('top-right',(152,24)),('bottom-left',(16,144)),('bottom-right',(152,144))]
+        for phase in range(4):
+            for side,xy in boundaries:
+                name=f'{d}-phase-{phase}-edge-{side}'
+                try:
+                    pair=paired_capture(p,pin(bid,hp,phase,xy,(80,80)),out,name)
+                    if (p.memory[0xc010],p.memory[0xc011])!=xy:
+                        raise RuntimeError(f'edge fixture moved: expected {xy}, actual {(p.memory[0xc010],p.memory[0xc011])}')
+                    pad=4*(n-1)
+                    want_x=max(8,min(152-n*8,pair['logical'][5]-8-pad))
+                    want_y=max(16,min(136-n*8,pair['logical'][4]-16-pad))
+                    part=boss_parts({'oam':{'entries':pair['entries']}},n,palette)
+                    valid=part is not None and part['frame']==phase and (part['x'],part['y'])==(want_x,want_y)
+                    mask=np.array([[v!='0' for v in row] for row in artwork(bid,phase)],dtype=bool)
+                    c=clip_counts(mask,part['x'],part['y']) if part else clip_counts(mask,want_x,want_y)
+                    peak=snapshot(p)['oam']['peak']
+                    detail={**c,'expected_origin':[want_x,want_y],'part':part,'boss_center':list(xy),
+                            'stable_ticks':pair['ticks'],'peak_scanline':peak}
+                    check(name+' complete bounded composite',valid and peak<=10 and c['offscreen_opaque']==0 and c['wall_or_hud_overlap']==0,detail)
+                    if not valid:
+                        check(name+' transparency',False,'missing or incorrectly placed phase');continue
+                    px=metrics(pair,[e[0] for e in part['entries']])
+                    check(name+' transparency',pixel_ok(px) and px['excluded_overlap']==0,px)
+                except Exception as exc:
+                    check(name+' capture',False,f'{type(exc).__name__}: {exc}')
     finally:
         state.seek(0);p.load_state(state)

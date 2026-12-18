@@ -4,7 +4,7 @@ import argparse,json,traceback
 from compare_roms import static,tick
 from phase63_visual import snapshot,active
 ROOT=Path(__file__).resolve().parents[1]
-BUILDS={'baseline':('4e.1','36fddffe873a47ac1d4eeacac506fec6ed4d9f707026a173e3979b28dc334e86'),'candidate':('4f','af2e7c3c1eb5aa71dafcc5ccca050f73f78b7b9216c5cd69605d463f2c0ec193')}
+BUILDS={'baseline':('4e.1','36fddffe873a47ac1d4eeacac506fec6ed4d9f707026a173e3979b28dc334e86'),'revised':('4f','af2e7c3c1eb5aa71dafcc5ccca050f73f78b7b9216c5cd69605d463f2c0ec193'), 'candidate':('4f.1','c07abdf152004ea4b144541337fab688f261aea4065d82d1ca873ea66e657b45')}
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--static-only',action='store_true');ap.add_argument('--output',type=Path,required=True);a=ap.parse_args();a.output.mkdir(parents=True,exist_ok=True);checks=[]
  def mark(n,ok,detail,baseline=False):checks.append(dict(name=n,status='PASS' if ok else 'FAIL',detail=detail))

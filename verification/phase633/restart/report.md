@@ -1,0 +1,21 @@
+# Phase 6.3 restart regression
+
+- PASS: baseline sha256
+- PASS: baseline size
+- PASS: baseline logo
+- PASS: baseline cgb
+- PASS: baseline header
+- PASS: baseline global
+- PASS: revised sha256
+- PASS: revised size
+- PASS: revised logo
+- PASS: revised cgb
+- PASS: revised header
+- PASS: revised global
+- PASS: candidate sha256
+- PASS: candidate size
+- PASS: candidate logo
+- PASS: candidate cgb
+- PASS: candidate header
+- PASS: candidate global
+- SKIP: Full emulator execution

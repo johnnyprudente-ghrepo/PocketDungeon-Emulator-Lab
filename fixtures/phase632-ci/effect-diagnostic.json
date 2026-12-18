@@ -1,0 +1,516 @@
+{
+  "previous": {
+    "sword_tile_identity": [
+      {
+        "tier": 1,
+        "phase": 0,
+        "expected_by_rom": 76,
+        "actual": 76,
+        "match": true
+      },
+      {
+        "tier": 1,
+        "phase": 1,
+        "expected_by_rom": 77,
+        "actual": 77,
+        "match": true
+      },
+      {
+        "tier": 1,
+        "phase": 2,
+        "expected_by_rom": 78,
+        "actual": 78,
+        "match": true
+      },
+      {
+        "tier": 1,
+        "phase": 3,
+        "expected_by_rom": 79,
+        "actual": 79,
+        "match": true
+      },
+      {
+        "tier": 1,
+        "phase": 4,
+        "expected_by_rom": 80,
+        "actual": 80,
+        "match": true
+      },
+      {
+        "tier": 1,
+        "phase": 5,
+        "expected_by_rom": 81,
+        "actual": 81,
+        "match": true
+      },
+      {
+        "tier": 1,
+        "phase": 6,
+        "expected_by_rom": 82,
+        "actual": 82,
+        "match": true
+      },
+      {
+        "tier": 1,
+        "phase": 7,
+        "expected_by_rom": 83,
+        "actual": 83,
+        "match": true
+      },
+      {
+        "tier": 2,
+        "phase": 0,
+        "expected_by_rom": 84,
+        "actual": 84,
+        "match": true
+      },
+      {
+        "tier": 2,
+        "phase": 1,
+        "expected_by_rom": 85,
+        "actual": 85,
+        "match": true
+      },
+      {
+        "tier": 2,
+        "phase": 2,
+        "expected_by_rom": 86,
+        "actual": 86,
+        "match": true
+      },
+      {
+        "tier": 2,
+        "phase": 3,
+        "expected_by_rom": 87,
+        "actual": 87,
+        "match": true
+      },
+      {
+        "tier": 2,
+        "phase": 4,
+        "expected_by_rom": 88,
+        "actual": 88,
+        "match": true
+      },
+      {
+        "tier": 2,
+        "phase": 5,
+        "expected_by_rom": 89,
+        "actual": 89,
+        "match": true
+      },
+      {
+        "tier": 2,
+        "phase": 6,
+        "expected_by_rom": 90,
+        "actual": 90,
+        "match": true
+      },
+      {
+        "tier": 2,
+        "phase": 7,
+        "expected_by_rom": 91,
+        "actual": 91,
+        "match": true
+      },
+      {
+        "tier": 3,
+        "phase": 0,
+        "expected_by_rom": 92,
+        "actual": 92,
+        "match": true
+      },
+      {
+        "tier": 3,
+        "phase": 1,
+        "expected_by_rom": 93,
+        "actual": 93,
+        "match": true
+      },
+      {
+        "tier": 3,
+        "phase": 2,
+        "expected_by_rom": 94,
+        "actual": 94,
+        "match": true
+      },
+      {
+        "tier": 3,
+        "phase": 3,
+        "expected_by_rom": 95,
+        "actual": 95,
+        "match": true
+      },
+      {
+        "tier": 3,
+        "phase": 4,
+        "expected_by_rom": 96,
+        "actual": 96,
+        "match": true
+      },
+      {
+        "tier": 3,
+        "phase": 5,
+        "expected_by_rom": 97,
+        "actual": 97,
+        "match": true
+      },
+      {
+        "tier": 3,
+        "phase": 6,
+        "expected_by_rom": 98,
+        "actual": 98,
+        "match": true
+      },
+      {
+        "tier": 3,
+        "phase": 7,
+        "expected_by_rom": 99,
+        "actual": 99,
+        "match": true
+      }
+    ],
+    "bob_lookup": {
+      "2": [
+        0,
+        3,
+        3
+      ],
+      "3": [
+        0,
+        3,
+        3
+      ],
+      "70": [
+        4,
+        1,
+        1
+      ],
+      "71": [
+        4,
+        1,
+        1
+      ]
+    },
+    "bob_y_displacements": [
+      4,
+      -2,
+      -2
+    ],
+    "sword_pickup_rgb_palette": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        80,
+        80,
+        80
+      ],
+      [
+        168,
+        168,
+        168
+      ],
+      [
+        248,
+        248,
+        248
+      ]
+    ],
+    "sword_pickup_pixels": {
+      "2": {
+        "1": {
+          "count": 34,
+          "matches_expected_rgb": 34,
+          "same_as_background": 33
+        },
+        "2": {
+          "count": 22,
+          "matches_expected_rgb": 22,
+          "same_as_background": 0
+        },
+        "3": {
+          "count": 13,
+          "matches_expected_rgb": 13,
+          "same_as_background": 0
+        }
+      },
+      "70": {
+        "1": {
+          "count": 34,
+          "matches_expected_rgb": 34,
+          "same_as_background": 33
+        },
+        "2": {
+          "count": 22,
+          "matches_expected_rgb": 22,
+          "same_as_background": 0
+        },
+        "3": {
+          "count": 13,
+          "matches_expected_rgb": 13,
+          "same_as_background": 0
+        }
+      }
+    }
+  },
+  "candidate": {
+    "sword_tile_identity": [
+      {
+        "tier": 1,
+        "phase": 0,
+        "expected_by_rom": 76,
+        "actual": 76,
+        "match": true
+      },
+      {
+        "tier": 1,
+        "phase": 1,
+        "expected_by_rom": 77,
+        "actual": 77,
+        "match": true
+      },
+      {
+        "tier": 1,
+        "phase": 2,
+        "expected_by_rom": 78,
+        "actual": 78,
+        "match": true
+      },
+      {
+        "tier": 1,
+        "phase": 3,
+        "expected_by_rom": 79,
+        "actual": 79,
+        "match": true
+      },
+      {
+        "tier": 1,
+        "phase": 4,
+        "expected_by_rom": 80,
+        "actual": 80,
+        "match": true
+      },
+      {
+        "tier": 1,
+        "phase": 5,
+        "expected_by_rom": 81,
+        "actual": 81,
+        "match": true
+      },
+      {
+        "tier": 1,
+        "phase": 6,
+        "expected_by_rom": 82,
+        "actual": 82,
+        "match": true
+      },
+      {
+        "tier": 1,
+        "phase": 7,
+        "expected_by_rom": 83,
+        "actual": 83,
+        "match": true
+      },
+      {
+        "tier": 2,
+        "phase": 0,
+        "expected_by_rom": 84,
+        "actual": 84,
+        "match": true
+      },
+      {
+        "tier": 2,
+        "phase": 1,
+        "expected_by_rom": 85,
+        "actual": 85,
+        "match": true
+      },
+      {
+        "tier": 2,
+        "phase": 2,
+        "expected_by_rom": 86,
+        "actual": 86,
+        "match": true
+      },
+      {
+        "tier": 2,
+        "phase": 3,
+        "expected_by_rom": 87,
+        "actual": 87,
+        "match": true
+      },
+      {
+        "tier": 2,
+        "phase": 4,
+        "expected_by_rom": 88,
+        "actual": 88,
+        "match": true
+      },
+      {
+        "tier": 2,
+        "phase": 5,
+        "expected_by_rom": 89,
+        "actual": 89,
+        "match": true
+      },
+      {
+        "tier": 2,
+        "phase": 6,
+        "expected_by_rom": 90,
+        "actual": 90,
+        "match": true
+      },
+      {
+        "tier": 2,
+        "phase": 7,
+        "expected_by_rom": 91,
+        "actual": 91,
+        "match": true
+      },
+      {
+        "tier": 3,
+        "phase": 0,
+        "expected_by_rom": 92,
+        "actual": 92,
+        "match": true
+      },
+      {
+        "tier": 3,
+        "phase": 1,
+        "expected_by_rom": 93,
+        "actual": 93,
+        "match": true
+      },
+      {
+        "tier": 3,
+        "phase": 2,
+        "expected_by_rom": 94,
+        "actual": 94,
+        "match": true
+      },
+      {
+        "tier": 3,
+        "phase": 3,
+        "expected_by_rom": 95,
+        "actual": 95,
+        "match": true
+      },
+      {
+        "tier": 3,
+        "phase": 4,
+        "expected_by_rom": 96,
+        "actual": 96,
+        "match": true
+      },
+      {
+        "tier": 3,
+        "phase": 5,
+        "expected_by_rom": 97,
+        "actual": 97,
+        "match": true
+      },
+      {
+        "tier": 3,
+        "phase": 6,
+        "expected_by_rom": 98,
+        "actual": 98,
+        "match": true
+      },
+      {
+        "tier": 3,
+        "phase": 7,
+        "expected_by_rom": 99,
+        "actual": 99,
+        "match": true
+      }
+    ],
+    "bob_lookup": {
+      "2": [
+        0,
+        3,
+        3
+      ],
+      "3": [
+        0,
+        3,
+        3
+      ],
+      "70": [
+        4,
+        1,
+        1
+      ],
+      "71": [
+        4,
+        1,
+        1
+      ]
+    },
+    "bob_y_displacements": [
+      4,
+      -2,
+      -2
+    ],
+    "sword_pickup_rgb_palette": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        80,
+        80,
+        80
+      ],
+      [
+        168,
+        168,
+        168
+      ],
+      [
+        248,
+        248,
+        248
+      ]
+    ],
+    "sword_pickup_pixels": {
+      "2": {
+        "1": {
+          "count": 34,
+          "matches_expected_rgb": 34,
+          "same_as_background": 33
+        },
+        "2": {
+          "count": 22,
+          "matches_expected_rgb": 22,
+          "same_as_background": 0
+        },
+        "3": {
+          "count": 13,
+          "matches_expected_rgb": 13,
+          "same_as_background": 0
+        }
+      },
+      "70": {
+        "1": {
+          "count": 34,
+          "matches_expected_rgb": 34,
+          "same_as_background": 33
+        },
+        "2": {
+          "count": 22,
+          "matches_expected_rgb": 22,
+          "same_as_background": 0
+        },
+        "3": {
+          "count": 13,
+          "matches_expected_rgb": 13,
+          "same_as_background": 0
+        }
+      }
+    }
+  }
+}

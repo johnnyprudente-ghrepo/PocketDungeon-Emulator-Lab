@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "scope": "isolated LR35902 instruction harness, not emulator or hardware",
+  "sha256": "c07abdf152004ea4b144541337fab688f261aea4065d82d1ca873ea66e657b45",
+  "changed_bytes": 92,
+  "clamp_raw_byte_cases": 512,
+  "synthetic_composite_frames": 1308,
+  "unclamped_frames_byte_identical_to_prior": 780,
+  "opaque_artwork_pixels_checked": 615196,
+  "peak_scanline": 10,
+  "max_renderer_cycles": 27544,
+  "prior_max_renderer_cycles": 23684,
+  "max_delta_cycles": 3860,
+  "max_render_only_shift_pixels": 20,
+  "core_wram_and_logical_oam_unchanged": true,
+  "unchanged_bytes_outside_patch": true
+}

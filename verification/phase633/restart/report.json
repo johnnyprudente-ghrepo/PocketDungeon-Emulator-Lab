@@ -1,0 +1,105 @@
+{
+  "checks": [
+    {
+      "name": "baseline sha256",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "baseline size",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "baseline logo",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "baseline cgb",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "baseline header",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "baseline global",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised sha256",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised size",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised logo",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised cgb",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised header",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "revised global",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate sha256",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate size",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate logo",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate cgb",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate header",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "candidate global",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "name": "Full emulator execution",
+      "status": "SKIP",
+      "detail": "static only"
+    }
+  ],
+  "limitations": [
+    "Normal gate uses injected kill count and position; boss HP zero is injected. No unassisted dungeon completion claimed.",
+    "Both accepted baseline and candidate must pass.",
+    "Static-only does not execute emulator."
+  ],
+  "mode": "static"
+}

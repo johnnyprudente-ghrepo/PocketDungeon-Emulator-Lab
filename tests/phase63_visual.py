@@ -11,7 +11,7 @@ from compare_roms import static, oam, tick, pos
 ROOT=Path(__file__).resolve().parents[1]
 BUILDS={
  'previous':('4e.1','36fddffe873a47ac1d4eeacac506fec6ed4d9f707026a173e3979b28dc334e86'),
- 'candidate':('4f','af2e7c3c1eb5aa71dafcc5ccca050f73f78b7b9216c5cd69605d463f2c0ec193')
+ 'revised':('4f','af2e7c3c1eb5aa71dafcc5ccca050f73f78b7b9216c5cd69605d463f2c0ec193'), 'candidate':('4f.1','c07abdf152004ea4b144541337fab688f261aea4065d82d1ca873ea66e657b45')
 }
 DIRECTIONS={'right':(0,1,100,False),'left':(0,-1,100,True),'up':(1,-1,52,False),'down':(1,1,0,False)}
 def snapshot(p):
@@ -219,7 +219,7 @@ def main():
                             check('boss '+direction+' scanline',all(t['peak']<=10 for t in trace),{'peak':max(t['peak'] for t in trace),'over_frames':sum(t['over']>0 for t in trace)},True)
                             if strict:
                                 check('boss '+direction+' hero identity',all(t['hero'] for t in trace),{'frames':len(trace)})
-                                check('boss '+direction+' actual boss sprite',all(t['boss_tile'] in range(176,176+4*(16 if bid==3 else 9)) for t in trace) if label=='candidate' else all(t['boss_tile']==0xef+bid for t in trace),{'tile_ids':sorted({str(t['boss_tile']) for t in trace})})
+                                check('boss '+direction+' actual boss sprite',all(t['boss_tile'] in range(176,176+4*(16 if bid==3 else 9)) for t in trace) if label!='previous' else all(t['boss_tile']==0xef+bid for t in trace),{'tile_ids':sorted({str(t['boss_tile']) for t in trace})})
                                 check('boss '+direction+' active HUD',hud_ok(p),{'row':list(p.memory[0,0x9800:0x9814])})
                                 # Controlled position just outside the upper-left pillar: original collision box
                                 # accepts x=32 boundary, blocks x>32 with y=48.
