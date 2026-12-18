@@ -1,0 +1,100 @@
+{
+  "build": "Test014-A",
+  "base_sha256": "5a95788562e7df1ba45b48c4d4e42c9823decde786902be3b9c84cab74833d25",
+  "sha256": "4ac6236382ffd2838806da60dbccca5215bc015755879e919c5ea0109a780e7d",
+  "rom_bytes": 65536,
+  "sram_bytes": 8192,
+  "regions": {
+    "start_pause_hook": [
+      1920,
+      2024
+    ],
+    "fixed_bank_bridge": [
+      16320,
+      16370
+    ],
+    "init_release_guard": [
+      16229,
+      16251
+    ],
+    "new_run_release_guard": [
+      12902,
+      12905
+    ],
+    "pause_bank3": [
+      49408,
+      58460
+    ],
+    "title_header": [
+      308,
+      323
+    ],
+    "checksums": [
+      333,
+      336
+    ]
+  },
+  "bank3_bytes": 9052,
+  "pause_tiles": 65,
+  "pause_symbols": {
+    "pause": 16640,
+    "boss": 16716,
+    "diagnostic": 16724,
+    "prepare": 16729,
+    "attrs": 16798,
+    "initial_rows": 16818,
+    "loop": 16836,
+    "pressed": 16860,
+    "up": 16902,
+    "down": 16911,
+    "select": 16917,
+    "menu_button": 16923,
+    "failed": 16994,
+    "unavailable": 17002,
+    "confirm": 17010,
+    "confirm_input": 17025,
+    "toggle": 17055,
+    "confirm_button": 17063,
+    "cancel": 17095,
+    "redraw": 17107,
+    "resume": 17113,
+    "quit": 17163,
+    "release": 17173,
+    "keys": 17191,
+    "vblank": 17224,
+    "vblank_leave": 17224,
+    "vblank_enter": 17231,
+    "copy16": 17239,
+    "rowcopy": 17249,
+    "rowbyte": 17251,
+    "map_ptr": 17267,
+    "confirm_map": 17287,
+    "confirm_offset": 17299,
+    "map_index": 17304,
+    "map_add": 17313,
+    "draw_live": 17319,
+    "row_group": 17327,
+    "notice_add": 17357,
+    "tiles": 17372,
+    "maps": 18412,
+    "notices": 25612
+  },
+  "fixed_symbols": {
+    "start_down": 1948,
+    "lcd": 1994,
+    "save_bridge": 16351
+  },
+  "pause_wram": {
+    "active": 53083,
+    "selection": 53084,
+    "dialog": 53085,
+    "reason": 53086,
+    "notice": 53087
+  },
+  "save_compatibility": "Unchanged PDSV v1, 268-byte payload, 285-byte record, original engine and offsets",
+  "limitations": [
+    "Save disabled in boss fights, diagnostic mode and active sword attack; finish attack before saving.",
+    "Return to title always asks for discard confirmation.",
+    "No autosave policy changes."
+  ]
+}

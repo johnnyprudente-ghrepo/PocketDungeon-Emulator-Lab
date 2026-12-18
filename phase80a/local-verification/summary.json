@@ -1,0 +1,102 @@
+{
+  "status": "PASS_WITH_INHERITED_REVIEW",
+  "candidate_sha256": "4ac6236382ffd2838806da60dbccca5215bc015755879e919c5ea0109a780e7d",
+  "candidate_totals": {
+    "PASS": 745,
+    "FAIL": 0,
+    "REVIEW": 3,
+    "SKIP": 0
+  },
+  "stable_totals": {
+    "PASS": 778,
+    "FAIL": 0,
+    "REVIEW": 3,
+    "SKIP": 0
+  },
+  "helper_oracle_checks": 18,
+  "suites": {
+    "integrity": {
+      "PASS": 13,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "pause": {
+      "PASS": 10,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "persistence": {
+      "PASS": 11,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "frozen/preflight": {
+      "PASS": 4,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "frozen/boss": {
+      "PASS": 278,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "frozen/effects": {
+      "PASS": 190,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "frozen/doors": {
+      "PASS": 33,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "frozen/visual": {
+      "PASS": 170,
+      "FAIL": 0,
+      "REVIEW": 3,
+      "SKIP": 0
+    },
+    "frozen/restart": {
+      "PASS": 36,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    }
+  },
+  "findings": [
+    {
+      "suite": "frozen/visual",
+      "name": "revised combat effect retention",
+      "status": "REVIEW",
+      "detail": {
+        "requested": 98,
+        "present": 47,
+        "reason": "Tuple evidence only; culling and logical/shadow timing require review; no guaranteed loot fixture."
+      }
+    },
+    {
+      "suite": "frozen/visual",
+      "name": "candidate combat effect retention",
+      "status": "REVIEW",
+      "detail": {
+        "requested": 98,
+        "present": 47,
+        "reason": "Tuple evidence only; culling and logical/shadow timing require review; no guaranteed loot fixture."
+      }
+    },
+    {
+      "suite": "frozen/visual",
+      "name": "ordinary room transition blanking",
+      "status": "REVIEW",
+      "detail": "Retained frozen heuristic; dedicated natural doorway suite tests actual transitions."
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,672 @@
+{
+  "baseline_commit": "e8a7247a40a430ff994e0545d66adeda23b7ebc6",
+  "purpose": "pin exact deployed ancestor regression code and ROMs; 49 root and 49 embedded files retained",
+  "count": 133,
+  "files": [
+    {
+      "path": ".github/workflows/boss-regression-phase63.yml",
+      "sha256": "16a4a94a7ec7a968d90a1a70f42d0b2934d90916cbd057ceb09022def6df3ac5",
+      "bytes": 3201
+    },
+    {
+      "path": ".github/workflows/persistence-phase70a.yml",
+      "sha256": "fa01de44e5fa6ced7cdabcee6503b7d64f60238b9206805e36dc8cb14d9092ba",
+      "bytes": 2698
+    },
+    {
+      "path": ".github/workflows/persistence-phase70b.yml",
+      "sha256": "297b9a6ace765f2180d6bd1820bb3c06d883a6ffd378981c6e21af6476994f81",
+      "bytes": 3138
+    },
+    {
+      "path": ".github/workflows/persistence-phase70c.yml",
+      "sha256": "77e9d88afc3c48276842ed9b8b3b1a1f8953673e2c838ec391c5032f7eb7400d",
+      "bytes": 3744
+    },
+    {
+      "path": "MANUAL-ACCEPTANCE-633.md",
+      "sha256": "c3205fb4a1a2d6a4c100e6829ad1583e98546e710bc589b89db06944bf5f3cf3",
+      "bytes": 1716
+    },
+    {
+      "path": "PHASE633.md",
+      "sha256": "92bd8174fc655bf1c34af1a0572c641908d14f182f1b44e81e39c61462c3b74f",
+      "bytes": 4929
+    },
+    {
+      "path": "ROM-SHA256SUMS.txt",
+      "sha256": "02eba121697e6b6e3583127c3dad1833c576fbedd4b32de78e004fa470ec1039",
+      "bytes": 304
+    },
+    {
+      "path": "Test012.4f.1-README.md",
+      "sha256": "9bfd19ca6788034797ae5349845a8f2fec4240adb0a50d9468f2e1eb26087701",
+      "bytes": 2749
+    },
+    {
+      "path": "build/build_test012_4d.py",
+      "sha256": "8dab071ad23f0880d4a9967316f720a372a9fe764b67f6d82382994d733f6d74",
+      "bytes": 15822
+    },
+    {
+      "path": "build/build_test012_4f.py",
+      "sha256": "b08d7609c8755b4070f25a5a7d965095b7741116e7434093ee5b6609e1c43518",
+      "bytes": 8231
+    },
+    {
+      "path": "build/build_test012_4f_1.py",
+      "sha256": "11574d84cca87aff9aafcaa6c58022d197a7416f6806730881d628ef8a74c270",
+      "bytes": 2661
+    },
+    {
+      "path": "build/verify_boss_4f.py",
+      "sha256": "8b2304850a2e93054b33325281764b7ad5d6b7b625827ec9f7e406bb9aec9733",
+      "bytes": 3805
+    },
+    {
+      "path": "build/verify_boss_4f_1.py",
+      "sha256": "aab9bcc8da3d5c5c326098b9671ac23c5d3e7623728db16ecc36f2fc25bf45bb",
+      "bytes": 4196
+    },
+    {
+      "path": "build/verify_render_routines.py",
+      "sha256": "e0a0f85361283f56017c3f9188084e960d213ef36f08ad16d1d2fb37a15089e8",
+      "bytes": 10329
+    },
+    {
+      "path": "fixtures/phase63-ci/left-boss-obj-off.png",
+      "sha256": "26a82a6f79699708cf2735ca40ff6a0ead4c0a381cc3a0b43b32f68ad3f6477d",
+      "bytes": 1270
+    },
+    {
+      "path": "fixtures/phase63-ci/left-boss-obj-on.png",
+      "sha256": "55fc76462e611640221401fbbdeaa352feca0679295d3ab7e65f6e675cb6be7f",
+      "bytes": 1724
+    },
+    {
+      "path": "fixtures/phase63-ci/original-diagnostic.json",
+      "sha256": "0cea50ef68ba35d403d5e9fb676acf430083cc19005a7c3ffa67738ea40320cd",
+      "bytes": 1665
+    },
+    {
+      "path": "fixtures/phase63-ci/right-boss-obj-off.png",
+      "sha256": "fda3eb15299781e21a83c89d6610b3c4837e37eae15838121f285d67b0fb11c9",
+      "bytes": 1293
+    },
+    {
+      "path": "fixtures/phase63-ci/right-boss-obj-on.png",
+      "sha256": "1af7581c5055570de2ac74cd6f002079185f9a00a46be9483c790bf0e5e95c74",
+      "bytes": 1924
+    },
+    {
+      "path": "fixtures/phase63-ci/up-boss-obj-off.png",
+      "sha256": "30f0a776ca5ab347d7b5d5e3982d19d473553149c6b6d2992a7b959b9fa153af",
+      "bytes": 1286
+    },
+    {
+      "path": "fixtures/phase63-ci/up-boss-obj-on.png",
+      "sha256": "e44ca878d793c0a53fac6e0d4cdc4a6f27ab8565282d6ec89c87b16cccc6f671",
+      "bytes": 1691
+    },
+    {
+      "path": "fixtures/phase632-ci/candidate-gear-bob-2-obj-off.png",
+      "sha256": "ffbc3369287e52706e73ab0b006a9672eb5f288731a3ffe6691b30f0579b661d",
+      "bytes": 1051
+    },
+    {
+      "path": "fixtures/phase632-ci/candidate-gear-bob-2-obj-on.png",
+      "sha256": "4fadc6b65a05274c60d4a4e814cd0df57f551bbd7a18fc7954e778364d7de8d5",
+      "bytes": 1584
+    },
+    {
+      "path": "fixtures/phase632-ci/candidate-gear-bob-70-obj-off.png",
+      "sha256": "ffbc3369287e52706e73ab0b006a9672eb5f288731a3ffe6691b30f0579b661d",
+      "bytes": 1051
+    },
+    {
+      "path": "fixtures/phase632-ci/candidate-gear-bob-70-obj-on.png",
+      "sha256": "64d6e56308ab19f1c94de1f13d77fc54dbb6aee21879e77ad6b1796a8af85d35",
+      "bytes": 1563
+    },
+    {
+      "path": "fixtures/phase632-ci/effect-diagnostic.json",
+      "sha256": "792a5fa70505d1fdaa7f334aa7a8ebac8ee72fea7cec7161729497be20704e20",
+      "bytes": 9132
+    },
+    {
+      "path": "fixtures/phase632-ci/loot-records.json",
+      "sha256": "517e31547f13251c6f2a484b10c85a4f699bfd9d79e3a123d9f031796908992a",
+      "bytes": 5745
+    },
+    {
+      "path": "fixtures/phase632-ci/previous-gear-bob-2-obj-off.png",
+      "sha256": "ffbc3369287e52706e73ab0b006a9672eb5f288731a3ffe6691b30f0579b661d",
+      "bytes": 1051
+    },
+    {
+      "path": "fixtures/phase632-ci/previous-gear-bob-2-obj-on.png",
+      "sha256": "4fadc6b65a05274c60d4a4e814cd0df57f551bbd7a18fc7954e778364d7de8d5",
+      "bytes": 1584
+    },
+    {
+      "path": "fixtures/phase632-ci/previous-gear-bob-70-obj-off.png",
+      "sha256": "ffbc3369287e52706e73ab0b006a9672eb5f288731a3ffe6691b30f0579b661d",
+      "bytes": 1051
+    },
+    {
+      "path": "fixtures/phase632-ci/previous-gear-bob-70-obj-on.png",
+      "sha256": "64d6e56308ab19f1c94de1f13d77fc54dbb6aee21879e77ad6b1796a8af85d35",
+      "bytes": 1563
+    },
+    {
+      "path": "phase70/ROM-SHA256SUMS-013.txt",
+      "sha256": "aa282849ffe1a75df8cc8857aa5f965f03b63a169353637d951cfd2577aaed76",
+      "bytes": 201
+    },
+    {
+      "path": "phase70/build/build_test013a.py",
+      "sha256": "ee0319eefac5d4c29bd3164fdeb192a50778e1dda31674bd68c8d67dd4832969",
+      "bytes": 11930
+    },
+    {
+      "path": "phase70/build/verify_test013a.py",
+      "sha256": "86d8f60dce0b6c9717edcbf22ebcda2c39e60a98a0544e6b443e5fb1cf9bbab1",
+      "bytes": 15568
+    },
+    {
+      "path": "phase70/frozen-identities.json",
+      "sha256": "1a31d2984f79f48e62b5d6a07faf834cf24c305bafd30db8d12c11896a95adfc",
+      "bytes": 17182
+    },
+    {
+      "path": "phase70/frozen/.github/workflows/boss-regression-phase63.yml",
+      "sha256": "16a4a94a7ec7a968d90a1a70f42d0b2934d90916cbd057ceb09022def6df3ac5",
+      "bytes": 3201
+    },
+    {
+      "path": "phase70/frozen/MANUAL-ACCEPTANCE-633.md",
+      "sha256": "c3205fb4a1a2d6a4c100e6829ad1583e98546e710bc589b89db06944bf5f3cf3",
+      "bytes": 1716
+    },
+    {
+      "path": "phase70/frozen/PHASE633.md",
+      "sha256": "92bd8174fc655bf1c34af1a0572c641908d14f182f1b44e81e39c61462c3b74f",
+      "bytes": 4929
+    },
+    {
+      "path": "phase70/frozen/ROM-SHA256SUMS.txt",
+      "sha256": "02eba121697e6b6e3583127c3dad1833c576fbedd4b32de78e004fa470ec1039",
+      "bytes": 304
+    },
+    {
+      "path": "phase70/frozen/Test012.4f.1-README.md",
+      "sha256": "9bfd19ca6788034797ae5349845a8f2fec4240adb0a50d9468f2e1eb26087701",
+      "bytes": 2749
+    },
+    {
+      "path": "phase70/frozen/build/build_test012_4d.py",
+      "sha256": "8dab071ad23f0880d4a9967316f720a372a9fe764b67f6d82382994d733f6d74",
+      "bytes": 15822
+    },
+    {
+      "path": "phase70/frozen/build/build_test012_4f.py",
+      "sha256": "b08d7609c8755b4070f25a5a7d965095b7741116e7434093ee5b6609e1c43518",
+      "bytes": 8231
+    },
+    {
+      "path": "phase70/frozen/build/build_test012_4f_1.py",
+      "sha256": "11574d84cca87aff9aafcaa6c58022d197a7416f6806730881d628ef8a74c270",
+      "bytes": 2661
+    },
+    {
+      "path": "phase70/frozen/build/verify_boss_4f.py",
+      "sha256": "8b2304850a2e93054b33325281764b7ad5d6b7b625827ec9f7e406bb9aec9733",
+      "bytes": 3805
+    },
+    {
+      "path": "phase70/frozen/build/verify_boss_4f_1.py",
+      "sha256": "aab9bcc8da3d5c5c326098b9671ac23c5d3e7623728db16ecc36f2fc25bf45bb",
+      "bytes": 4196
+    },
+    {
+      "path": "phase70/frozen/build/verify_render_routines.py",
+      "sha256": "e0a0f85361283f56017c3f9188084e960d213ef36f08ad16d1d2fb37a15089e8",
+      "bytes": 10329
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase63-ci/left-boss-obj-off.png",
+      "sha256": "26a82a6f79699708cf2735ca40ff6a0ead4c0a381cc3a0b43b32f68ad3f6477d",
+      "bytes": 1270
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase63-ci/left-boss-obj-on.png",
+      "sha256": "55fc76462e611640221401fbbdeaa352feca0679295d3ab7e65f6e675cb6be7f",
+      "bytes": 1724
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase63-ci/original-diagnostic.json",
+      "sha256": "0cea50ef68ba35d403d5e9fb676acf430083cc19005a7c3ffa67738ea40320cd",
+      "bytes": 1665
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase63-ci/right-boss-obj-off.png",
+      "sha256": "fda3eb15299781e21a83c89d6610b3c4837e37eae15838121f285d67b0fb11c9",
+      "bytes": 1293
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase63-ci/right-boss-obj-on.png",
+      "sha256": "1af7581c5055570de2ac74cd6f002079185f9a00a46be9483c790bf0e5e95c74",
+      "bytes": 1924
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase63-ci/up-boss-obj-off.png",
+      "sha256": "30f0a776ca5ab347d7b5d5e3982d19d473553149c6b6d2992a7b959b9fa153af",
+      "bytes": 1286
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase63-ci/up-boss-obj-on.png",
+      "sha256": "e44ca878d793c0a53fac6e0d4cdc4a6f27ab8565282d6ec89c87b16cccc6f671",
+      "bytes": 1691
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase632-ci/candidate-gear-bob-2-obj-off.png",
+      "sha256": "ffbc3369287e52706e73ab0b006a9672eb5f288731a3ffe6691b30f0579b661d",
+      "bytes": 1051
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase632-ci/candidate-gear-bob-2-obj-on.png",
+      "sha256": "4fadc6b65a05274c60d4a4e814cd0df57f551bbd7a18fc7954e778364d7de8d5",
+      "bytes": 1584
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase632-ci/candidate-gear-bob-70-obj-off.png",
+      "sha256": "ffbc3369287e52706e73ab0b006a9672eb5f288731a3ffe6691b30f0579b661d",
+      "bytes": 1051
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase632-ci/candidate-gear-bob-70-obj-on.png",
+      "sha256": "64d6e56308ab19f1c94de1f13d77fc54dbb6aee21879e77ad6b1796a8af85d35",
+      "bytes": 1563
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase632-ci/effect-diagnostic.json",
+      "sha256": "792a5fa70505d1fdaa7f334aa7a8ebac8ee72fea7cec7161729497be20704e20",
+      "bytes": 9132
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase632-ci/loot-records.json",
+      "sha256": "517e31547f13251c6f2a484b10c85a4f699bfd9d79e3a123d9f031796908992a",
+      "bytes": 5745
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase632-ci/previous-gear-bob-2-obj-off.png",
+      "sha256": "ffbc3369287e52706e73ab0b006a9672eb5f288731a3ffe6691b30f0579b661d",
+      "bytes": 1051
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase632-ci/previous-gear-bob-2-obj-on.png",
+      "sha256": "4fadc6b65a05274c60d4a4e814cd0df57f551bbd7a18fc7954e778364d7de8d5",
+      "bytes": 1584
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase632-ci/previous-gear-bob-70-obj-off.png",
+      "sha256": "ffbc3369287e52706e73ab0b006a9672eb5f288731a3ffe6691b30f0579b661d",
+      "bytes": 1051
+    },
+    {
+      "path": "phase70/frozen/fixtures/phase632-ci/previous-gear-bob-70-obj-on.png",
+      "sha256": "64d6e56308ab19f1c94de1f13d77fc54dbb6aee21879e77ad6b1796a8af85d35",
+      "bytes": 1563
+    },
+    {
+      "path": "phase70/frozen/requirements.txt",
+      "sha256": "fd159d73706b961cf9a2816725c8442b0646875e9cf0354e76a81f92e6bf70d2",
+      "bytes": 76
+    },
+    {
+      "path": "phase70/frozen/roms/PocketDungeon-Test012.4e.1.gbc",
+      "sha256": "36fddffe873a47ac1d4eeacac506fec6ed4d9f707026a173e3979b28dc334e86",
+      "bytes": 32768
+    },
+    {
+      "path": "phase70/frozen/roms/PocketDungeon-Test012.4f.1.gbc",
+      "sha256": "c07abdf152004ea4b144541337fab688f261aea4065d82d1ca873ea66e657b45",
+      "bytes": 32768
+    },
+    {
+      "path": "phase70/frozen/roms/PocketDungeon-Test012.4f.1.manifest.json",
+      "sha256": "d522a169affeae819298d7588ddb80fc44806032d111e386334252cfb868e352",
+      "bytes": 992
+    },
+    {
+      "path": "phase70/frozen/roms/PocketDungeon-Test012.4f.gbc",
+      "sha256": "af2e7c3c1eb5aa71dafcc5ccca050f73f78b7b9216c5cd69605d463f2c0ec193",
+      "bytes": 32768
+    },
+    {
+      "path": "phase70/frozen/roms/PocketDungeon-Test012.4f.manifest.json",
+      "sha256": "2a266f0d9865f82490e3ae1f85885afe097ebd44bde2dfc3dd4e2d329a123a6b",
+      "bytes": 1864
+    },
+    {
+      "path": "phase70/frozen/tests/compare_roms.py",
+      "sha256": "987b001caf4b5beba97ded78e4808d12d69c4896bc466471b55e46190def503a",
+      "bytes": 7481
+    },
+    {
+      "path": "phase70/frozen/tests/phase631_boss.py",
+      "sha256": "85ff9e9d55cf78ecd93e15a7b63edef07590a76f6bb31f80b6db052e3595b02b",
+      "bytes": 6128
+    },
+    {
+      "path": "phase70/frozen/tests/phase631_boss_capture.py",
+      "sha256": "1b6d0ac9a23d2d19305feb9fc65a9546027c0fc4fc2ecc10cf0798a20eee927e",
+      "bytes": 4797
+    },
+    {
+      "path": "phase70/frozen/tests/phase631_capture.py",
+      "sha256": "442aa59c1af62a7af3d2cb4d4364c77a65cbf8a5d6791ba9e62a846db0f29849",
+      "bytes": 7660
+    },
+    {
+      "path": "phase70/frozen/tests/phase631_doors.py",
+      "sha256": "c642891ab9ee65395ea62a7431528c872e4c3ae2074f4025065e9149264628a1",
+      "bytes": 10661
+    },
+    {
+      "path": "phase70/frozen/tests/phase631_effects.py",
+      "sha256": "94dc17bc3f8bae07f11bdf69df1711cabbccfcd39aa48f8d8df260b89d194cd0",
+      "bytes": 11287
+    },
+    {
+      "path": "phase70/frozen/tests/phase631_summary.py",
+      "sha256": "950913ad47f746ad8de5c56043fc17d567731b1c6f981981c33845458e6f4f8f",
+      "bytes": 2301
+    },
+    {
+      "path": "phase70/frozen/tests/phase632_preflight.py",
+      "sha256": "e7454552d229efe70fa7b0306ef87e5f56ef4005c3322d5f4e858e83d4afcd2b",
+      "bytes": 1845
+    },
+    {
+      "path": "phase70/frozen/tests/phase633_oracles.py",
+      "sha256": "9e86fe07bb154985f4834f26316be5138d425a9aff9230ff9c28e42604037c17",
+      "bytes": 3364
+    },
+    {
+      "path": "phase70/frozen/tests/phase63_boss.py",
+      "sha256": "dfc599a195715dc8cb0aa5017c95df1468dafdb6e80bda903a32c68d929895a5",
+      "bytes": 7267
+    },
+    {
+      "path": "phase70/frozen/tests/phase63_restart.py",
+      "sha256": "de49467faf6ad2c18924966a23e2f099570d08f5fa6f337899712fd84d871c40",
+      "bytes": 5306
+    },
+    {
+      "path": "phase70/frozen/tests/phase63_visual.py",
+      "sha256": "208d671fa78daadd8dbc59781009995791f2f3475551c7d670f4cce49e60692a",
+      "bytes": 30433
+    },
+    {
+      "path": "phase70/frozen/tests/reference_validation.py",
+      "sha256": "e1b31b6e1365827d125ea63c5e390b529f7a8a26df110cc92072c04d16a5e088",
+      "bytes": 6231
+    },
+    {
+      "path": "phase70/frozen/tests/test_phase631_helpers.py",
+      "sha256": "1ad5417b8b973c8ac3cf27f4468fe04c9c7c4c6deb67bcbf8be43cb975796b84",
+      "bytes": 8106
+    },
+    {
+      "path": "phase70/frozen/tests/test_phase633_oracles.py",
+      "sha256": "317e55c0789caf1fe1aa0bf277d34a1161db52b8bfe2dfbc2f048cee5f96010b",
+      "bytes": 3235
+    },
+    {
+      "path": "phase70/requirements-phase70.txt",
+      "sha256": "fd159d73706b961cf9a2816725c8442b0646875e9cf0354e76a81f92e6bf70d2",
+      "bytes": 76
+    },
+    {
+      "path": "phase70/roms/PocketDungeon-Test012.4f.1.gbc",
+      "sha256": "c07abdf152004ea4b144541337fab688f261aea4065d82d1ca873ea66e657b45",
+      "bytes": 32768
+    },
+    {
+      "path": "phase70/roms/PocketDungeon-Test013-A.gbc",
+      "sha256": "8e4601fad4310b996bd9f2344c7286e497bc4456ce294e266caae2de774edb3c",
+      "bytes": 65536
+    },
+    {
+      "path": "phase70/roms/PocketDungeon-Test013-A.manifest.json",
+      "sha256": "aa0dd30ce4074a4ce1a61c9e834a693478f1cb7a0149abb6c16fbd35158bcc40",
+      "bytes": 2157
+    },
+    {
+      "path": "phase70/tests/phase70_frozen_adapter.py",
+      "sha256": "90a93de6a68905bc41d260c32d36115e47f1eb856c4dc1ebc81b39a91650eb87",
+      "bytes": 6335
+    },
+    {
+      "path": "phase70/tests/phase70_persistence.py",
+      "sha256": "797ed4fb0d29219006b447aa453e05ee428917845de31b9cff73428d48e82fce",
+      "bytes": 10338
+    },
+    {
+      "path": "phase70/tests/phase70_summary.py",
+      "sha256": "708c57a9f8470dc11d0e06eec04839bc8e5fdc64a49c97401620298372f290be",
+      "bytes": 2591
+    },
+    {
+      "path": "phase70b/ROM-SHA256SUMS-013B.txt",
+      "sha256": "4b9459a47f3b5ffa434674cc6ee6c19a15a49d5a073d4eb1b9751e5ac0a31531",
+      "bytes": 99
+    },
+    {
+      "path": "phase70b/requirements-phase70.txt",
+      "sha256": "fd159d73706b961cf9a2816725c8442b0646875e9cf0354e76a81f92e6bf70d2",
+      "bytes": 76
+    },
+    {
+      "path": "phase70b/roms/PocketDungeon-Test013-B.gbc",
+      "sha256": "ddbda9aab660b6dae4f309968985cf4e2ad2b8e14b063e099bece504846f9ea1",
+      "bytes": 65536
+    },
+    {
+      "path": "phase70b/roms/PocketDungeon-Test013-B.manifest.json",
+      "sha256": "20d44e1671d835cc6385dae56c3b234c6929f1c0298c801b55989e4d5fdc4853",
+      "bytes": 1988
+    },
+    {
+      "path": "phase70b/tests/phase70b_frozen.py",
+      "sha256": "2100ef165d3dbc9012d251938bf85950b3fa36a4c7b0762aff02aa9b9e36ca02",
+      "bytes": 6726
+    },
+    {
+      "path": "phase70b/tests/phase70b_integrity.py",
+      "sha256": "8ac19c7c6890811bebd3db49c2b57b90e6134f2aea0e053db3dd610c224597fb",
+      "bytes": 2134
+    },
+    {
+      "path": "phase70b/tests/phase70b_menu.py",
+      "sha256": "a664ddbfcef30001235625363f243af62bf5fef140780dcbb51177e3acc2ee8a",
+      "bytes": 9496
+    },
+    {
+      "path": "phase70b/tests/phase70b_persistence.py",
+      "sha256": "42d145f0d8a8f90842b250127e94a948bdd981188dc8741e3d9b305f5766225e",
+      "bytes": 10604
+    },
+    {
+      "path": "phase70b/tests/phase70b_summary.py",
+      "sha256": "089e3809a131bd3656cbddf9d449fd505fc638daf74872988a8b0db7085a4721",
+      "bytes": 2936
+    },
+    {
+      "path": "phase70b/tests/title_adapter.py",
+      "sha256": "83da4cd5565c1e1fbec957682061819d894cd344edfc5ffbc604e9297d164f24",
+      "bytes": 2395
+    },
+    {
+      "path": "phase70b/tools/build_test013b.py",
+      "sha256": "0f677e9ad226ef6c7c11b4cba6f93a263730ca4e13b4394a1b36b2d832f5ca03",
+      "bytes": 17710
+    },
+    {
+      "path": "phase70c/ROM-SHA256SUMS-013C.txt",
+      "sha256": "8f07d8dbd976340ef452c8103aa0e887d84938801df6bab274c4823416efa715",
+      "bytes": 99
+    },
+    {
+      "path": "phase70c/requirements-phase70.txt",
+      "sha256": "fd159d73706b961cf9a2816725c8442b0646875e9cf0354e76a81f92e6bf70d2",
+      "bytes": 76
+    },
+    {
+      "path": "phase70c/roms/PocketDungeon-Test013-C.gbc",
+      "sha256": "5a95788562e7df1ba45b48c4d4e42c9823decde786902be3b9c84cab74833d25",
+      "bytes": 65536
+    },
+    {
+      "path": "phase70c/roms/PocketDungeon-Test013-C.manifest.json",
+      "sha256": "a08e9dff7fda3fab2859d1eba2a4c4c9965b8a88a30ef32e2719fa237c9847a2",
+      "bytes": 5103
+    },
+    {
+      "path": "phase70c/tests/phase70c_frozen.py",
+      "sha256": "23f11f9b58363b71973a7b2c4684cbe4d919daee2a525286b3b867513ed6661c",
+      "bytes": 6809
+    },
+    {
+      "path": "phase70c/tests/phase70c_integrity.py",
+      "sha256": "4c9bf12328801391fa90d06ac73d8da0c1e79dfcd3bd51e01f96716fdd9223e5",
+      "bytes": 2559
+    },
+    {
+      "path": "phase70c/tests/phase70c_persistence.py",
+      "sha256": "bf890decc0953d7b8954d4b8a6968b7d5cebda374fc5616995d447200ab56c22",
+      "bytes": 22922
+    },
+    {
+      "path": "phase70c/tests/phase70c_summary.py",
+      "sha256": "ea86611464f938388fd50ef9fc5e6ce8f56c90667412af7a60e103ea57d0d203",
+      "bytes": 2718
+    },
+    {
+      "path": "phase70c/tests/title_adapter.py",
+      "sha256": "83da4cd5565c1e1fbec957682061819d894cd344edfc5ffbc604e9297d164f24",
+      "bytes": 2395
+    },
+    {
+      "path": "phase70c/tools/build_test013c.py",
+      "sha256": "039f11c371f6a8101430199b83c96cb2ef437a69425baea8d30c3a870a029a1d",
+      "bytes": 31195
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "fd159d73706b961cf9a2816725c8442b0646875e9cf0354e76a81f92e6bf70d2",
+      "bytes": 76
+    },
+    {
+      "path": "roms/PocketDungeon-Test012.4e.1.gbc",
+      "sha256": "36fddffe873a47ac1d4eeacac506fec6ed4d9f707026a173e3979b28dc334e86",
+      "bytes": 32768
+    },
+    {
+      "path": "roms/PocketDungeon-Test012.4f.1.gbc",
+      "sha256": "c07abdf152004ea4b144541337fab688f261aea4065d82d1ca873ea66e657b45",
+      "bytes": 32768
+    },
+    {
+      "path": "roms/PocketDungeon-Test012.4f.1.manifest.json",
+      "sha256": "d522a169affeae819298d7588ddb80fc44806032d111e386334252cfb868e352",
+      "bytes": 992
+    },
+    {
+      "path": "roms/PocketDungeon-Test012.4f.gbc",
+      "sha256": "af2e7c3c1eb5aa71dafcc5ccca050f73f78b7b9216c5cd69605d463f2c0ec193",
+      "bytes": 32768
+    },
+    {
+      "path": "roms/PocketDungeon-Test012.4f.manifest.json",
+      "sha256": "2a266f0d9865f82490e3ae1f85885afe097ebd44bde2dfc3dd4e2d329a123a6b",
+      "bytes": 1864
+    },
+    {
+      "path": "tests/compare_roms.py",
+      "sha256": "987b001caf4b5beba97ded78e4808d12d69c4896bc466471b55e46190def503a",
+      "bytes": 7481
+    },
+    {
+      "path": "tests/phase631_boss.py",
+      "sha256": "85ff9e9d55cf78ecd93e15a7b63edef07590a76f6bb31f80b6db052e3595b02b",
+      "bytes": 6128
+    },
+    {
+      "path": "tests/phase631_boss_capture.py",
+      "sha256": "1b6d0ac9a23d2d19305feb9fc65a9546027c0fc4fc2ecc10cf0798a20eee927e",
+      "bytes": 4797
+    },
+    {
+      "path": "tests/phase631_capture.py",
+      "sha256": "442aa59c1af62a7af3d2cb4d4364c77a65cbf8a5d6791ba9e62a846db0f29849",
+      "bytes": 7660
+    },
+    {
+      "path": "tests/phase631_doors.py",
+      "sha256": "c642891ab9ee65395ea62a7431528c872e4c3ae2074f4025065e9149264628a1",
+      "bytes": 10661
+    },
+    {
+      "path": "tests/phase631_effects.py",
+      "sha256": "94dc17bc3f8bae07f11bdf69df1711cabbccfcd39aa48f8d8df260b89d194cd0",
+      "bytes": 11287
+    },
+    {
+      "path": "tests/phase631_summary.py",
+      "sha256": "950913ad47f746ad8de5c56043fc17d567731b1c6f981981c33845458e6f4f8f",
+      "bytes": 2301
+    },
+    {
+      "path": "tests/phase632_preflight.py",
+      "sha256": "e7454552d229efe70fa7b0306ef87e5f56ef4005c3322d5f4e858e83d4afcd2b",
+      "bytes": 1845
+    },
+    {
+      "path": "tests/phase633_oracles.py",
+      "sha256": "9e86fe07bb154985f4834f26316be5138d425a9aff9230ff9c28e42604037c17",
+      "bytes": 3364
+    },
+    {
+      "path": "tests/phase63_boss.py",
+      "sha256": "dfc599a195715dc8cb0aa5017c95df1468dafdb6e80bda903a32c68d929895a5",
+      "bytes": 7267
+    },
+    {
+      "path": "tests/phase63_restart.py",
+      "sha256": "de49467faf6ad2c18924966a23e2f099570d08f5fa6f337899712fd84d871c40",
+      "bytes": 5306
+    },
+    {
+      "path": "tests/phase63_visual.py",
+      "sha256": "208d671fa78daadd8dbc59781009995791f2f3475551c7d670f4cce49e60692a",
+      "bytes": 30433
+    },
+    {
+      "path": "tests/reference_validation.py",
+      "sha256": "e1b31b6e1365827d125ea63c5e390b529f7a8a26df110cc92072c04d16a5e088",
+      "bytes": 6231
+    },
+    {
+      "path": "tests/test_phase631_helpers.py",
+      "sha256": "1ad5417b8b973c8ac3cf27f4468fe04c9c7c4c6deb67bcbf8be43cb975796b84",
+      "bytes": 8106
+    },
+    {
+      "path": "tests/test_phase633_oracles.py",
+      "sha256": "317e55c0789caf1fe1aa0bf277d34a1161db52b8bfe2dfbc2f048cee5f96010b",
+      "bytes": 3235
+    }
+  ]
+}

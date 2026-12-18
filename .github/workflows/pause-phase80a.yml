@@ -1,0 +1,41 @@
+name: Pocket Dungeon Phase 8.0-A Pause and Save Quit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['phase80a/**', '.github/workflows/pause-phase80a.yml']
+permissions:
+  contents: read
+jobs:
+  phase80a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OUT: test-results/phase80a
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Verify exact frozen reference and candidate ROM
+        run: python phase80a/tests/phase80a_integrity.py --repo . --output "$OUT/integrity"
+      - name: Install verified exact emulator dependencies
+        run: python -m pip install -r phase80a/requirements-phase80.txt
+      - name: Rerun untouched Test013 and prior regression gate
+        run: python phase80a/run_phase80a.py --part stable --output "$OUT"
+      - name: Test014-A pause, save compatibility and inherited gameplay
+        if: always()
+        run: python phase80a/run_phase80a.py --part candidate --output "$OUT"
+      - name: Aggregate final gate
+        if: always()
+        run: |
+          rc=0
+          python phase80a/run_phase80a.py --part summary --output "$OUT" || rc=$?
+          cat "$OUT/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          exit "$rc"
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: pocket-dungeon-phase80a-results
+          path: test-results/phase80a/
+          if-no-files-found: error
