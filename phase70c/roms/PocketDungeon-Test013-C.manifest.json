@@ -1,0 +1,235 @@
+{
+  "build": "Test013-C",
+  "base_sha256": "ddbda9aab660b6dae4f309968985cf4e2ad2b8e14b063e099bece504846f9ea1",
+  "sha256": "5a95788562e7df1ba45b48c4d4e42c9823decde786902be3b9c84cab74833d25",
+  "size": 65536,
+  "cartridge": "MBC5+RAM+BATTERY",
+  "sram_bytes": 8192,
+  "title_tiles": 137,
+  "bank2_title_bytes": 7986,
+  "bank2_save_bytes": 3725,
+  "title_symbols": {
+    "entry": 17664,
+    "lcd_off": 17786,
+    "pal_loop": 17847,
+    "loop": 17874,
+    "pressed": 17901,
+    "title_button": 17949,
+    "continue": 17977,
+    "notice": 17993,
+    "confirm": 18017,
+    "confirm_button": 18040,
+    "back": 18068,
+    "select_no": 18076,
+    "select_yes": 18083,
+    "redraw": 18088,
+    "accept": 18097,
+    "wait_exit": 18111,
+    "normal_exit": 18134,
+    "diag_exit": 18141,
+    "keys": 18146,
+    "vblank": 18179,
+    "vblank_leave": 18179,
+    "vblank_enter": 18186,
+    "copy16": 18194,
+    "animate": 18204,
+    "torch0": 18243,
+    "map_ptr": 18264,
+    "confirm_map": 18294,
+    "map_index": 18299,
+    "map_index_loop": 18308,
+    "draw_off": 18314,
+    "draw_live": 18470,
+    "scan_menu": 18635,
+    "check_a": 18663,
+    "only_b": 18736,
+    "choose_b": 18741,
+    "choose_a": 18752,
+    "save_seq": 18760,
+    "classify_a": 18774,
+    "blank_a": 18808,
+    "check_blank_a": 18820,
+    "blank_loop_a": 18826,
+    "nonblank_a": 18837,
+    "classify_b": 18971,
+    "blank_b": 19005,
+    "check_blank_b": 19017,
+    "blank_loop_b": 19023,
+    "nonblank_b": 19034,
+    "invalid": 19168,
+    "tiles": 19170,
+    "upper": 21362,
+    "upper_attrs": 21746,
+    "palettes": 22130,
+    "maps": 22194
+  },
+  "save_symbols": {
+    "cold": 25865,
+    "scan_title": 25965,
+    "dispatch": 25974,
+    "save_active": 26184,
+    "retire": 26192,
+    "write": 26207,
+    "seq_done": 26300,
+    "zero_payload": 26458,
+    "crc_stage": 26467,
+    "target_set": 26515,
+    "slot_set": 26611,
+    "avail_set": 26640,
+    "write_bad": 26654,
+    "bad": 26657,
+    "target_ptr": 26668,
+    "ram_on": 26675,
+    "ram_off": 26685,
+    "scan": 26690,
+    "scan_a": 26775,
+    "only_b": 26848,
+    "choose_b": 26853,
+    "choose_a": 26864,
+    "chosen": 26872,
+    "choose_avail": 26888,
+    "selected_ptr": 26901,
+    "classify": 26914,
+    "not_probe": 26942,
+    "maybe_blank": 26954,
+    "blank_loop": 26958,
+    "nonblank": 26972,
+    "validate": 26981,
+    "kind_ok": 27045,
+    "tomb_loop": 27108,
+    "validate_run": 27122,
+    "graph_group0": 27317,
+    "graph_group1": 27330,
+    "graph_group2": 27343,
+    "graph_group3": 27356,
+    "graph_group4": 27369,
+    "graph_compare": 27382,
+    "graph_loop": 27384,
+    "graph_ok": 27411,
+    "obstacle_clear": 27496,
+    "room_loop": 27507,
+    "inactive0": 27627,
+    "inactive1": 27681,
+    "inactive2": 27735,
+    "invalid": 27766,
+    "ptr_offset": 27768,
+    "copy16": 27778,
+    "equal16": 27788,
+    "zero": 27800,
+    "crc32": 27809,
+    "crc_loop": 27818,
+    "graphs0": 27885,
+    "graphs1": 28013,
+    "graphs2": 28141,
+    "graphs3": 28269,
+    "graphs4": 28397,
+    "rectangles": 28525,
+    "crc_table": 28557
+  },
+  "fixed_symbols": {
+    "init": 1885,
+    "init_dispatch": 1903,
+    "init_draw": 1917,
+    "manual": 1920,
+    "start_down": 1956,
+    "common": 2024,
+    "preboss": 16128,
+    "terminal": 16147,
+    "status": 16163,
+    "status_draw": 16213
+  },
+  "save_schema": {
+    "magic": "PDSV",
+    "version": 1,
+    "payload_bytes": 268,
+    "record_bytes": 285,
+    "offsets": [
+      0,
+      4096
+    ],
+    "diagnostic_offsets": [
+      2048,
+      6144
+    ],
+    "crc": "IEEE CRC32 LE",
+    "commit_marker": 165,
+    "kind": {
+      "checkpoint": 1,
+      "retired": 2
+    },
+    "fields": [
+      {
+        "address": "0xc000",
+        "bytes": 3
+      },
+      {
+        "address": "0xc020",
+        "bytes": 5
+      },
+      {
+        "address": "0xc055",
+        "bytes": 1
+      },
+      {
+        "address": "0xc059",
+        "bytes": 1
+      },
+      {
+        "address": "0xc180",
+        "bytes": 1
+      },
+      {
+        "address": "0xc190",
+        "bytes": 8
+      },
+      {
+        "address": "0xc19f",
+        "bytes": 1
+      },
+      {
+        "address": "0xc1a0",
+        "bytes": 32
+      },
+      {
+        "address": "0xc200",
+        "bytes": 27
+      },
+      {
+        "address": "0xc220",
+        "bytes": 27
+      },
+      {
+        "address": "0xc240",
+        "bytes": 27
+      },
+      {
+        "address": "0xc260",
+        "bytes": 27
+      },
+      {
+        "address": "0xc280",
+        "bytes": 27
+      },
+      {
+        "address": "0xc2a0",
+        "bytes": 27
+      },
+      {
+        "address": "0xc2c0",
+        "bytes": 27
+      },
+      {
+        "address": "0xc2e0",
+        "bytes": 27
+      }
+    ]
+  },
+  "limitations": [
+    "Checkpoint saves only; no emulator save state",
+    "No mid-boss/menu saves; prearena checkpoint restores before entrance",
+    "Transient animation, invulnerability and combat cooldowns are reset",
+    "Cold diagnostics isolated from production save records",
+    "No save migration from B preview fixtures",
+    "Full pause menu deferred to Test013-D"
+  ]
+}

@@ -1,0 +1,80 @@
+name: Pocket Dungeon Phase 7.0-C Persistent Gameplay
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['phase70c/**', '.github/workflows/persistence-phase70c.yml']
+permissions:
+  contents: read
+jobs:
+  persistence-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OUT: test-results/phase70c
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Verify exact baselines, frozen coverage and reproducible C ROM
+        run: |
+          mkdir -p "$OUT"
+          python phase70c/tests/phase70c_frozen.py --verify-repository .
+          (cd phase70 && sha256sum -c ROM-SHA256SUMS-013.txt)
+          (cd phase70b && sha256sum -c ROM-SHA256SUMS-013B.txt)
+          (cd phase70c && sha256sum -c ROM-SHA256SUMS-013C.txt)
+          python phase70/build/build_test013a.py --base phase70/roms/PocketDungeon-Test012.4f.1.gbc --output /tmp/013-a.gbc
+          cmp /tmp/013-a.gbc phase70/roms/PocketDungeon-Test013-A.gbc
+          python phase70b/tools/build_test013b.py --base /tmp/013-a.gbc --output /tmp/013-b.gbc
+          cmp /tmp/013-b.gbc phase70b/roms/PocketDungeon-Test013-B.gbc
+          python phase70c/tests/phase70c_integrity.py --baseline /tmp/013-b.gbc --output "$OUT/integrity"
+      - name: Install exact verified emulator dependencies
+        run: python -m pip install -r phase70c/requirements-phase70.txt
+      - name: Production persistence and cold-boot Continue
+        run: python phase70c/tests/phase70c_persistence.py --output "$OUT/persistence"
+      - name: Unchanged Gate A and B regression (exact accepted ROMs)
+        if: always()
+        run: |
+          failure=0
+          python phase70b/tests/phase70b_integrity.py --baseline phase70/roms/PocketDungeon-Test013-A.gbc --output "$OUT/baseline/integrity" || failure=1
+          python phase70b/tests/phase70b_menu.py --baseline phase70/roms/PocketDungeon-Test013-A.gbc --output "$OUT/baseline/menu" || failure=1
+          python phase70b/tests/phase70b_persistence.py --output "$OUT/baseline/live" || failure=1
+          python phase70/build/verify_test013a.py --rom-dir phase70/roms --output "$OUT/baseline/routines" || failure=1
+          exit "$failure"
+      - name: Frozen helper and oracle checks
+        if: always()
+        run: |
+          set -o pipefail
+          failure=0
+          python phase70/frozen/tests/test_phase631_helpers.py 2>&1 | tee "$OUT/helpers.log" || failure=1
+          python phase70/frozen/tests/test_phase633_oracles.py 2>&1 | tee "$OUT/oracles.log" || failure=1
+          exit "$failure"
+      - name: All inherited live gameplay suites on C
+        if: always()
+        run: |
+          failure=0
+          for suite in preflight boss effects doors visual restart; do
+            python phase70c/tests/phase70c_frozen.py --suite "$suite" --output "$OUT/frozen/$suite" || failure=1
+          done
+          exit "$failure"
+      - name: Revalidate exact frozen and candidate files
+        if: always()
+        run: |
+          python phase70c/tests/phase70c_frozen.py --verify-repository .
+          (cd phase70 && sha256sum -c ROM-SHA256SUMS-013.txt)
+          (cd phase70b && sha256sum -c ROM-SHA256SUMS-013B.txt)
+          (cd phase70c && sha256sum -c ROM-SHA256SUMS-013C.txt)
+      - name: Aggregate gate
+        if: always()
+        run: |
+          rc=0
+          python phase70c/tests/phase70c_summary.py --root "$OUT" || rc=$?
+          cat "$OUT/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          exit "$rc"
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: pocket-dungeon-phase70c-results
+          path: test-results/phase70c/
+          if-no-files-found: error

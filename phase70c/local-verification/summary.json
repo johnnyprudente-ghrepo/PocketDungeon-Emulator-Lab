@@ -1,0 +1,114 @@
+{
+  "status": "REVIEW",
+  "totals": {
+    "PASS": 778,
+    "FAIL": 0,
+    "REVIEW": 3,
+    "SKIP": 0
+  },
+  "suites": {
+    "integrity": {
+      "PASS": 10,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "persistence": {
+      "PASS": 11,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "baseline/integrity": {
+      "PASS": 7,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "baseline/menu": {
+      "PASS": 28,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "baseline/live": {
+      "PASS": 4,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "baseline/routines": {
+      "PASS": 7,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "frozen/preflight": {
+      "PASS": 4,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "frozen/boss": {
+      "PASS": 278,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "frozen/effects": {
+      "PASS": 190,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "frozen/doors": {
+      "PASS": 33,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    },
+    "frozen/visual": {
+      "PASS": 170,
+      "FAIL": 0,
+      "REVIEW": 3,
+      "SKIP": 0
+    },
+    "frozen/restart": {
+      "PASS": 36,
+      "FAIL": 0,
+      "REVIEW": 0,
+      "SKIP": 0
+    }
+  },
+  "missing": [],
+  "findings": [
+    {
+      "suite": "frozen/visual",
+      "name": "revised combat effect retention",
+      "status": "REVIEW",
+      "detail": {
+        "requested": 98,
+        "present": 47,
+        "reason": "Tuple evidence only; culling and logical/shadow timing require review; no guaranteed loot fixture."
+      }
+    },
+    {
+      "suite": "frozen/visual",
+      "name": "candidate combat effect retention",
+      "status": "REVIEW",
+      "detail": {
+        "requested": 98,
+        "present": 47,
+        "reason": "Tuple evidence only; culling and logical/shadow timing require review; no guaranteed loot fixture."
+      }
+    },
+    {
+      "suite": "frozen/visual",
+      "name": "ordinary room transition blanking",
+      "status": "REVIEW",
+      "detail": "Retained frozen heuristic; dedicated natural doorway suite tests actual transitions."
+    }
+  ],
+  "unexpected_findings": [],
+  "scope": "Exact B legacy gate and frozen inherited gameplay plus actual C production save regression; physical hardware and manual acceptance not proven."
+}
