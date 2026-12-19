@@ -1,0 +1,22 @@
+{
+  ".github/workflows/diversity-phase80c.yml": "8776bfe217a2beee523c1a542fe2d91725a73c0ccd6e9a38e736d12ca1952fbe",
+  "phase80c/PHASE80C.md": "2b19d0a6bad3533a4d68edc71273343e6d54bff5785eebd191859f45e7a0f22a",
+  "phase80c/assets/APPROVED-CONCEPT-PROPOSAL.md": "57b0da8edf46b4dfea92e5b90851896d86c594869c77d481221da6576d3169b3",
+  "phase80c/assets/enemy-sprite-tiles.json": "bdc9075069b5ea3e3109474d12e8a647ae9df02ed89275190378bd3b00e17cbb",
+  "phase80c/assets/room-theme-tiles.json": "727d2d4154c3f55464b7f3cc64dcddf18c7f22d4168d7b0b555b1690d0852843",
+  "phase80c/frozen-identities.json": "ec8fe2a6edd44c13ba6d8083be78d602ace7ac8013d846decfc935f418f4353d",
+  "phase80c/requirements-phase80c.txt": "fd159d73706b961cf9a2816725c8442b0646875e9cf0354e76a81f92e6bf70d2",
+  "phase80c/roms/PocketDungeon-Test014-B.gbc": "2912ac17621defd686130f8644897f6f739f104fe83ce4f41eb2b9de883dfdf4",
+  "phase80c/roms/PocketDungeon-Test014-C.gbc": "3c6349172f2591ca0d81f8f03e8c4d2428ff506b3315a5329eaf81a2633daf1b",
+  "phase80c/roms/PocketDungeon-Test014-C.manifest.json": "8ae5d308bf68170962823612a961c9c3ffeb683f6190c42f8d0801a14e0eab39",
+  "phase80c/run_phase80c.py": "b23a9a29ca2be91a31bf0153a737b3cf18f8b94d51c4fd6cdb61ab47c101510b",
+  "phase80c/tests/inherited_economy.py": "4bbb80b2b1cab17d36224f9d8fef61ebff94837ee7d17eb2bd8b78aa98891ab9",
+  "phase80c/tests/inherited_pause.py": "ee37191856859c585472953b2f5ed6ebe9e195c08334b62cd0d3a65696330320",
+  "phase80c/tests/inherited_visual.py": "91bad5ce5bb5aca2c5f4802c66c902db23a8226b3d7fe1838bc96e874de79777",
+  "phase80c/tests/phase80c_actors.py": "7f55ab169c74a1d5c8fbb9e4fd6289a1fa0ca53999fc8c42d4f12d0aa4734b0c",
+  "phase80c/tests/phase80c_diversity.py": "180bf2817ccc8eef6194982b19309dd69b2d91366cd423de3a1b3681d6b0ba34",
+  "phase80c/tools/build_test014c.py": "b6a9c1b2735e60bc5731682336548082e04e57c0ae5e827930456790c577b27d",
+  "phase80c/tools/encounter_proposal.py": "8eebfeb3ea03c0bcd407db19603a1732b534ef85b74f27950c8460deb36e159f",
+  "phase80c/tools/modify_save.py": "071ceac5aa911197398c4482e0b5f53cd6dc5d2b18e1377fd26004f1bab3a0c4",
+  "phase80c/tools/save_engine_014c.py": "4125d8d45d5620daa2f16f33d51494528d897ee788f59664bb3c33d53ff4fcc8"
+}
