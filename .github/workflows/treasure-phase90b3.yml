@@ -1,0 +1,30 @@
+name: Pocket Dungeon Phase 9.0-B.3 Treasure Celebration
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['phase90b3/**', '.github/workflows/treasure-phase90b3.yml']
+permissions:
+  contents: read
+jobs:
+  phase90b3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install pinned dependencies
+        run: python -m pip install -r phase90b3/requirements-phase90b3.txt
+      - name: Run treasure, victory, audio and inherited campaign regression
+        run: python phase90b3/tests/test_campaign.py --output test-results/phase90b3
+      - name: Publish Markdown report
+        if: always()
+        run: cat test-results/phase90b3/report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: pocket-dungeon-phase90b3-results
+          path: test-results/phase90b3/
+          if-no-files-found: error
