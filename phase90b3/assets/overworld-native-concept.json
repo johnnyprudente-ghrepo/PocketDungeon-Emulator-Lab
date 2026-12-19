@@ -1,0 +1,7026 @@
+{
+  "status": "offline concept, not ROM/emulator output",
+  "frozen_baseline_sha256": "e6cf738f6780bdb70775aefafe0a4f740ae30347edf2891d60d493b920878bf6",
+  "palettes": {
+    "grass": {
+      "rgb": [
+        [
+          48,
+          96,
+          56
+        ],
+        [
+          32,
+          64,
+          40
+        ],
+        [
+          80,
+          136,
+          64
+        ],
+        [
+          144,
+          176,
+          80
+        ]
+      ],
+      "rgb555": [
+        7558,
+        5380,
+        8746,
+        10962
+      ]
+    },
+    "path": {
+      "rgb": [
+        [
+          176,
+          144,
+          88
+        ],
+        [
+          144,
+          112,
+          72
+        ],
+        [
+          208,
+          176,
+          112
+        ],
+        [
+          96,
+          80,
+          48
+        ]
+      ],
+      "rgb555": [
+        11862,
+        9682,
+        15066,
+        6476
+      ]
+    },
+    "water": {
+      "rgb": [
+        [
+          32,
+          88,
+          112
+        ],
+        [
+          24,
+          56,
+          80
+        ],
+        [
+          56,
+          136,
+          160
+        ],
+        [
+          120,
+          192,
+          192
+        ]
+      ],
+      "rgb555": [
+        14692,
+        10467,
+        21031,
+        25359
+      ]
+    },
+    "rock": {
+      "rgb": [
+        [
+          48,
+          64,
+          56
+        ],
+        [
+          32,
+          40,
+          40
+        ],
+        [
+          88,
+          104,
+          104
+        ],
+        [
+          160,
+          168,
+          144
+        ]
+      ],
+      "rgb555": [
+        7430,
+        5284,
+        13739,
+        19124
+      ]
+    },
+    "ui": {
+      "rgb": [
+        [
+          24,
+          24,
+          32
+        ],
+        [
+          240,
+          232,
+          200
+        ],
+        [
+          224,
+          168,
+          80
+        ],
+        [
+          120,
+          136,
+          120
+        ]
+      ],
+      "rgb555": [
+        4195,
+        26558,
+        10940,
+        15919
+      ]
+    },
+    "heart": {
+      "rgb": [
+        [
+          24,
+          24,
+          32
+        ],
+        [
+          184,
+          40,
+          56
+        ],
+        [
+          248,
+          112,
+          144
+        ],
+        [
+          248,
+          192,
+          192
+        ]
+      ],
+      "rgb555": [
+        4195,
+        7351,
+        18911,
+        25375
+      ]
+    },
+    "stone": {
+      "rgb": [
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          72,
+          72,
+          72
+        ],
+        [
+          152,
+          152,
+          152
+        ],
+        [
+          216,
+          216,
+          200
+        ]
+      ],
+      "rgb555": [
+        4228,
+        9513,
+        20083,
+        26491
+      ]
+    },
+    "moss": {
+      "rgb": [
+        [
+          48,
+          64,
+          48
+        ],
+        [
+          24,
+          32,
+          24
+        ],
+        [
+          72,
+          88,
+          56
+        ],
+        [
+          184,
+          200,
+          144
+        ]
+      ],
+      "rgb555": [
+        6406,
+        3203,
+        7529,
+        19255
+      ]
+    },
+    "crypt": {
+      "rgb": [
+        [
+          56,
+          56,
+          80
+        ],
+        [
+          24,
+          24,
+          40
+        ],
+        [
+          80,
+          88,
+          112
+        ],
+        [
+          176,
+          192,
+          216
+        ]
+      ],
+      "rgb555": [
+        10471,
+        5219,
+        14698,
+        28438
+      ]
+    },
+    "amber": {
+      "rgb": [
+        [
+          72,
+          48,
+          40
+        ],
+        [
+          40,
+          24,
+          24
+        ],
+        [
+          104,
+          72,
+          56
+        ],
+        [
+          216,
+          168,
+          120
+        ]
+      ],
+      "rgb555": [
+        5321,
+        3173,
+        7469,
+        16059
+      ]
+    }
+  },
+  "tiles": {
+    "grass0": {
+      "palette": "grass",
+      "solid": false,
+      "2bpp": "00000000000400600040000000020000"
+    },
+    "grass1": {
+      "palette": "grass",
+      "solid": false,
+      "2bpp": "00000000000820026042200800000000"
+    },
+    "grass2": {
+      "palette": "grass",
+      "solid": false,
+      "2bpp": "00004052002800000000004004060000"
+    },
+    "grass3": {
+      "palette": "grass",
+      "solid": false,
+      "2bpp": "00000010001208081c14004800000000"
+    },
+    "grass4": {
+      "palette": "grass",
+      "solid": false,
+      "2bpp": "00001000002400000200000020420000"
+    },
+    "path0": {
+      "palette": "path",
+      "solid": false,
+      "2bpp": "00000010000004000001600100000000"
+    },
+    "path1": {
+      "palette": "path",
+      "solid": false,
+      "2bpp": "00000000001010000000010008040000"
+    },
+    "path2": {
+      "palette": "path",
+      "solid": false,
+      "2bpp": "000a0000200200000000010000000400"
+    },
+    "water0": {
+      "palette": "water",
+      "solid": true,
+      "2bpp": "001c0000007000000000000720200000"
+    },
+    "water1": {
+      "palette": "water",
+      "solid": true,
+      "2bpp": "0000001c000000700000000720200000"
+    },
+    "water2": {
+      "palette": "water",
+      "solid": true,
+      "2bpp": "00000000001c00000070000720200000"
+    },
+    "rock0": {
+      "palette": "rock",
+      "solid": true,
+      "2bpp": "003e787e00ffff0010ef10ef10ef10ef"
+    },
+    "rock1": {
+      "palette": "rock",
+      "solid": true,
+      "2bpp": "003e787e00ffff0008f708f708f708f7"
+    },
+    "rock2": {
+      "palette": "rock",
+      "solid": true,
+      "2bpp": "003e787e00ffff0004fb04fb04fb04fb"
+    },
+    "tree-0-0": {
+      "palette": "grass",
+      "solid": true,
+      "2bpp": "00000f000807271f201ff01f907f907f"
+    },
+    "tree-1-0": {
+      "palette": "grass",
+      "solid": true,
+      "2bpp": "0000e0001ce0c4f804f807f881fe01fe"
+    },
+    "tree-0-1": {
+      "palette": "grass",
+      "solid": true,
+      "2bpp": "807f807f807ff00f1f001f0003000300"
+    },
+    "tree-1-1": {
+      "palette": "grass",
+      "solid": true,
+      "2bpp": "21fe01fe01fe0ff0f800f800c000c000"
+    },
+    "pine-0-0": {
+      "palette": "grass",
+      "solid": true,
+      "2bpp": "01000201050306030c071c07380f1a07"
+    },
+    "pine-1-0": {
+      "palette": "grass",
+      "solid": true,
+      "2bpp": "c000608020c010e018e008f004f818e0"
+    },
+    "pine-0-1": {
+      "palette": "grass",
+      "solid": true,
+      "2bpp": "140f281f503f7f00ff00010001000100"
+    },
+    "pine-1-1": {
+      "palette": "grass",
+      "solid": true,
+      "2bpp": "08f004f802fcfe00ff00800080008000"
+    },
+    "boulder-0-0": {
+      "palette": "rock",
+      "solid": true,
+      "2bpp": "00000000030006010f03100f140f140f"
+    },
+    "boulder-1-0": {
+      "palette": "rock",
+      "solid": true,
+      "2bpp": "00000000f00008f0e0f804f802fc22dc"
+    },
+    "boulder-0-1": {
+      "palette": "rock",
+      "solid": true,
+      "2bpp": "081f201f201f300f3b043f003f000000"
+    },
+    "boulder-1-1": {
+      "palette": "rock",
+      "solid": true,
+      "2bpp": "22dc22dc23dc03fcff00fc00f8000000"
+    },
+    "waypoint-0-0": {
+      "palette": "stone",
+      "solid": false,
+      "2bpp": "0000000000000000000000ff77807780"
+    },
+    "waypoint-1-0": {
+      "palette": "stone",
+      "solid": false,
+      "2bpp": "0000000000000000010102fff407f80e"
+    },
+    "waypoint-2-0": {
+      "palette": "stone",
+      "solid": false,
+      "2bpp": "0000000000000000000080ff77c037e0"
+    },
+    "waypoint-3-0": {
+      "palette": "stone",
+      "solid": false,
+      "2bpp": "0000000000000000000000fff601f601"
+    },
+    "waypoint-0-1": {
+      "palette": "stone",
+      "solid": false,
+      "2bpp": "7780778000007f807f807f007f007f00"
+    },
+    "waypoint-1-1": {
+      "palette": "stone",
+      "solid": false,
+      "2bpp": "f01ce038407081e1c07060387018701c"
+    },
+    "waypoint-2-1": {
+      "palette": "stone",
+      "solid": false,
+      "2bpp": "17700f38041c030e071c0f381f303f60"
+    },
+    "waypoint-3-1": {
+      "palette": "stone",
+      "solid": false,
+      "2bpp": "f601f6010000fe01fe017e017e017e01"
+    },
+    "waypoint-0-2": {
+      "palette": "stone",
+      "solid": false,
+      "2bpp": "7f0000007f807f807f807f807f8000ff"
+    },
+    "waypoint-1-2": {
+      "palette": "stone",
+      "solid": false,
+      "2bpp": "780e0407fe03ff01ff00ff00ff0000ff"
+    },
+    "waypoint-2-2": {
+      "palette": "stone",
+      "solid": false,
+      "2bpp": "3fe040c0ff80ff00ff00ff00ff0000ff"
+    },
+    "waypoint-3-2": {
+      "palette": "stone",
+      "solid": false,
+      "2bpp": "7e010000fe01fe01fe01fe01fe0100ff"
+    },
+    "stone-open-0-0": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "0000000000003c3c243c243c243c243c"
+    },
+    "stone-open-1-0": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "0000000000003c3c243c243c243c243c"
+    },
+    "stone-open-2-0": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "0000000000003c3c243c243c243c243c"
+    },
+    "stone-open-3-0": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "0000000000003c3c243c243c243c243c"
+    },
+    "stone-open-4-0": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "0000000000003c3c243c243c243c243c"
+    },
+    "stone-open-0-1": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243c273f3f3f203f203f203f203f203f"
+    },
+    "stone-open-1-1": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243ce7fffffc7fc07fc0ff40ff40ff40"
+    },
+    "stone-open-2-1": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243ce7ffff3cff00ff00ff00ff00ff00"
+    },
+    "stone-open-3-1": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243ce7ffff3ffe03fe03fe03fe03fe03"
+    },
+    "stone-open-4-1": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243ce4fcfcfc04fc04fc847c847c847c"
+    },
+    "stone-open-0-2": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "203f203f2738203f243b243b243b243b"
+    },
+    "stone-open-1-2": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "ff40ff43ff037fc77fc77fce7fcc7fcc"
+    },
+    "stone-open-2-2": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "ff00ffffffffff81ff00ff00ff00ff00"
+    },
+    "stone-open-3-2": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "fe03fec3ffc0fee3fee3fe73fe33fe33"
+    },
+    "stone-open-4-2": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "847c847ce41c04fc04fc04fc04fc04fc"
+    },
+    "stone-open-0-3": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243b2738203f203f203f203f203f3f3f"
+    },
+    "stone-open-1-3": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "7fccff0c7fcc7fcc7fcc7fcc7fccffe0"
+    },
+    "stone-open-2-3": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "ff00ff00ff00ff00ff0000ff8100ff00"
+    },
+    "stone-open-3-3": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "fe33ff30fe33fe33fe33fe33fe33ff07"
+    },
+    "stone-open-4-3": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "04fce41c04fc04fc04fc04fc04fcfcfc"
+    },
+    "stone-locked-0-0": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "0000000000003c3c243c243c243c243c"
+    },
+    "stone-locked-1-0": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "0000000000003c3c243c243c243c243c"
+    },
+    "stone-locked-2-0": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "0000000000003c3c243c243c243c243c"
+    },
+    "stone-locked-3-0": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "0000000000003c3c243c243c243c243c"
+    },
+    "stone-locked-4-0": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "0000000000003c3c243c243c243c243c"
+    },
+    "stone-locked-0-1": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243c273f3f3f203f203f203f203f203f"
+    },
+    "stone-locked-1-1": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243ce7fffffc7fc07fc0ff40ff40ff40"
+    },
+    "stone-locked-2-1": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243ce7ffff3cff00ff00ff00ff00ff00"
+    },
+    "stone-locked-3-1": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243ce7ffff3ffe03fe03fe03fe03fe03"
+    },
+    "stone-locked-4-1": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243ce4fcfcfc04fc04fc847c847c847c"
+    },
+    "stone-locked-0-2": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "203f203f2738203f243b243b243b243b"
+    },
+    "stone-locked-1-2": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "ff40ff43ff037fc77fc77fce7fcd7fcd"
+    },
+    "stone-locked-2-2": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "ff00ffffffffff81ff00ff00ff11ff11"
+    },
+    "stone-locked-3-2": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "fe03fec3ffc0fee3fee3fe73fe33fe33"
+    },
+    "stone-locked-4-2": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "847c847ce41c04fc04fc04fc04fc04fc"
+    },
+    "stone-locked-0-3": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243b2738203f203f203f203f203f3f3f"
+    },
+    "stone-locked-1-3": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "7fcdff0d7fcf7fcd7fcd7fcd7fcdffe1"
+    },
+    "stone-locked-2-3": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "ff11ff3de7ffe73dff3dff11ff11ff11"
+    },
+    "stone-locked-3-3": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "fe33ff30fef3fe33fe33fe33fe33ff07"
+    },
+    "stone-locked-4-3": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "04fce41c04fc04fc04fc04fc04fcfcfc"
+    },
+    "stone-complete-0-0": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "0000000000003c3c243c243c243c243c"
+    },
+    "stone-complete-1-0": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "0000000000003c3c243c243c243c243c"
+    },
+    "stone-complete-2-0": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "0000000000003c3c243c243c243c243c"
+    },
+    "stone-complete-3-0": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "0000000000003c3c243c243c243c243c"
+    },
+    "stone-complete-4-0": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "0000000000003c3c243c243c243c243c"
+    },
+    "stone-complete-0-1": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243c273f3f3f203f203f203f203f203f"
+    },
+    "stone-complete-1-1": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243ce7fffffc7fc07fc0ff40ff40ff40"
+    },
+    "stone-complete-2-1": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243ce7ffff3cff00ff00ff00ff00ff00"
+    },
+    "stone-complete-3-1": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243ce7ffff3ffe03fe03fe03fe03fe03"
+    },
+    "stone-complete-4-1": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243ce4fcfcfc04fc04fc847c847c847c"
+    },
+    "stone-complete-0-2": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "203f203f2738203f243b243b243b243b"
+    },
+    "stone-complete-1-2": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "ff40ff43ff037fc77fc77fce7fcc7fcd"
+    },
+    "stone-complete-2-2": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "ff00ffffffffff81ff03ff07ff8effdc"
+    },
+    "stone-complete-3-2": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "fe03fec3ffc0fee3fee3fe73fe33fe33"
+    },
+    "stone-complete-4-2": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "847c847ce41c04fc04fc04fc04fc04fc"
+    },
+    "stone-complete-0-3": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "243b2738203f203f203f203f203f3f3f"
+    },
+    "stone-complete-1-3": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "7fccff0c7fcc7fcc7fcc7fcc7fccffe0"
+    },
+    "stone-complete-2-3": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "fff8ff70ff20ff00ff00ff00ff00ff00"
+    },
+    "stone-complete-3-3": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "fe33ff30fe33fe33fe33fe33fe33ff07"
+    },
+    "stone-complete-4-3": {
+      "palette": "stone",
+      "solid": true,
+      "2bpp": "04fce41c04fc04fc04fc04fc04fcfcfc"
+    },
+    "moss-open-0-0": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "00000000000000000000000001010101"
+    },
+    "moss-open-1-0": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "000000000000030302030203feff00ff"
+    },
+    "moss-open-2-0": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "000000000000ffff00ff00ff00ff00ff"
+    },
+    "moss-open-3-0": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "000000000000c0c040c040c07fff05fb"
+    },
+    "moss-open-4-0": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moss-open-0-1": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "01010101010101013f37283728372f30"
+    },
+    "moss-open-1-1": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "00ff00ff00ff00ff00ff807f807f807f"
+    },
+    "moss-open-2-1": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "00ff00ff00ff00ff00ff807f807f807f"
+    },
+    "moss-open-3-1": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "05fb05fb07f805fb05fb847b807f807f"
+    },
+    "moss-open-4-1": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "00000000c0000000fcfc847c847cc43c"
+    },
+    "moss-open-0-2": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "283728372f30213e253a253a253a253a"
+    },
+    "moss-open-1-2": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "837c877bff030ff70ff7ff0e1fec1fec"
+    },
+    "moss-open-2-2": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "ff00ffffffffff81ff00ff00ff00ff00"
+    },
+    "moss-open-3-2": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "c03fe0dfffc0f0eff4ebfc73fc33fc33"
+    },
+    "moss-open-4-2": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "c43cc43cfc0044bc44bc44bc04fc14ec"
+    },
+    "moss-open-0-3": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "253a2738203f203f203f203f203f3f3f"
+    },
+    "moss-open-1-3": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "1fecff0c1fec1fec1fec1fec1fecffe0"
+    },
+    "moss-open-2-3": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "ff00ff00ff00ff00ff0000ff8100ff00"
+    },
+    "moss-open-3-3": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "fc33ff30f837f837f837f837f837ff07"
+    },
+    "moss-open-4-3": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "14ecf40c1ee014ec14ec14ec04fcfcfc"
+    },
+    "moss-locked-0-0": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "00000000000000000000000001010101"
+    },
+    "moss-locked-1-0": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "000000000000030302030203feff00ff"
+    },
+    "moss-locked-2-0": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "000000000000ffff00ff00ff00ff00ff"
+    },
+    "moss-locked-3-0": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "000000000000c0c040c040c07fff05fb"
+    },
+    "moss-locked-4-0": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moss-locked-0-1": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "01010101010101013f37283728372f30"
+    },
+    "moss-locked-1-1": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "00ff00ff00ff00ff00ff807f807f807f"
+    },
+    "moss-locked-2-1": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "00ff00ff00ff00ff00ff807f807f807f"
+    },
+    "moss-locked-3-1": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "05fb05fb07f805fb05fb847b807f807f"
+    },
+    "moss-locked-4-1": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "00000000c0000000fcfc847c847cc43c"
+    },
+    "moss-locked-0-2": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "283728372f30213e253a253a253a253a"
+    },
+    "moss-locked-1-2": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "837c877bff030ff70ff7ff0e1fed1fed"
+    },
+    "moss-locked-2-2": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "ff00ffffffffff81ff00ff00ff11ff11"
+    },
+    "moss-locked-3-2": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "c03fe0dfffc0f0eff4ebfc73fc33fc33"
+    },
+    "moss-locked-4-2": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "c43cc43cfc0044bc44bc44bc04fc14ec"
+    },
+    "moss-locked-0-3": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "253a2738203f203f203f203f203f3f3f"
+    },
+    "moss-locked-1-3": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "1fedff0d1fef1fed1fed1fed1fedffe1"
+    },
+    "moss-locked-2-3": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "ff11ff3de7ffe73dff3dff11ff11ff11"
+    },
+    "moss-locked-3-3": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "fc33ff30f8f7f837f837f837f837ff07"
+    },
+    "moss-locked-4-3": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "14ecf40c1ee014ec14ec14ec04fcfcfc"
+    },
+    "moss-complete-0-0": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "00000000000000000000000001010101"
+    },
+    "moss-complete-1-0": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "000000000000030302030203feff00ff"
+    },
+    "moss-complete-2-0": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "000000000000ffff00ff00ff00ff00ff"
+    },
+    "moss-complete-3-0": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "000000000000c0c040c040c07fff05fb"
+    },
+    "moss-complete-4-0": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moss-complete-0-1": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "01010101010101013f37283728372f30"
+    },
+    "moss-complete-1-1": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "00ff00ff00ff00ff00ff807f807f807f"
+    },
+    "moss-complete-2-1": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "00ff00ff00ff00ff00ff807f807f807f"
+    },
+    "moss-complete-3-1": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "05fb05fb07f805fb05fb847b807f807f"
+    },
+    "moss-complete-4-1": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "00000000c0000000fcfc847c847cc43c"
+    },
+    "moss-complete-0-2": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "283728372f30213e253a253a253a253a"
+    },
+    "moss-complete-1-2": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "837c877bff030ff70ff7ff0e1fec1fed"
+    },
+    "moss-complete-2-2": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "ff00ffffffffff81ff03ff07ff8effdc"
+    },
+    "moss-complete-3-2": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "c03fe0dfffc0f0eff4ebfc73fc33fc33"
+    },
+    "moss-complete-4-2": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "c43cc43cfc0044bc44bc44bc04fc14ec"
+    },
+    "moss-complete-0-3": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "253a2738203f203f203f203f203f3f3f"
+    },
+    "moss-complete-1-3": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "1fecff0c1fec1fec1fec1fec1fecffe0"
+    },
+    "moss-complete-2-3": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "fff8ff70ff20ff00ff00ff00ff00ff00"
+    },
+    "moss-complete-3-3": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "fc33ff30f837f837f837f837f837ff07"
+    },
+    "moss-complete-4-3": {
+      "palette": "moss",
+      "solid": true,
+      "2bpp": "14ecf40c1ee014ec14ec14ec04fcfcfc"
+    },
+    "crypt-open-0-0": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "crypt-open-1-0": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "00000000000000000303040704070407"
+    },
+    "crypt-open-2-0": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "000010106c7c83ff00ff30ff60ffe0ff"
+    },
+    "crypt-open-3-0": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "0000000000000000c0c020e020e020e0"
+    },
+    "crypt-open-4-0": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "crypt-open-0-1": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "00000101010101010101010101017f7f"
+    },
+    "crypt-open-1-1": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "0407fcff00ff00ff00ff807f807f807f"
+    },
+    "crypt-open-2-1": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "e0fff0fff8ff7eff3cff807f807f807f"
+    },
+    "crypt-open-3-1": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "20e03fff00ff00ff00ff807f807f807f"
+    },
+    "crypt-open-4-1": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "0000808080808080808080008000fe7e"
+    },
+    "crypt-open-0-2": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "407f407f4778407f447b447b447b447b"
+    },
+    "crypt-open-1-2": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "837c877bff030ff70ff71fee1fec1fec"
+    },
+    "crypt-open-2-2": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "ff00ffffffffff81ff00ff00ff00ff00"
+    },
+    "crypt-open-3-2": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "c03fe0dfffc0f0eff4ebfc73fc33fc33"
+    },
+    "crypt-open-4-2": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "827e827ee21e02fe02fe02fe02fe02fe"
+    },
+    "crypt-open-0-3": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "447b4778407f407f407f407f407f7f7f"
+    },
+    "crypt-open-1-3": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "1fecff0c1fec1fec1fec1fec1fecffe0"
+    },
+    "crypt-open-2-3": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "ff00ff00ff00ff00ff0000ff8100ff00"
+    },
+    "crypt-open-3-3": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "fc33ff30f837f837f837f837f837ff07"
+    },
+    "crypt-open-4-3": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "02fee21e02fe02fe02fe02fe02fefefe"
+    },
+    "crypt-locked-0-0": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "crypt-locked-1-0": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "00000000000000000303040704070407"
+    },
+    "crypt-locked-2-0": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "000010106c7c83ff00ff30ff60ffe0ff"
+    },
+    "crypt-locked-3-0": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "0000000000000000c0c020e020e020e0"
+    },
+    "crypt-locked-4-0": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "crypt-locked-0-1": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "00000101010101010101010101017f7f"
+    },
+    "crypt-locked-1-1": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "0407fcff00ff00ff00ff807f807f807f"
+    },
+    "crypt-locked-2-1": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "e0fff0fff8ff7eff3cff807f807f807f"
+    },
+    "crypt-locked-3-1": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "20e03fff00ff00ff00ff807f807f807f"
+    },
+    "crypt-locked-4-1": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "0000808080808080808080008000fe7e"
+    },
+    "crypt-locked-0-2": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "407f407f4778407f447b447b447b447b"
+    },
+    "crypt-locked-1-2": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "837c877bff030ff70ff71fee1fed1fed"
+    },
+    "crypt-locked-2-2": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "ff00ffffffffff81ff00ff00ff11ff11"
+    },
+    "crypt-locked-3-2": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "c03fe0dfffc0f0eff4ebfc73fc33fc33"
+    },
+    "crypt-locked-4-2": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "827e827ee21e02fe02fe02fe02fe02fe"
+    },
+    "crypt-locked-0-3": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "447b4778407f407f407f407f407f7f7f"
+    },
+    "crypt-locked-1-3": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "1fedff0d1fef1fed1fed1fed1fedffe1"
+    },
+    "crypt-locked-2-3": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "ff11ff3de7ffe73dff3dff11ff11ff11"
+    },
+    "crypt-locked-3-3": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "fc33ff30f8f7f837f837f837f837ff07"
+    },
+    "crypt-locked-4-3": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "02fee21e02fe02fe02fe02fe02fefefe"
+    },
+    "crypt-complete-0-0": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "crypt-complete-1-0": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "00000000000000000303040704070407"
+    },
+    "crypt-complete-2-0": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "000010106c7c83ff00ff30ff60ffe0ff"
+    },
+    "crypt-complete-3-0": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "0000000000000000c0c020e020e020e0"
+    },
+    "crypt-complete-4-0": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "crypt-complete-0-1": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "00000101010101010101010101017f7f"
+    },
+    "crypt-complete-1-1": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "0407fcff00ff00ff00ff807f807f807f"
+    },
+    "crypt-complete-2-1": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "e0fff0fff8ff7eff3cff807f807f807f"
+    },
+    "crypt-complete-3-1": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "20e03fff00ff00ff00ff807f807f807f"
+    },
+    "crypt-complete-4-1": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "0000808080808080808080008000fe7e"
+    },
+    "crypt-complete-0-2": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "407f407f4778407f447b447b447b447b"
+    },
+    "crypt-complete-1-2": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "837c877bff030ff70ff71fee1fec1fed"
+    },
+    "crypt-complete-2-2": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "ff00ffffffffff81ff03ff07ff8effdc"
+    },
+    "crypt-complete-3-2": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "c03fe0dfffc0f0eff4ebfc73fc33fc33"
+    },
+    "crypt-complete-4-2": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "827e827ee21e02fe02fe02fe02fe02fe"
+    },
+    "crypt-complete-0-3": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "447b4778407f407f407f407f407f7f7f"
+    },
+    "crypt-complete-1-3": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "1fecff0c1fec1fec1fec1fec1fecffe0"
+    },
+    "crypt-complete-2-3": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "fff8ff70ff20ff00ff00ff00ff00ff00"
+    },
+    "crypt-complete-3-3": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "fc33ff30f837f837f837f837f837ff07"
+    },
+    "crypt-complete-4-3": {
+      "palette": "crypt",
+      "solid": true,
+      "2bpp": "02fee21e02fe02fe02fe02fe02fefefe"
+    },
+    "amber-open-0-0": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-open-1-0": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "00000000000001010101010101017f7f"
+    },
+    "amber-open-2-0": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "000000000000ffff00ff00ff3cff7eff"
+    },
+    "amber-open-3-0": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "0000000000008080808080808080fefe"
+    },
+    "amber-open-4-0": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-open-0-1": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "000000000000000000000f0f080f080f"
+    },
+    "amber-open-1-1": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "407f407f447f407f407fc07f807f807f"
+    },
+    "amber-open-2-1": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "ffffffffffffffff7effbc7f807f907f"
+    },
+    "amber-open-3-1": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "02fe02fe22fe02fe02fe837f807f807f"
+    },
+    "amber-open-4-1": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "00000000000000000000f07090709070"
+    },
+    "amber-open-0-2": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "080f080f0f08f8ff84fb84fb84fb84fb"
+    },
+    "amber-open-1-2": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "837c877bff030ff70ff71fee1fec1fec"
+    },
+    "amber-open-2-2": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "ff00ffffffffff81ff00ff00ff00ff00"
+    },
+    "amber-open-3-2": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "c03fe0dfffc0f0eff4ebfc73fc33fc33"
+    },
+    "amber-open-4-2": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "90709070f0101fff01ff01ff01ff01ff"
+    },
+    "amber-open-0-3": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "84fb87f880ff80ff80ff80ff80ffffff"
+    },
+    "amber-open-1-3": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "1fecff0c1fec1fec1fec1fec1fecffe0"
+    },
+    "amber-open-2-3": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "ff00ff00ff00ff00ff0000ff8100ff00"
+    },
+    "amber-open-3-3": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "fc33ff30f837f837f837f837f837ff07"
+    },
+    "amber-open-4-3": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "01ffe11f01ff01ff01ff01ff01ffffff"
+    },
+    "amber-locked-0-0": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-locked-1-0": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "00000000000001010101010101017f7f"
+    },
+    "amber-locked-2-0": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "000000000000ffff00ff00ff3cff7eff"
+    },
+    "amber-locked-3-0": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "0000000000008080808080808080fefe"
+    },
+    "amber-locked-4-0": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-locked-0-1": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "000000000000000000000f0f080f080f"
+    },
+    "amber-locked-1-1": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "407f407f447f407f407fc07f807f807f"
+    },
+    "amber-locked-2-1": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "ffffffffffffffff7effbc7f807f907f"
+    },
+    "amber-locked-3-1": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "02fe02fe22fe02fe02fe837f807f807f"
+    },
+    "amber-locked-4-1": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "00000000000000000000f07090709070"
+    },
+    "amber-locked-0-2": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "080f080f0f08f8ff84fb84fb84fb84fb"
+    },
+    "amber-locked-1-2": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "837c877bff030ff70ff71fee1fed1fed"
+    },
+    "amber-locked-2-2": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "ff00ffffffffff81ff00ff00ff11ff11"
+    },
+    "amber-locked-3-2": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "c03fe0dfffc0f0eff4ebfc73fc33fc33"
+    },
+    "amber-locked-4-2": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "90709070f0101fff01ff01ff01ff01ff"
+    },
+    "amber-locked-0-3": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "84fb87f880ff80ff80ff80ff80ffffff"
+    },
+    "amber-locked-1-3": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "1fedff0d1fef1fed1fed1fed1fedffe1"
+    },
+    "amber-locked-2-3": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "ff11ff3de7ffe73dff3dff11ff11ff11"
+    },
+    "amber-locked-3-3": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "fc33ff30f8f7f837f837f837f837ff07"
+    },
+    "amber-locked-4-3": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "01ffe11f01ff01ff01ff01ff01ffffff"
+    },
+    "amber-complete-0-0": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-complete-1-0": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "00000000000001010101010101017f7f"
+    },
+    "amber-complete-2-0": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "000000000000ffff00ff00ff3cff7eff"
+    },
+    "amber-complete-3-0": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "0000000000008080808080808080fefe"
+    },
+    "amber-complete-4-0": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-complete-0-1": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "000000000000000000000f0f080f080f"
+    },
+    "amber-complete-1-1": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "407f407f447f407f407fc07f807f807f"
+    },
+    "amber-complete-2-1": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "ffffffffffffffff7effbc7f807f907f"
+    },
+    "amber-complete-3-1": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "02fe02fe22fe02fe02fe837f807f807f"
+    },
+    "amber-complete-4-1": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "00000000000000000000f07090709070"
+    },
+    "amber-complete-0-2": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "080f080f0f08f8ff84fb84fb84fb84fb"
+    },
+    "amber-complete-1-2": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "837c877bff030ff70ff71fee1fec1fed"
+    },
+    "amber-complete-2-2": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "ff00ffffffffff81ff03ff07ff8effdc"
+    },
+    "amber-complete-3-2": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "c03fe0dfffc0f0eff4ebfc73fc33fc33"
+    },
+    "amber-complete-4-2": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "90709070f0101fff01ff01ff01ff01ff"
+    },
+    "amber-complete-0-3": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "84fb87f880ff80ff80ff80ff80ffffff"
+    },
+    "amber-complete-1-3": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "1fecff0c1fec1fec1fec1fec1fecffe0"
+    },
+    "amber-complete-2-3": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "fff8ff70ff20ff00ff00ff00ff00ff00"
+    },
+    "amber-complete-3-3": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "fc33ff30f837f837f837f837f837ff07"
+    },
+    "amber-complete-4-3": {
+      "palette": "amber",
+      "solid": true,
+      "2bpp": "01ffe11f01ff01ff01ff01ff01ffffff"
+    },
+    "hud-0": {
+      "palette": "heart",
+      "solid": false,
+      "2bpp": "000036006936631c36081c0008000000"
+    },
+    "hud-1": {
+      "palette": "heart",
+      "solid": false,
+      "2bpp": "000036006936631c36081c0008000000"
+    },
+    "hud-2": {
+      "palette": "heart",
+      "solid": false,
+      "2bpp": "000036006936631c36081c0008000000"
+    },
+    "hud-3": {
+      "palette": "heart",
+      "solid": false,
+      "2bpp": "000036006936631c36081c0008000000"
+    },
+    "hud-4": {
+      "palette": "heart",
+      "solid": false,
+      "2bpp": "000036006936631c36081c0008000000"
+    },
+    "hud-5": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000060008000a000a00060000000000"
+    },
+    "hud-6": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000ee00aa00aa00aa00ee0000000000"
+    },
+    "hud-7": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000e000a000a000a000e00000000000"
+    },
+    "hud-8": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000a400ac00e400e400ae0000000000"
+    },
+    "hud-9": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000004000a000e000a000a0000000000"
+    },
+    "hud-10": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000e000a000a000a000e00000000000"
+    },
+    "hud-11": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "hud-12": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000c000a000a000a000c0000000000"
+    },
+    "hud-13": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000e200a200a400a800e80000000000"
+    },
+    "hud-14": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000a000a000e0002000200000000000"
+    },
+    "hud-15": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "hud-16": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "hud-17": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "hud-18": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "hud-19": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "hud-done-0": {
+      "palette": "heart",
+      "solid": false,
+      "2bpp": "000036006936631c36081c0008000000"
+    },
+    "hud-done-1": {
+      "palette": "heart",
+      "solid": false,
+      "2bpp": "000036006936631c36081c0008000000"
+    },
+    "hud-done-2": {
+      "palette": "heart",
+      "solid": false,
+      "2bpp": "000036006936631c36081c0008000000"
+    },
+    "hud-done-3": {
+      "palette": "heart",
+      "solid": false,
+      "2bpp": "000036006936631c36081c0008000000"
+    },
+    "hud-done-4": {
+      "palette": "heart",
+      "solid": false,
+      "2bpp": "000036006936631c36081c0008000000"
+    },
+    "hud-done-5": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000060008000a000a00060000000000"
+    },
+    "hud-done-6": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000e400ac00a400a400ee0000000000"
+    },
+    "hud-done-7": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000e000a000a000a000e00000000000"
+    },
+    "hud-done-8": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000a400ac00e400e400ae0000000000"
+    },
+    "hud-done-9": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000004000a000e000a000a0000000000"
+    },
+    "hud-done-10": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000e000a000a000a000e00000000000"
+    },
+    "hud-done-11": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "hud-done-12": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000c000a000a000a000c0000000000"
+    },
+    "hud-done-13": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00004200c20044004800e80000000000"
+    },
+    "hud-done-14": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000a000a000e0002000200000000000"
+    },
+    "hud-done-15": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "hud-done-16": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "hud-done-17": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "hud-done-18": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "hud-done-19": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "clearing-hdr-0": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "clearing-hdr-1": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "clearing-hdr-2": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "clearing-hdr-3": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "clearing-hdr-4": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "clearing-hdr-5": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000200020003000300020000000000"
+    },
+    "clearing-hdr-6": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00009200aa00b900a900a90000000000"
+    },
+    "clearing-hdr-7": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000b900a20033002200220000000000"
+    },
+    "clearing-hdr-8": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00003300aa00b300aa00ab0000000000"
+    },
+    "clearing-hdr-9": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000b000280030002800a80000000000"
+    },
+    "clearing-hdr-10": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00001a002200220022001b0000000000"
+    },
+    "clearing-hdr-11": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00003900220033002200ba0000000000"
+    },
+    "clearing-hdr-12": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00003300a900b100a900ab0000000000"
+    },
+    "clearing-hdr-13": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000a9003a003a003a00a90000000000"
+    },
+    "clearing-hdr-14": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00008000000080008000800000000000"
+    },
+    "clearing-hdr-15": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "clearing-hdr-16": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "clearing-hdr-17": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "clearing-hdr-18": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "clearing-hdr-19": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "clearing-prompt-0": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "clearing-prompt-1": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "clearing-prompt-2": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000a000e000e000e000a000000000"
+    },
+    "clearing-prompt-3": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000a400ea00ea00aa00a400000000"
+    },
+    "clearing-prompt-4": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000006600880044002200cc00000000"
+    },
+    "clearing-prompt-5": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "clearing-prompt-6": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000a000a000e000e000a000000000"
+    },
+    "clearing-prompt-7": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000ae00a800cc00a800ae00000000"
+    },
+    "clearing-prompt-8": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000ec008a00cc008800e800000000"
+    },
+    "clearing-prompt-9": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "clearing-prompt-10": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000e0008000c0008000e000000000"
+    },
+    "clearing-prompt-11": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000006c008a008c008a006a00000000"
+    },
+    "clearing-prompt-12": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000ac00aa004c0048004800000000"
+    },
+    "clearing-prompt-13": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000e0004000400040004000000000"
+    },
+    "clearing-prompt-14": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000006000800040002000c00000000"
+    },
+    "clearing-prompt-15": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000000a000a000a000a000400000000"
+    },
+    "clearing-prompt-16": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000004a00aa00ea00aa00ae00000000"
+    },
+    "clearing-prompt-17": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000008e00840084008400e400000000"
+    },
+    "clearing-prompt-18": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "clearing-prompt-19": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-hdr-0": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-hdr-1": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-hdr-2": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-hdr-3": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-hdr-4": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-hdr-5": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-hdr-6": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-hdr-7": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000006000800040002000c0000000000"
+    },
+    "stone-keep-hdr-8": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000e4004a004a004a00440000000000"
+    },
+    "stone-keep-hdr-9": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000ae00e800ec00e800ae0000000000"
+    },
+    "stone-keep-hdr-10": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000a000a000c000a000a0000000000"
+    },
+    "stone-keep-hdr-11": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000ee008800cc008800ee0000000000"
+    },
+    "stone-keep-hdr-12": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000c000a000c0008000800000000000"
+    },
+    "stone-keep-hdr-13": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-hdr-14": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-hdr-15": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-hdr-16": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-hdr-17": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-hdr-18": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-hdr-19": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-prompt-0": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-prompt-1": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-prompt-2": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-prompt-3": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-prompt-4": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-prompt-5": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000010002900380029002800000000"
+    },
+    "stone-keep-prompt-6": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000003000200030002000300000000"
+    },
+    "stone-keep-prompt-7": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000ab00390039003900a900000000"
+    },
+    "stone-keep-prompt-8": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000bb002200330022003a00000000"
+    },
+    "stone-keep-prompt-9": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000001008200010080008300000000"
+    },
+    "stone-keep-prompt-10": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000b9001200120092001100000000"
+    },
+    "stone-keep-prompt-11": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000002b00ba00bb00ba002b00000000"
+    },
+    "stone-keep-prompt-12": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000082000200030002008200000000"
+    },
+    "stone-keep-prompt-13": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000bb00a2003300a200bb00000000"
+    },
+    "stone-keep-prompt-14": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000b000280030002000a000000000"
+    },
+    "stone-keep-prompt-15": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-prompt-16": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-prompt-17": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-prompt-18": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "stone-keep-prompt-19": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-hdr-0": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-hdr-1": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-hdr-2": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-hdr-3": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-hdr-4": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-hdr-5": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-hdr-6": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000029003a003a002a00290000000000"
+    },
+    "mossbound-ruins-hdr-7": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00001900a20091008800330000000000"
+    },
+    "mossbound-ruins-hdr-8": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000b1002a003200aa00310000000000"
+    },
+    "mossbound-ruins-hdr-9": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00002a00ab00ab00ab003a0000000000"
+    },
+    "mossbound-ruins-hdr-10": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000b000a800a800a800b00000000000"
+    },
+    "mossbound-ruins-hdr-11": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000032002a0032002a002b0000000000"
+    },
+    "mossbound-ruins-hdr-12": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000ba00930093009300ba0000000000"
+    },
+    "mossbound-ruins-hdr-13": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00009800a00090008800b00000000000"
+    },
+    "mossbound-ruins-hdr-14": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-hdr-15": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-hdr-16": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-hdr-17": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-hdr-18": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-hdr-19": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-prompt-0": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-prompt-1": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-prompt-2": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-prompt-3": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-prompt-4": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000084008a008a008a00e400000000"
+    },
+    "mossbound-ruins-prompt-5": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000006a008a008c008a006a00000000"
+    },
+    "mossbound-ruins-prompt-6": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000ec008a00ca008a00ec00000000"
+    },
+    "mossbound-ruins-prompt-7": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000004000000040000000000000"
+    },
+    "mossbound-ruins-prompt-8": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000068008800880088006e00000000"
+    },
+    "mossbound-ruins-prompt-9": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000e4008a00ce008a00ea00000000"
+    },
+    "mossbound-ruins-prompt-10": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000c000a000c000a000a000000000"
+    },
+    "mossbound-ruins-prompt-11": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000006e00840044002400c400000000"
+    },
+    "mossbound-ruins-prompt-12": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000004a00ae00ae00ae004a00000000"
+    },
+    "mossbound-ruins-prompt-13": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000e0008000c0008000e000000000"
+    },
+    "mossbound-ruins-prompt-14": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000ae00a800cc00a800ae00000000"
+    },
+    "mossbound-ruins-prompt-15": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000ec008a00cc008800e800000000"
+    },
+    "mossbound-ruins-prompt-16": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-prompt-17": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-prompt-18": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "mossbound-ruins-prompt-19": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-hdr-0": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-hdr-1": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-hdr-2": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-hdr-3": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-hdr-4": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-hdr-5": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-hdr-6": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000029003a003a002a00290000000000"
+    },
+    "moonstone-crypt-hdr-7": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00001200ab00ab00ab00120000000000"
+    },
+    "moonstone-crypt-hdr-8": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00009b00a10091008900b10000000000"
+    },
+    "moonstone-crypt-hdr-9": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000092002b002b002b00120000000000"
+    },
+    "moonstone-crypt-hdr-10": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000b800a000b000a000b80000000000"
+    },
+    "moonstone-crypt-hdr-11": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00001b002200230022001a0000000000"
+    },
+    "moonstone-crypt-hdr-12": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00002b00aa0013009200920000000000"
+    },
+    "moonstone-crypt-hdr-13": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00003800900010001000100000000000"
+    },
+    "moonstone-crypt-hdr-14": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-hdr-15": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-hdr-16": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-hdr-17": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-hdr-18": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-hdr-19": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-prompt-0": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-prompt-1": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-prompt-2": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-prompt-3": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-prompt-4": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000084008a008a008a00e400000000"
+    },
+    "moonstone-crypt-prompt-5": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000006a008a008c008a006a00000000"
+    },
+    "moonstone-crypt-prompt-6": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000ec008a00ca008a00ec00000000"
+    },
+    "moonstone-crypt-prompt-7": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000004000000040000000000000"
+    },
+    "moonstone-crypt-prompt-8": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000068008800880088006e00000000"
+    },
+    "moonstone-crypt-prompt-9": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000e4008a00ce008a00ea00000000"
+    },
+    "moonstone-crypt-prompt-10": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000c000a000c000a000a000000000"
+    },
+    "moonstone-crypt-prompt-11": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000a400ea00ea00aa00a400000000"
+    },
+    "moonstone-crypt-prompt-12": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000006600880044002200cc00000000"
+    },
+    "moonstone-crypt-prompt-13": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000000c000a000c000a000a00000000"
+    },
+    "moonstone-crypt-prompt-14": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000ae00a400a400a400ee00000000"
+    },
+    "moonstone-crypt-prompt-15": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000a600e800e400e200ac00000000"
+    },
+    "moonstone-crypt-prompt-16": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-prompt-17": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-prompt-18": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "moonstone-crypt-prompt-19": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-hdr-0": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-hdr-1": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-hdr-2": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-hdr-3": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-hdr-4": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-hdr-5": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-hdr-6": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-hdr-7": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000012002b003b002a002a0000000000"
+    },
+    "amber-vault-hdr-8": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000b300aa00b300aa00b30000000000"
+    },
+    "amber-vault-hdr-9": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000b000280030002800a80000000000"
+    },
+    "amber-vault-hdr-10": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000029002a002b002a00120000000000"
+    },
+    "amber-vault-hdr-11": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00002a00aa00aa00aa00bb0000000000"
+    },
+    "amber-vault-hdr-12": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00003800100010001000900000000000"
+    },
+    "amber-vault-hdr-13": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-hdr-14": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-hdr-15": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-hdr-16": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-hdr-17": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-hdr-18": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-hdr-19": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-prompt-0": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-prompt-1": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-prompt-2": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-prompt-3": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-prompt-4": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000021002200220022003900000000"
+    },
+    "amber-vault-prompt-5": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000001a00a200a300a2001a00000000"
+    },
+    "amber-vault-prompt-6": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000bb00a2003200a200bb00000000"
+    },
+    "amber-vault-prompt-7": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000009000800090000000000000"
+    },
+    "amber-vault-prompt-8": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000001a002200220022001b00000000"
+    },
+    "amber-vault-prompt-9": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000003900220033002200ba00000000"
+    },
+    "amber-vault-prompt-10": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000003000a800b000a800a800000000"
+    },
+    "amber-vault-prompt-11": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000029003a003a002a002900000000"
+    },
+    "amber-vault-prompt-12": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000001200ab00ab00ab001200000000"
+    },
+    "amber-vault-prompt-13": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "0000009b00a10091008900b100000000"
+    },
+    "amber-vault-prompt-14": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000092002b002b002b001200000000"
+    },
+    "amber-vault-prompt-15": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "000000b800a000b000a000b800000000"
+    },
+    "amber-vault-prompt-16": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-prompt-17": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-prompt-18": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    },
+    "amber-vault-prompt-19": {
+      "palette": "ui",
+      "solid": false,
+      "2bpp": "00000000000000000000000000000000"
+    }
+  },
+  "screens": {
+    "clearing": {
+      "name": "WAYFARER CLEARING",
+      "theme": "stone",
+      "map": [
+        [
+          "hud-0",
+          "hud-1",
+          "hud-2",
+          "hud-3",
+          "hud-4",
+          "hud-5",
+          "hud-6",
+          "hud-7",
+          "hud-8",
+          "hud-9",
+          "hud-10",
+          "hud-11",
+          "hud-12",
+          "hud-13",
+          "hud-14",
+          "hud-15",
+          "hud-16",
+          "hud-17",
+          "hud-18",
+          "hud-19"
+        ],
+        [
+          "clearing-hdr-0",
+          "clearing-hdr-1",
+          "clearing-hdr-2",
+          "clearing-hdr-3",
+          "clearing-hdr-4",
+          "clearing-hdr-5",
+          "clearing-hdr-6",
+          "clearing-hdr-7",
+          "clearing-hdr-8",
+          "clearing-hdr-9",
+          "clearing-hdr-10",
+          "clearing-hdr-11",
+          "clearing-hdr-12",
+          "clearing-hdr-13",
+          "clearing-hdr-14",
+          "clearing-hdr-15",
+          "clearing-hdr-16",
+          "clearing-hdr-17",
+          "clearing-hdr-18",
+          "clearing-hdr-19"
+        ],
+        [
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "path0",
+          "path2",
+          "path0",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "grass4",
+          "tree-0-0",
+          "tree-1-0",
+          "grass1",
+          "grass3",
+          "grass3",
+          "grass1",
+          "grass2",
+          "path1",
+          "path1",
+          "path1",
+          "grass3",
+          "tree-0-0",
+          "tree-1-0",
+          "grass1",
+          "grass4",
+          "grass3",
+          "grass2",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "grass3",
+          "tree-0-1",
+          "tree-1-1",
+          "grass4",
+          "tree-0-0",
+          "tree-1-0",
+          "grass3",
+          "grass1",
+          "path1",
+          "path0",
+          "path0",
+          "grass0",
+          "tree-0-1",
+          "tree-1-1",
+          "grass4",
+          "grass1",
+          "grass3",
+          "grass4",
+          "rock2"
+        ],
+        [
+          "rock2",
+          "grass2",
+          "grass3",
+          "grass2",
+          "grass4",
+          "tree-0-1",
+          "tree-1-1",
+          "grass3",
+          "grass4",
+          "path2",
+          "path1",
+          "path0",
+          "grass1",
+          "grass3",
+          "grass0",
+          "grass3",
+          "tree-0-0",
+          "tree-1-0",
+          "grass4",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "grass3",
+          "grass3",
+          "grass3",
+          "grass3",
+          "grass2",
+          "grass0",
+          "grass4",
+          "waypoint-0-0",
+          "waypoint-1-0",
+          "waypoint-2-0",
+          "waypoint-3-0",
+          "grass3",
+          "grass4",
+          "grass0",
+          "grass3",
+          "tree-0-1",
+          "tree-1-1",
+          "grass4",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "grass4",
+          "grass2",
+          "grass0",
+          "grass0",
+          "grass0",
+          "grass0",
+          "grass3",
+          "waypoint-0-1",
+          "waypoint-1-1",
+          "waypoint-2-1",
+          "waypoint-3-1",
+          "grass0",
+          "grass4",
+          "grass1",
+          "grass2",
+          "grass2",
+          "grass0",
+          "grass1",
+          "rock2"
+        ],
+        [
+          "path1",
+          "path0",
+          "path0",
+          "path1",
+          "path2",
+          "path1",
+          "path0",
+          "path1",
+          "waypoint-0-2",
+          "waypoint-1-2",
+          "waypoint-2-2",
+          "waypoint-3-2",
+          "path1",
+          "path2",
+          "path1",
+          "path1",
+          "path0",
+          "path2",
+          "path0",
+          "path1"
+        ],
+        [
+          "path0",
+          "path0",
+          "path1",
+          "path0",
+          "path1",
+          "path0",
+          "path1",
+          "path0",
+          "path2",
+          "path2",
+          "path2",
+          "path2",
+          "path0",
+          "path1",
+          "path1",
+          "path0",
+          "path1",
+          "path0",
+          "path1",
+          "path2"
+        ],
+        [
+          "path1",
+          "path0",
+          "path1",
+          "path0",
+          "path2",
+          "path2",
+          "path2",
+          "path2",
+          "path0",
+          "path1",
+          "path0",
+          "path0",
+          "path0",
+          "path1",
+          "path0",
+          "path1",
+          "path2",
+          "path0",
+          "path2",
+          "path0"
+        ],
+        [
+          "rock2",
+          "grass0",
+          "grass4",
+          "grass1",
+          "grass4",
+          "grass3",
+          "grass1",
+          "grass4",
+          "grass4",
+          "path0",
+          "path2",
+          "path2",
+          "grass2",
+          "grass0",
+          "grass1",
+          "grass4",
+          "grass3",
+          "grass4",
+          "grass1",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "grass3",
+          "tree-0-0",
+          "tree-1-0",
+          "grass3",
+          "grass0",
+          "grass2",
+          "grass4",
+          "grass3",
+          "path0",
+          "path1",
+          "path2",
+          "grass1",
+          "tree-0-0",
+          "tree-1-0",
+          "grass1",
+          "grass2",
+          "grass3",
+          "grass1",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "grass3",
+          "tree-0-1",
+          "tree-1-1",
+          "grass4",
+          "tree-0-0",
+          "tree-1-0",
+          "grass1",
+          "grass0",
+          "path2",
+          "path2",
+          "path2",
+          "grass1",
+          "tree-0-1",
+          "tree-1-1",
+          "grass1",
+          "tree-0-0",
+          "tree-1-0",
+          "grass4",
+          "rock2"
+        ],
+        [
+          "rock2",
+          "grass2",
+          "grass2",
+          "grass3",
+          "grass0",
+          "tree-0-1",
+          "tree-1-1",
+          "grass4",
+          "grass3",
+          "path2",
+          "path0",
+          "path0",
+          "grass0",
+          "grass2",
+          "grass0",
+          "grass3",
+          "tree-0-1",
+          "tree-1-1",
+          "grass1",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "grass0",
+          "grass4",
+          "grass4",
+          "grass3",
+          "grass0",
+          "grass4",
+          "grass4",
+          "grass1",
+          "path1",
+          "path1",
+          "path2",
+          "grass2",
+          "grass2",
+          "grass4",
+          "grass4",
+          "grass0",
+          "grass3",
+          "grass2",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "path0",
+          "path0",
+          "path2",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2"
+        ],
+        [
+          "clearing-prompt-0",
+          "clearing-prompt-1",
+          "clearing-prompt-2",
+          "clearing-prompt-3",
+          "clearing-prompt-4",
+          "clearing-prompt-5",
+          "clearing-prompt-6",
+          "clearing-prompt-7",
+          "clearing-prompt-8",
+          "clearing-prompt-9",
+          "clearing-prompt-10",
+          "clearing-prompt-11",
+          "clearing-prompt-12",
+          "clearing-prompt-13",
+          "clearing-prompt-14",
+          "clearing-prompt-15",
+          "clearing-prompt-16",
+          "clearing-prompt-17",
+          "clearing-prompt-18",
+          "clearing-prompt-19"
+        ]
+      ],
+      "palettes": [
+        "heart",
+        "ui",
+        "rock",
+        "path",
+        "grass",
+        "stone"
+      ],
+      "collision": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "neighbor_exits": {
+        "west": [
+          0,
+          9
+        ],
+        "east": [
+          19,
+          9
+        ],
+        "north": [
+          10,
+          2
+        ],
+        "south": [
+          10,
+          16
+        ]
+      },
+      "hero": [
+        10,
+        11
+      ],
+      "reachable_tile_count": 214,
+      "approach": null
+    },
+    "stone-keep": {
+      "name": "STONE KEEP",
+      "theme": "stone",
+      "map": [
+        [
+          "hud-0",
+          "hud-1",
+          "hud-2",
+          "hud-3",
+          "hud-4",
+          "hud-5",
+          "hud-6",
+          "hud-7",
+          "hud-8",
+          "hud-9",
+          "hud-10",
+          "hud-11",
+          "hud-12",
+          "hud-13",
+          "hud-14",
+          "hud-15",
+          "hud-16",
+          "hud-17",
+          "hud-18",
+          "hud-19"
+        ],
+        [
+          "stone-keep-hdr-0",
+          "stone-keep-hdr-1",
+          "stone-keep-hdr-2",
+          "stone-keep-hdr-3",
+          "stone-keep-hdr-4",
+          "stone-keep-hdr-5",
+          "stone-keep-hdr-6",
+          "stone-keep-hdr-7",
+          "stone-keep-hdr-8",
+          "stone-keep-hdr-9",
+          "stone-keep-hdr-10",
+          "stone-keep-hdr-11",
+          "stone-keep-hdr-12",
+          "stone-keep-hdr-13",
+          "stone-keep-hdr-14",
+          "stone-keep-hdr-15",
+          "stone-keep-hdr-16",
+          "stone-keep-hdr-17",
+          "stone-keep-hdr-18",
+          "stone-keep-hdr-19"
+        ],
+        [
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "boulder-0-0",
+          "boulder-1-0",
+          "grass2",
+          "stone-open-0-0",
+          "stone-open-1-0",
+          "stone-open-2-0",
+          "stone-open-3-0",
+          "stone-open-4-0",
+          "grass3",
+          "grass3",
+          "grass1",
+          "grass2",
+          "grass1",
+          "grass4",
+          "boulder-0-0",
+          "boulder-1-0",
+          "grass2",
+          "grass2",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "boulder-0-1",
+          "boulder-1-1",
+          "grass4",
+          "stone-open-0-1",
+          "stone-open-1-1",
+          "stone-open-2-1",
+          "stone-open-3-1",
+          "stone-open-4-1",
+          "grass4",
+          "tree-0-0",
+          "tree-1-0",
+          "grass0",
+          "grass2",
+          "grass0",
+          "boulder-0-1",
+          "boulder-1-1",
+          "tree-0-0",
+          "tree-1-0",
+          "rock2"
+        ],
+        [
+          "rock2",
+          "grass4",
+          "grass1",
+          "grass0",
+          "stone-open-0-2",
+          "stone-open-1-2",
+          "stone-open-2-2",
+          "stone-open-3-2",
+          "stone-open-4-2",
+          "grass0",
+          "tree-0-1",
+          "tree-1-1",
+          "grass0",
+          "grass2",
+          "grass2",
+          "grass1",
+          "grass1",
+          "tree-0-1",
+          "tree-1-1",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "grass0",
+          "tree-0-0",
+          "tree-1-0",
+          "stone-open-0-3",
+          "stone-open-1-3",
+          "stone-open-2-3",
+          "stone-open-3-3",
+          "stone-open-4-3",
+          "grass4",
+          "grass0",
+          "grass3",
+          "grass4",
+          "grass0",
+          "grass1",
+          "grass1",
+          "grass0",
+          "grass0",
+          "grass2",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "grass2",
+          "tree-0-1",
+          "tree-1-1",
+          "grass0",
+          "grass2",
+          "path0",
+          "path1",
+          "path0",
+          "grass0",
+          "grass2",
+          "grass3",
+          "grass4",
+          "grass1",
+          "grass3",
+          "grass1",
+          "grass0",
+          "grass2",
+          "grass0",
+          "rock2"
+        ],
+        [
+          "rock2",
+          "tree-0-0",
+          "tree-1-0",
+          "grass4",
+          "grass3",
+          "grass3",
+          "path2",
+          "path2",
+          "path2",
+          "path2",
+          "path1",
+          "path2",
+          "path0",
+          "path1",
+          "path2",
+          "path0",
+          "path1",
+          "path1",
+          "path1",
+          "path1"
+        ],
+        [
+          "rock0",
+          "tree-0-1",
+          "tree-1-1",
+          "grass0",
+          "grass3",
+          "grass1",
+          "path2",
+          "path2",
+          "path1",
+          "path2",
+          "path2",
+          "path1",
+          "path1",
+          "path2",
+          "path1",
+          "path2",
+          "path2",
+          "path2",
+          "path0",
+          "path2"
+        ],
+        [
+          "rock1",
+          "grass2",
+          "grass4",
+          "grass0",
+          "grass1",
+          "grass0",
+          "path0",
+          "path2",
+          "path2",
+          "path0",
+          "path1",
+          "path2",
+          "path1",
+          "path2",
+          "path0",
+          "path1",
+          "path1",
+          "path2",
+          "path2",
+          "path1"
+        ],
+        [
+          "rock2",
+          "grass4",
+          "grass3",
+          "grass3",
+          "grass2",
+          "grass4",
+          "grass3",
+          "grass1",
+          "grass1",
+          "grass3",
+          "grass3",
+          "grass4",
+          "grass0",
+          "grass4",
+          "grass4",
+          "grass0",
+          "grass3",
+          "grass4",
+          "grass4",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "grass3",
+          "grass2",
+          "boulder-0-0",
+          "boulder-1-0",
+          "grass0",
+          "grass4",
+          "grass2",
+          "grass2",
+          "grass2",
+          "grass2",
+          "tree-0-0",
+          "tree-1-0",
+          "grass0",
+          "grass0",
+          "boulder-0-0",
+          "boulder-1-0",
+          "grass0",
+          "grass3",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "grass3",
+          "grass3",
+          "boulder-0-1",
+          "boulder-1-1",
+          "grass4",
+          "grass0",
+          "grass0",
+          "grass2",
+          "grass0",
+          "grass2",
+          "tree-0-1",
+          "tree-1-1",
+          "grass1",
+          "grass3",
+          "boulder-0-1",
+          "boulder-1-1",
+          "tree-0-0",
+          "tree-1-0",
+          "rock2"
+        ],
+        [
+          "rock2",
+          "grass1",
+          "grass2",
+          "grass3",
+          "grass0",
+          "grass2",
+          "grass0",
+          "grass0",
+          "grass0",
+          "grass4",
+          "grass2",
+          "grass3",
+          "grass1",
+          "grass0",
+          "grass0",
+          "grass4",
+          "grass3",
+          "tree-0-1",
+          "tree-1-1",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "grass3",
+          "grass1",
+          "grass2",
+          "grass2",
+          "grass3",
+          "grass4",
+          "grass3",
+          "grass3",
+          "grass3",
+          "grass2",
+          "grass3",
+          "grass1",
+          "grass1",
+          "grass3",
+          "grass4",
+          "grass2",
+          "grass4",
+          "grass3",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2"
+        ],
+        [
+          "stone-keep-prompt-0",
+          "stone-keep-prompt-1",
+          "stone-keep-prompt-2",
+          "stone-keep-prompt-3",
+          "stone-keep-prompt-4",
+          "stone-keep-prompt-5",
+          "stone-keep-prompt-6",
+          "stone-keep-prompt-7",
+          "stone-keep-prompt-8",
+          "stone-keep-prompt-9",
+          "stone-keep-prompt-10",
+          "stone-keep-prompt-11",
+          "stone-keep-prompt-12",
+          "stone-keep-prompt-13",
+          "stone-keep-prompt-14",
+          "stone-keep-prompt-15",
+          "stone-keep-prompt-16",
+          "stone-keep-prompt-17",
+          "stone-keep-prompt-18",
+          "stone-keep-prompt-19"
+        ]
+      ],
+      "palettes": [
+        "heart",
+        "ui",
+        "rock",
+        "grass",
+        "stone",
+        "path"
+      ],
+      "collision": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "neighbor_exits": {
+        "east": [
+          19,
+          9
+        ]
+      },
+      "hero": [
+        7,
+        8
+      ],
+      "reachable_tile_count": 168,
+      "approach": [
+        6,
+        7
+      ]
+    },
+    "mossbound-ruins": {
+      "name": "MOSSBOUND RUINS",
+      "theme": "moss",
+      "map": [
+        [
+          "hud-0",
+          "hud-1",
+          "hud-2",
+          "hud-3",
+          "hud-4",
+          "hud-5",
+          "hud-6",
+          "hud-7",
+          "hud-8",
+          "hud-9",
+          "hud-10",
+          "hud-11",
+          "hud-12",
+          "hud-13",
+          "hud-14",
+          "hud-15",
+          "hud-16",
+          "hud-17",
+          "hud-18",
+          "hud-19"
+        ],
+        [
+          "mossbound-ruins-hdr-0",
+          "mossbound-ruins-hdr-1",
+          "mossbound-ruins-hdr-2",
+          "mossbound-ruins-hdr-3",
+          "mossbound-ruins-hdr-4",
+          "mossbound-ruins-hdr-5",
+          "mossbound-ruins-hdr-6",
+          "mossbound-ruins-hdr-7",
+          "mossbound-ruins-hdr-8",
+          "mossbound-ruins-hdr-9",
+          "mossbound-ruins-hdr-10",
+          "mossbound-ruins-hdr-11",
+          "mossbound-ruins-hdr-12",
+          "mossbound-ruins-hdr-13",
+          "mossbound-ruins-hdr-14",
+          "mossbound-ruins-hdr-15",
+          "mossbound-ruins-hdr-16",
+          "mossbound-ruins-hdr-17",
+          "mossbound-ruins-hdr-18",
+          "mossbound-ruins-hdr-19"
+        ],
+        [
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "tree-0-0",
+          "tree-1-0",
+          "grass2",
+          "grass4",
+          "tree-0-0",
+          "tree-1-0",
+          "grass4",
+          "moss-locked-0-0",
+          "moss-locked-1-0",
+          "moss-locked-2-0",
+          "moss-locked-3-0",
+          "moss-locked-4-0",
+          "grass2",
+          "tree-0-0",
+          "tree-1-0",
+          "grass0",
+          "grass3",
+          "grass3",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "tree-0-1",
+          "tree-1-1",
+          "grass1",
+          "grass0",
+          "tree-0-1",
+          "tree-1-1",
+          "grass3",
+          "moss-locked-0-1",
+          "moss-locked-1-1",
+          "moss-locked-2-1",
+          "moss-locked-3-1",
+          "moss-locked-4-1",
+          "grass3",
+          "tree-0-1",
+          "tree-1-1",
+          "grass4",
+          "grass2",
+          "grass4",
+          "rock2"
+        ],
+        [
+          "rock2",
+          "grass2",
+          "grass0",
+          "tree-0-0",
+          "tree-1-0",
+          "grass4",
+          "boulder-0-0",
+          "boulder-1-0",
+          "moss-locked-0-2",
+          "moss-locked-1-2",
+          "moss-locked-2-2",
+          "moss-locked-3-2",
+          "moss-locked-4-2",
+          "grass1",
+          "grass0",
+          "grass2",
+          "tree-0-0",
+          "tree-1-0",
+          "grass1",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "grass3",
+          "grass4",
+          "tree-0-1",
+          "tree-1-1",
+          "grass4",
+          "boulder-0-1",
+          "boulder-1-1",
+          "moss-locked-0-3",
+          "moss-locked-1-3",
+          "moss-locked-2-3",
+          "moss-locked-3-3",
+          "moss-locked-4-3",
+          "grass3",
+          "grass2",
+          "grass4",
+          "tree-0-1",
+          "tree-1-1",
+          "grass2",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "water0",
+          "water1",
+          "water0",
+          "water2",
+          "water0",
+          "grass4",
+          "grass1",
+          "grass0",
+          "path0",
+          "path1",
+          "path0",
+          "grass2",
+          "grass4",
+          "water0",
+          "water1",
+          "water0",
+          "water0",
+          "water0",
+          "rock2"
+        ],
+        [
+          "rock2",
+          "water2",
+          "water0",
+          "water2",
+          "water1",
+          "water0",
+          "grass2",
+          "grass1",
+          "grass2",
+          "path1",
+          "path0",
+          "path0",
+          "grass4",
+          "grass2",
+          "water2",
+          "water1",
+          "water2",
+          "water1",
+          "water2",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "grass4",
+          "grass1",
+          "grass2",
+          "grass1",
+          "grass2",
+          "grass1",
+          "grass3",
+          "grass0",
+          "path1",
+          "path1",
+          "path2",
+          "grass2",
+          "grass1",
+          "grass3",
+          "grass1",
+          "grass0",
+          "grass2",
+          "grass1",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "tree-0-0",
+          "tree-1-0",
+          "grass0",
+          "grass0",
+          "grass4",
+          "grass1",
+          "grass2",
+          "grass4",
+          "path1",
+          "path0",
+          "path1",
+          "grass0",
+          "grass4",
+          "tree-0-0",
+          "tree-1-0",
+          "grass1",
+          "grass3",
+          "grass2",
+          "rock2"
+        ],
+        [
+          "rock2",
+          "tree-0-1",
+          "tree-1-1",
+          "grass3",
+          "grass2",
+          "grass3",
+          "tree-0-0",
+          "tree-1-0",
+          "grass0",
+          "path2",
+          "path0",
+          "path2",
+          "grass0",
+          "grass3",
+          "tree-0-1",
+          "tree-1-1",
+          "grass3",
+          "grass4",
+          "grass1",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "grass4",
+          "grass2",
+          "tree-0-0",
+          "tree-1-0",
+          "grass1",
+          "tree-0-1",
+          "tree-1-1",
+          "grass2",
+          "path2",
+          "path2",
+          "path1",
+          "boulder-0-0",
+          "boulder-1-0",
+          "grass1",
+          "grass3",
+          "grass4",
+          "grass0",
+          "grass0",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "grass1",
+          "grass4",
+          "tree-0-1",
+          "tree-1-1",
+          "grass0",
+          "grass4",
+          "grass4",
+          "grass3",
+          "path2",
+          "path0",
+          "path2",
+          "boulder-0-1",
+          "boulder-1-1",
+          "grass2",
+          "grass4",
+          "tree-0-0",
+          "tree-1-0",
+          "grass2",
+          "rock2"
+        ],
+        [
+          "rock2",
+          "grass0",
+          "grass4",
+          "grass0",
+          "grass1",
+          "grass1",
+          "grass2",
+          "grass1",
+          "grass0",
+          "path1",
+          "path2",
+          "path2",
+          "grass0",
+          "grass2",
+          "grass1",
+          "grass2",
+          "tree-0-1",
+          "tree-1-1",
+          "grass4",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "grass3",
+          "grass2",
+          "grass0",
+          "grass0",
+          "grass1",
+          "grass0",
+          "grass0",
+          "grass0",
+          "path0",
+          "path2",
+          "path2",
+          "grass0",
+          "grass4",
+          "grass4",
+          "grass3",
+          "grass2",
+          "grass1",
+          "grass2",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "path0",
+          "path1",
+          "path0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2"
+        ],
+        [
+          "mossbound-ruins-prompt-0",
+          "mossbound-ruins-prompt-1",
+          "mossbound-ruins-prompt-2",
+          "mossbound-ruins-prompt-3",
+          "mossbound-ruins-prompt-4",
+          "mossbound-ruins-prompt-5",
+          "mossbound-ruins-prompt-6",
+          "mossbound-ruins-prompt-7",
+          "mossbound-ruins-prompt-8",
+          "mossbound-ruins-prompt-9",
+          "mossbound-ruins-prompt-10",
+          "mossbound-ruins-prompt-11",
+          "mossbound-ruins-prompt-12",
+          "mossbound-ruins-prompt-13",
+          "mossbound-ruins-prompt-14",
+          "mossbound-ruins-prompt-15",
+          "mossbound-ruins-prompt-16",
+          "mossbound-ruins-prompt-17",
+          "mossbound-ruins-prompt-18",
+          "mossbound-ruins-prompt-19"
+        ]
+      ],
+      "palettes": [
+        "heart",
+        "ui",
+        "rock",
+        "grass",
+        "moss",
+        "water",
+        "path"
+      ],
+      "collision": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "neighbor_exits": {
+        "south": [
+          10,
+          16
+        ]
+      },
+      "hero": [
+        10,
+        10
+      ],
+      "reachable_tile_count": 129,
+      "approach": [
+        10,
+        7
+      ]
+    },
+    "moonstone-crypt": {
+      "name": "MOONSTONE CRYPT",
+      "theme": "crypt",
+      "map": [
+        [
+          "hud-0",
+          "hud-1",
+          "hud-2",
+          "hud-3",
+          "hud-4",
+          "hud-5",
+          "hud-6",
+          "hud-7",
+          "hud-8",
+          "hud-9",
+          "hud-10",
+          "hud-11",
+          "hud-12",
+          "hud-13",
+          "hud-14",
+          "hud-15",
+          "hud-16",
+          "hud-17",
+          "hud-18",
+          "hud-19"
+        ],
+        [
+          "moonstone-crypt-hdr-0",
+          "moonstone-crypt-hdr-1",
+          "moonstone-crypt-hdr-2",
+          "moonstone-crypt-hdr-3",
+          "moonstone-crypt-hdr-4",
+          "moonstone-crypt-hdr-5",
+          "moonstone-crypt-hdr-6",
+          "moonstone-crypt-hdr-7",
+          "moonstone-crypt-hdr-8",
+          "moonstone-crypt-hdr-9",
+          "moonstone-crypt-hdr-10",
+          "moonstone-crypt-hdr-11",
+          "moonstone-crypt-hdr-12",
+          "moonstone-crypt-hdr-13",
+          "moonstone-crypt-hdr-14",
+          "moonstone-crypt-hdr-15",
+          "moonstone-crypt-hdr-16",
+          "moonstone-crypt-hdr-17",
+          "moonstone-crypt-hdr-18",
+          "moonstone-crypt-hdr-19"
+        ],
+        [
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "grass0",
+          "water2",
+          "water2",
+          "water1",
+          "water1",
+          "water1",
+          "water2",
+          "pine-0-0",
+          "pine-1-0",
+          "grass0",
+          "crypt-locked-0-0",
+          "crypt-locked-1-0",
+          "crypt-locked-2-0",
+          "crypt-locked-3-0",
+          "crypt-locked-4-0",
+          "grass2",
+          "grass3",
+          "grass4",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "grass1",
+          "water0",
+          "water0",
+          "water2",
+          "water0",
+          "water1",
+          "water2",
+          "pine-0-1",
+          "pine-1-1",
+          "grass0",
+          "crypt-locked-0-1",
+          "crypt-locked-1-1",
+          "crypt-locked-2-1",
+          "crypt-locked-3-1",
+          "crypt-locked-4-1",
+          "pine-0-0",
+          "pine-1-0",
+          "grass0",
+          "rock2"
+        ],
+        [
+          "rock2",
+          "pine-0-0",
+          "pine-1-0",
+          "water2",
+          "water1",
+          "water0",
+          "water1",
+          "water1",
+          "grass0",
+          "grass2",
+          "grass4",
+          "crypt-locked-0-2",
+          "crypt-locked-1-2",
+          "crypt-locked-2-2",
+          "crypt-locked-3-2",
+          "crypt-locked-4-2",
+          "pine-0-1",
+          "pine-1-1",
+          "grass1",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "pine-0-1",
+          "pine-1-1",
+          "water2",
+          "water1",
+          "water2",
+          "water0",
+          "water0",
+          "grass2",
+          "grass4",
+          "grass0",
+          "crypt-locked-0-3",
+          "crypt-locked-1-3",
+          "crypt-locked-2-3",
+          "crypt-locked-3-3",
+          "crypt-locked-4-3",
+          "grass0",
+          "grass0",
+          "grass0",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "grass1",
+          "grass4",
+          "grass0",
+          "grass4",
+          "grass3",
+          "grass4",
+          "grass1",
+          "grass2",
+          "grass0",
+          "grass0",
+          "grass4",
+          "path0",
+          "path1",
+          "path0",
+          "grass3",
+          "grass1",
+          "grass1",
+          "grass3",
+          "rock2"
+        ],
+        [
+          "path2",
+          "path0",
+          "path1",
+          "path0",
+          "path0",
+          "path0",
+          "path2",
+          "path1",
+          "path2",
+          "path2",
+          "path0",
+          "path0",
+          "path2",
+          "path1",
+          "path2",
+          "grass4",
+          "grass1",
+          "grass1",
+          "grass3",
+          "rock0"
+        ],
+        [
+          "path2",
+          "path2",
+          "path0",
+          "path2",
+          "path2",
+          "path1",
+          "path2",
+          "path1",
+          "path2",
+          "path0",
+          "path1",
+          "path2",
+          "path0",
+          "path1",
+          "path1",
+          "grass1",
+          "grass2",
+          "grass2",
+          "grass3",
+          "rock1"
+        ],
+        [
+          "path0",
+          "path2",
+          "path1",
+          "path2",
+          "path2",
+          "path2",
+          "path1",
+          "path1",
+          "path2",
+          "path1",
+          "path1",
+          "path1",
+          "path1",
+          "path1",
+          "path2",
+          "grass0",
+          "grass1",
+          "grass3",
+          "grass4",
+          "rock2"
+        ],
+        [
+          "rock2",
+          "grass3",
+          "grass1",
+          "grass0",
+          "grass1",
+          "grass1",
+          "grass0",
+          "grass4",
+          "grass2",
+          "grass0",
+          "grass3",
+          "grass3",
+          "grass1",
+          "grass4",
+          "grass0",
+          "water1",
+          "water0",
+          "water2",
+          "water1",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "grass4",
+          "grass3",
+          "water0",
+          "water0",
+          "water1",
+          "water0",
+          "water0",
+          "water0",
+          "pine-0-0",
+          "pine-1-0",
+          "grass4",
+          "boulder-0-0",
+          "boulder-1-0",
+          "grass2",
+          "water2",
+          "water2",
+          "water2",
+          "water0",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "grass0",
+          "grass4",
+          "water1",
+          "water2",
+          "water2",
+          "water2",
+          "water2",
+          "water2",
+          "pine-0-1",
+          "pine-1-1",
+          "grass0",
+          "boulder-0-1",
+          "boulder-1-1",
+          "grass4",
+          "water2",
+          "water0",
+          "water2",
+          "water1",
+          "rock2"
+        ],
+        [
+          "rock2",
+          "grass1",
+          "grass2",
+          "water2",
+          "water1",
+          "water0",
+          "water2",
+          "water0",
+          "water0",
+          "grass1",
+          "grass1",
+          "grass1",
+          "grass2",
+          "grass3",
+          "grass2",
+          "water0",
+          "water2",
+          "water2",
+          "water0",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "grass0",
+          "grass4",
+          "water0",
+          "water0",
+          "water0",
+          "water1",
+          "water0",
+          "water0",
+          "grass4",
+          "grass1",
+          "grass3",
+          "grass2",
+          "grass2",
+          "grass1",
+          "grass1",
+          "grass0",
+          "grass0",
+          "grass4",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2"
+        ],
+        [
+          "moonstone-crypt-prompt-0",
+          "moonstone-crypt-prompt-1",
+          "moonstone-crypt-prompt-2",
+          "moonstone-crypt-prompt-3",
+          "moonstone-crypt-prompt-4",
+          "moonstone-crypt-prompt-5",
+          "moonstone-crypt-prompt-6",
+          "moonstone-crypt-prompt-7",
+          "moonstone-crypt-prompt-8",
+          "moonstone-crypt-prompt-9",
+          "moonstone-crypt-prompt-10",
+          "moonstone-crypt-prompt-11",
+          "moonstone-crypt-prompt-12",
+          "moonstone-crypt-prompt-13",
+          "moonstone-crypt-prompt-14",
+          "moonstone-crypt-prompt-15",
+          "moonstone-crypt-prompt-16",
+          "moonstone-crypt-prompt-17",
+          "moonstone-crypt-prompt-18",
+          "moonstone-crypt-prompt-19"
+        ]
+      ],
+      "palettes": [
+        "heart",
+        "ui",
+        "rock",
+        "grass",
+        "water",
+        "crypt",
+        "path"
+      ],
+      "collision": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "neighbor_exits": {
+        "west": [
+          0,
+          9
+        ]
+      },
+      "hero": [
+        13,
+        8
+      ],
+      "reachable_tile_count": 133,
+      "approach": [
+        13,
+        7
+      ]
+    },
+    "amber-vault": {
+      "name": "AMBER VAULT",
+      "theme": "amber",
+      "map": [
+        [
+          "hud-0",
+          "hud-1",
+          "hud-2",
+          "hud-3",
+          "hud-4",
+          "hud-5",
+          "hud-6",
+          "hud-7",
+          "hud-8",
+          "hud-9",
+          "hud-10",
+          "hud-11",
+          "hud-12",
+          "hud-13",
+          "hud-14",
+          "hud-15",
+          "hud-16",
+          "hud-17",
+          "hud-18",
+          "hud-19"
+        ],
+        [
+          "amber-vault-hdr-0",
+          "amber-vault-hdr-1",
+          "amber-vault-hdr-2",
+          "amber-vault-hdr-3",
+          "amber-vault-hdr-4",
+          "amber-vault-hdr-5",
+          "amber-vault-hdr-6",
+          "amber-vault-hdr-7",
+          "amber-vault-hdr-8",
+          "amber-vault-hdr-9",
+          "amber-vault-hdr-10",
+          "amber-vault-hdr-11",
+          "amber-vault-hdr-12",
+          "amber-vault-hdr-13",
+          "amber-vault-hdr-14",
+          "amber-vault-hdr-15",
+          "amber-vault-hdr-16",
+          "amber-vault-hdr-17",
+          "amber-vault-hdr-18",
+          "amber-vault-hdr-19"
+        ],
+        [
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "path0",
+          "path0",
+          "path0",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "path1",
+          "path2",
+          "path1",
+          "path2",
+          "path2",
+          "path2",
+          "path2",
+          "path0",
+          "path0",
+          "path0",
+          "path0",
+          "path1",
+          "path2",
+          "path2",
+          "path1",
+          "path2",
+          "path1",
+          "path2",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "path2",
+          "boulder-0-0",
+          "boulder-1-0",
+          "boulder-0-0",
+          "boulder-1-0",
+          "boulder-0-0",
+          "boulder-1-0",
+          "path2",
+          "path0",
+          "path0",
+          "path1",
+          "path1",
+          "boulder-0-0",
+          "boulder-1-0",
+          "boulder-0-0",
+          "boulder-1-0",
+          "boulder-0-0",
+          "boulder-1-0",
+          "rock2"
+        ],
+        [
+          "rock2",
+          "path0",
+          "boulder-0-1",
+          "boulder-1-1",
+          "boulder-0-1",
+          "boulder-1-1",
+          "boulder-0-1",
+          "boulder-1-1",
+          "path2",
+          "path1",
+          "path2",
+          "path1",
+          "path1",
+          "boulder-0-1",
+          "boulder-1-1",
+          "boulder-0-1",
+          "boulder-1-1",
+          "boulder-0-1",
+          "boulder-1-1",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "path1",
+          "path0",
+          "path1",
+          "path0",
+          "path2",
+          "path1",
+          "path2",
+          "path1",
+          "path0",
+          "path1",
+          "path1",
+          "path0",
+          "path0",
+          "path1",
+          "path2",
+          "path2",
+          "path1",
+          "path1",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "path2",
+          "path0",
+          "path1",
+          "path2",
+          "path2",
+          "path0",
+          "path0",
+          "path2",
+          "path1",
+          "path2",
+          "path1",
+          "path0",
+          "path2",
+          "path0",
+          "path1",
+          "path2",
+          "pine-0-0",
+          "pine-1-0",
+          "rock2"
+        ],
+        [
+          "rock2",
+          "path1",
+          "pine-0-0",
+          "pine-1-0",
+          "path0",
+          "path0",
+          "path0",
+          "path0",
+          "path2",
+          "path1",
+          "path1",
+          "path1",
+          "path0",
+          "path1",
+          "path2",
+          "path1",
+          "path0",
+          "pine-0-1",
+          "pine-1-1",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "path0",
+          "pine-0-1",
+          "pine-1-1",
+          "path0",
+          "path2",
+          "path0",
+          "path0",
+          "path2",
+          "path0",
+          "path0",
+          "path0",
+          "amber-locked-0-0",
+          "amber-locked-1-0",
+          "amber-locked-2-0",
+          "amber-locked-3-0",
+          "amber-locked-4-0",
+          "path2",
+          "path0",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "path2",
+          "path1",
+          "path2",
+          "path0",
+          "path0",
+          "path1",
+          "path0",
+          "path1",
+          "path2",
+          "path0",
+          "path0",
+          "amber-locked-0-1",
+          "amber-locked-1-1",
+          "amber-locked-2-1",
+          "amber-locked-3-1",
+          "amber-locked-4-1",
+          "path0",
+          "path2",
+          "rock2"
+        ],
+        [
+          "rock2",
+          "path1",
+          "path0",
+          "path2",
+          "path2",
+          "path2",
+          "path2",
+          "path1",
+          "path2",
+          "path1",
+          "path1",
+          "path1",
+          "amber-locked-0-2",
+          "amber-locked-1-2",
+          "amber-locked-2-2",
+          "amber-locked-3-2",
+          "amber-locked-4-2",
+          "path1",
+          "path2",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "path0",
+          "boulder-0-0",
+          "boulder-1-0",
+          "path1",
+          "boulder-0-0",
+          "boulder-1-0",
+          "path0",
+          "path0",
+          "path0",
+          "path2",
+          "path1",
+          "amber-locked-0-3",
+          "amber-locked-1-3",
+          "amber-locked-2-3",
+          "amber-locked-3-3",
+          "amber-locked-4-3",
+          "boulder-1-0",
+          "path0",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "path2",
+          "boulder-0-1",
+          "boulder-1-1",
+          "path0",
+          "boulder-0-1",
+          "boulder-1-1",
+          "path1",
+          "path1",
+          "path0",
+          "path1",
+          "path0",
+          "path1",
+          "path1",
+          "path1",
+          "path0",
+          "boulder-0-1",
+          "boulder-1-1",
+          "path2",
+          "rock2"
+        ],
+        [
+          "rock2",
+          "path0",
+          "path2",
+          "path0",
+          "path0",
+          "path2",
+          "path1",
+          "path0",
+          "path0",
+          "path2",
+          "path0",
+          "path2",
+          "path1",
+          "path1",
+          "path0",
+          "path0",
+          "path2",
+          "path2",
+          "path1",
+          "rock0"
+        ],
+        [
+          "rock0",
+          "path1",
+          "path1",
+          "path0",
+          "path2",
+          "path1",
+          "path2",
+          "path1",
+          "path2",
+          "path2",
+          "path1",
+          "path1",
+          "path1",
+          "path2",
+          "path0",
+          "path2",
+          "path2",
+          "path0",
+          "path1",
+          "rock1"
+        ],
+        [
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2",
+          "rock0",
+          "rock1",
+          "rock2"
+        ],
+        [
+          "amber-vault-prompt-0",
+          "amber-vault-prompt-1",
+          "amber-vault-prompt-2",
+          "amber-vault-prompt-3",
+          "amber-vault-prompt-4",
+          "amber-vault-prompt-5",
+          "amber-vault-prompt-6",
+          "amber-vault-prompt-7",
+          "amber-vault-prompt-8",
+          "amber-vault-prompt-9",
+          "amber-vault-prompt-10",
+          "amber-vault-prompt-11",
+          "amber-vault-prompt-12",
+          "amber-vault-prompt-13",
+          "amber-vault-prompt-14",
+          "amber-vault-prompt-15",
+          "amber-vault-prompt-16",
+          "amber-vault-prompt-17",
+          "amber-vault-prompt-18",
+          "amber-vault-prompt-19"
+        ]
+      ],
+      "palettes": [
+        "heart",
+        "ui",
+        "rock",
+        "path",
+        "grass",
+        "amber"
+      ],
+      "collision": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "neighbor_exits": {
+        "north": [
+          10,
+          2
+        ]
+      },
+      "hero": [
+        10,
+        13
+      ],
+      "reachable_tile_count": 174,
+      "approach": [
+        14,
+        13
+      ]
+    }
+  }
+}
