@@ -1,0 +1,45 @@
+{
+  "build": "Test015-B.2 Campaign Victory and Audio",
+  "base_sha256": "6ad2362c8e706d11ac7c9f7814a39c3f57b1bbb870ff5b85c2a3cdd51fcd6742",
+  "sha256": "a969eb756c12789986da2723290a366a458e9f5b69d7a360a2c68cf7921df2a3",
+  "regions": {
+    "native_audio": [
+      135168,
+      136909
+    ],
+    "victory_screen": [
+      139264,
+      143004
+    ],
+    "final_victory_hook": [
+      131264,
+      131267
+    ],
+    "overworld_audio_frame": [
+      134912,
+      134921
+    ],
+    "overworld_audio_hook": [
+      131951,
+      131958
+    ],
+    "fixed_audio_bridge": [
+      12224,
+      12260
+    ],
+    "dungeon_audio_hook": [
+      18701,
+      18704
+    ],
+    "title_audio_reset": [
+      16256,
+      16259
+    ]
+  },
+  "original_compositions": [
+    "Wayfarer March",
+    "Shadows Below",
+    "Four Seals Triumphant"
+  ],
+  "scope": "Native APU + final victory, in-session campaign, v5 deferred"
+}
