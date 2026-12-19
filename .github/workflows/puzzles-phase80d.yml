@@ -1,0 +1,41 @@
+name: Pocket Dungeon Phase 8.0-D Puzzle Exploration
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['phase80d/**', '.github/workflows/puzzles-phase80d.yml']
+permissions:
+  contents: read
+jobs:
+  phase80d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      OUT: test-results/phase80d
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Verify frozen sources and byte-reproducible ROM
+        run: python phase80d/run_phase80d.py --part verify --output "$OUT"
+      - name: Install exact emulator dependencies
+        run: python -m pip install -r phase80d/requirements-phase80d.txt
+      - name: Rerun frozen Test014-C and predecessor regression gates
+        run: python phase80d/run_phase80d.py --part frozen --output "$OUT"
+      - name: Live D puzzle, version-4 save, and inherited gameplay tests
+        if: always()
+        run: python phase80d/run_phase80d.py --part candidate --output "$OUT"
+      - name: Aggregate results and publish strict regression gate
+        if: always()
+        run: |
+          rc=0
+          python phase80d/run_phase80d.py --part summary --output "$OUT" || rc=$?
+          cat "$OUT/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          exit "$rc"
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: pocket-dungeon-phase80d-results
+          path: test-results/phase80d/
+          if-no-files-found: error
