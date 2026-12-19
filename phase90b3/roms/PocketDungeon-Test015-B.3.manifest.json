@@ -1,0 +1,41 @@
+{
+  "build": "Test015-B.3 Treasure Celebration",
+  "base_sha256": "a969eb756c12789986da2723290a366a458e9f5b69d7a360a2c68cf7921df2a3",
+  "sha256": "fcfc582115cc51d93172556a6a55c17a4c591f39d1ee09fdafb0991156a9e9b3",
+  "regions": {
+    "treasure_scene_bank14": [
+      229376,
+      245723
+    ],
+    "fixed_chest_bridge": [
+      4160,
+      4323
+    ],
+    "main_chest_hook": [
+      84731,
+      84739
+    ],
+    "secret_chest_hook": [
+      84827,
+      84835
+    ]
+  },
+  "tiles": 199,
+  "scene_bytes": 16347,
+  "reward_names": [
+    "STEEL SWORD",
+    "LEATHER ARMOR",
+    "CHAINMAIL",
+    "GOLD SWORD",
+    "GOLD PLATE",
+    "15 GOLD",
+    "10 GOLD"
+  ],
+  "frame_durations": [
+    12,
+    12,
+    18,
+    30
+  ],
+  "scope": "Native signed-tile treasure scene, original four-note jingle; existing reward logic and save schema unchanged."
+}
